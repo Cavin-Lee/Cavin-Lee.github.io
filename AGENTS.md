@@ -15,6 +15,7 @@
 | `cv-builder/` | 可勾选条目的简历生成器；`builder.js` 使用 `data.js`，`builder.css` 规定打印 A4 页面。 |
 | `assets/` | 公开下载文件。`papers/` 为论文，`awards/` 为获奖材料，`projects/` 为项目证明，`service/` 为学术兼职证明。 |
 | `scholar-publications.json` | Google Scholar 论文记录的本地快照；当前快照日期为 2026-11-29。 |
+| `FULLTEXT_SEARCH_AUDIT.md` | 2026-11-29 对全部 36 篇待补论文的逐篇来源、检索与下载限制记录，继续补全文时先查。 |
 | `PUBLICATION_SOURCES.md` | 补充全文的原始下载来源、版本及核对说明，后续补全文时追加。 |
 | `missing-papers.md`、`assets/missing-papers.pdf`、`assets/missing-papers.xlsx` | 尚未找到可确认匹配全文的论文清单，论文变动时应同步更新。 |
 | `start-manager.command`、`tools/` | 本机管理页面与启动脚本；只绑定 `127.0.0.1`，用于编辑、上传 A4 PDF、预览和 GitHub 发布。 |

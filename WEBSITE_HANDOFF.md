@@ -110,6 +110,8 @@
 
 ## 最近完成的改动
 
+- `2026-11-29`：按追加要求检索全部 36 篇待补，核对 Crossref/OpenAlex 元数据和开放位置并尝试 56 个下载入口，未新增可确认匹配的全文；结果逐篇保存在 `FULLTEXT_SEARCH_AUDIT.md`。多数出版社下载受限，已排除同名近似文章、幻灯片、审稿意见和 HTML 错误页面。55 篇全文、36 篇待补数量不变。
+
 - `2026-11-29`：完整核对 Google Scholar 共 91 条，新增 6 篇 SMC 2026、STWave、TopoGCL，原有 83 条保留且实质信息未变。补充 STWave 的 PMC 第 2 版 CC BY 出版全文（17 页、A4、4,636,099 字节），位于 `assets/papers/2026-stwave.pdf`；当前全文 55 篇、待补 36 篇。来源、许可及未能取得全文的情况见 `PUBLICATION_SOURCES.md`，三种待补清单及中英文简历已同步。
 
 - `2026-11-23`：新增 ICICIC 2026 分会场主席（先进全驱系统方法及控制应用），位于“会议与论坛”。证书为 2026 年 11 月 20–23 日重庆第 20 届 International Conference on Innovative Computing, Information and Control 的贡献证书；原图旋转 180° 正位后制为横向 A4 PDF，公开路径 `assets/service/2026-icicic-session-chair.pdf`，小于 5 MB。同步中英文主页、两份静态简历及索引，学术服务共 29 项。

@@ -1,6 +1,6 @@
 # 论文全文来源记录
 
-核查日期：2026-11-01。此次从 Google Scholar 的 83 条记录逐条比对，新增 3 条 CPSI 2026 记录，更新 1 条 MRI→PET 论文的年份与卷号，并为原有条目补充 21 份全文。当前共 54 篇关联本地全文，29 篇待补。
+核查日期：2026-11-01。此次从 Google Scholar 的 83 条记录逐条比对，新增 3 条 CPSI 2026 记录，更新 1 条 MRI→PET 论文的年份与卷号，并为原有条目补充 21 份全文。当时共 54 篇关联本地全文，29 篇待补。
 
 ## 2026-11-29 更新
 
@@ -9,6 +9,10 @@
 - STWave：[出版社](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77240)、[PubMed](https://pubmed.ncbi.nlm.nih.gov/42615345/)、[PMC 元数据](https://pmc-oa-opendata.s3.amazonaws.com/PMC13487875.2/PMC13487875.2.json)、[原始 PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13487875.2/PMC13487875.2.pdf)。核对十位作者、题名、DOI 10.1002/advs.77240；PMC 第 2 版、CC BY、非作者手稿、非撤稿。原始 17 页，6,316,364 字节，MD5 f89d538bdd78359005f6597b32c38e9c；公开副本 [2026-stwave.pdf](assets/papers/2026-stwave.pdf) 保持 17 页及可检索文字，等比例置于 A4，仅重压内嵌图片，4,636,099 字节。图表、正文及版权许可保留。
 - 对新增论文及旧待补条目检索了出版社、作者实验室、arXiv、PMC、OpenReview、SSRN 等可用来源。检索到的 Robust support vector machine based on sample screening 在 OpenReview 下载端要求访问验证；SSRN 两条记录及部分 Wiley/OUP/Elsevier 页面也未取得可核对 PDF，仍保留待补。未将摘要、目录、幻灯片、相似题名文章或下载错误页当作全文。
 - 现有条目中，Scholar 与出版方的正式卷期/出版年份有差异时，本次保留 Scholar 记录，不据搜索摘要批量改写。后续需要核对原文后单独修订。
+
+## 2026-11-29 全量待补检索
+
+按用户追加要求逐一核查全部 36 篇待补论文，并尝试 56 个下载入口，本轮未再取得匹配的正文 PDF。每篇的 DOI/来源及受限情况见 [逐篇检索记录](FULLTEXT_SEARCH_AUDIT.md)。另核查本机论文材料目录的 35 份 PDF，其中 13 份成功读取、22 份在限时内未能读取（云端占位文件）；成功读取的材料未发现匹配待补题名。当前仍为 91 条发表记录、55 篇全文、36 篇待补。
 
 ## 版本与处理说明
 
