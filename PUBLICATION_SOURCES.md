@@ -2,6 +2,14 @@
 
 核查日期：2026-11-01。此次从 Google Scholar 的 83 条记录逐条比对，新增 3 条 CPSI 2026 记录，更新 1 条 MRI→PET 论文的年份与卷号，并为原有条目补充 21 份全文。当前共 54 篇关联本地全文，29 篇待补。
 
+## 2026-11-29 更新
+
+- 完整读取 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=en&pagesize=100&sortby=pubdate)，共 91 条：新增 6 篇 SMC 2026 会议论文、STWave 和 TopoGCL，共 8 条。以 citation_for_view 逐条比对，原有 83 条均保留，未发现题名、作者、年份、发表信息实质变化。新记录保留 Scholar 题名；SMC 会议全称由官方会议日程核实，缺失页码不补写。PhysDec-SB 搜索结果中的演示文稿没有当作论文全文上传。
+- 本次新增 STWave 出版全文；目前 55 篇有本地全文、36 篇待补。
+- STWave：[出版社](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77240)、[PubMed](https://pubmed.ncbi.nlm.nih.gov/42615345/)、[PMC 元数据](https://pmc-oa-opendata.s3.amazonaws.com/PMC13487875.2/PMC13487875.2.json)、[原始 PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC13487875.2/PMC13487875.2.pdf)。核对十位作者、题名、DOI 10.1002/advs.77240；PMC 第 2 版、CC BY、非作者手稿、非撤稿。原始 17 页，6,316,364 字节，MD5 f89d538bdd78359005f6597b32c38e9c；公开副本 [2026-stwave.pdf](assets/papers/2026-stwave.pdf) 保持 17 页及可检索文字，等比例置于 A4，仅重压内嵌图片，4,636,099 字节。图表、正文及版权许可保留。
+- 对新增论文及旧待补条目检索了出版社、作者实验室、arXiv、PMC、OpenReview、SSRN 等可用来源。检索到的 Robust support vector machine based on sample screening 在 OpenReview 下载端要求访问验证；SSRN 两条记录及部分 Wiley/OUP/Elsevier 页面也未取得可核对 PDF，仍保留待补。未将摘要、目录、幻灯片、相似题名文章或下载错误页当作全文。
+- 现有条目中，Scholar 与出版方的正式卷期/出版年份有差异时，本次保留 Scholar 记录，不据搜索摘要批量改写。后续需要核对原文后单独修订。
+
 ## 版本与处理说明
 
 - 以下每份 PDF 均核对题名、作者，以及 DOI、arXiv 编号或期刊记录；本地文件为 A4 副本，保留正文、公式、页数与可检索文字。体积较大的论文仅压缩内嵌图片，未重写论文内容。每份文件小于 5,000,000 字节。

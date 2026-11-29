@@ -58,6 +58,70 @@ window.SITE_DATA = {
   ],
   "publications": [
     {
+      "title": "A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation",
+      "year": 2026,
+      "citation": "Y Wang, K Yang, Y Zhao, W Li, X Zuo. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026",
+      "kind": "Google Scholar",
+      "area": "vision",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:nb7KW1ujOQ8C",
+      "gbtCitation": "WANG Y, YANG K, ZHAO Y, et al. A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+    },
+    {
+      "title": "Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection",
+      "year": 2026,
+      "citation": "W Li, H Qin, J Zhai, X Xu, X Zhou, DK Chae, Y Tang. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026",
+      "kind": "Google Scholar",
+      "area": "brain",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:P5F9QuxV20EC",
+      "gbtCitation": "LI W, QIN H, ZHAI J, et al. Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+    },
+    {
+      "title": "Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection",
+      "year": 2026,
+      "citation": "X Zhou, W Li, DK Chae, Z Hao, B Zhang. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026",
+      "kind": "Google Scholar",
+      "area": "medical",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:1sJd4Hv_s6UC",
+      "gbtCitation": "ZHOU X, LI W, CHAE DK, et al. Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+    },
+    {
+      "title": "GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks",
+      "year": 2026,
+      "citation": "L Chai, B Zheng, R Huang, W Li. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026",
+      "kind": "Google Scholar",
+      "area": "methods",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:CHSYGLWDkRkC",
+      "gbtCitation": "CHAI L, ZHENG B, HUANG R, et al. GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+    },
+    {
+      "title": "PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement",
+      "year": 2026,
+      "citation": "H Song, W Li, Y Lu, X Zhou, DK Chae. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026",
+      "kind": "Google Scholar",
+      "area": "vision",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC",
+      "gbtCitation": "SONG H, LI W, LU Y, et al. PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+    },
+    {
+      "title": "Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning",
+      "year": 2026,
+      "citation": "W Li, Z Wang, Y Li, L Zhang, X Zhou, DK Chae, Y Tang. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026",
+      "kind": "Google Scholar",
+      "area": "domain",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C",
+      "gbtCitation": "LI W, WANG Z, LI Y, et al. Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+    },
+    {
+      "title": "STWave: Fine‐Scale Spatial Structure Discovery in Microscopic‐Resolution Spatial Transcriptomics via Patchwise Wavelet Graphs",
+      "year": 2026,
+      "citation": "T Jiang, S Zhang, X Chen, X Xiao, W Cao, W Li, T Zhao, B Li, X Xu, Z Li. Advanced Science, e77240, 2026",
+      "kind": "Google Scholar",
+      "area": "medical",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:abG-DnoFyZgC",
+      "gbtCitation": "JIANG T, ZHANG S, CHEN X, et al. STWave: Fine‐Scale Spatial Structure Discovery in Microscopic‐Resolution Spatial Transcriptomics via Patchwise Wavelet Graphs[J]. Advanced Science, 2026: e77240.",
+      "file": "assets/papers/2026-stwave.pdf"
+    },
+    {
       "title": "Machine learning-based assessments of perioperative features in determining long-term conduct block post-transcatheter closure of ventricular septal defect",
       "year": 2026,
       "citation": "Q Wang, Y Xia, L Wei, P Yang, K Zhou, Y Hua, W Li, Y Li. Cardiology in the Young, 1-11, 2026",
@@ -209,6 +273,15 @@ window.SITE_DATA = {
       "area": "medical",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC",
       "gbtCitation": "YANG Y, LI B, CAO W, et al. Cross-modal medical image generation from MRI to PET using robust generative adversarial network[J]. Expert Systems with Applications, 2026, 297: 129287."
+    },
+    {
+      "title": "TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning",
+      "year": 2025,
+      "citation": "R Xie, B Li, W Cao, W Li, X Chen, J Hu. 2025 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2025",
+      "kind": "Google Scholar",
+      "area": "methods",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:b0M2c_1WBrUC",
+      "gbtCitation": "XIE R, LI B, CAO W, et al. TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6."
     },
     {
       "title": "Attention Transfer Based Hybrid Knowledge Distillation for Multimodal Brain Tumor Segmentation",

@@ -1,6 +1,6 @@
 # 个人网站 Agent 接手说明
 
-更新日期：2026-11-23。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 83 条记录于 2026-11-01 核对。后续接手先检查实际文件与 Git 状态。
+更新日期：2026-11-29。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
 
 ## 从哪里开始
 
@@ -32,9 +32,9 @@
 
 | 内容 | 数量 |
 | --- | ---: |
-| Google Scholar 论文条目 | 83 |
-| 已关联本地全文 | 54 |
-| 待补全文 | 29 |
+| Google Scholar 论文条目 | 91 |
+| 已关联本地全文 | 55 |
+| 待补全文 | 36 |
 | 科研项目 | 9 |
 | 学术报告 | 3 |
 | 学术服务条目 | 29 |
@@ -43,9 +43,9 @@
 | 教育经历 | 3 |
 | 新闻 | 9 |
 
-以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-01 的采集快照。
+以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-29 的采集快照。
 
-当前明确待补的是 29 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。本次新增 21 份全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
+当前明确待补的是 36 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
 
 ## 原始材料在哪里
 
@@ -109,6 +109,8 @@
 发布前执行 `git diff --check`，检查并提交本次相关文件。修改网页资源后更新 HTML 的 `?v=` 参数。推送 `origin/main` 后，等待 `pages-build-deployment` 成功，并核对线上实际内容；不能只把“推送成功”当作“网站已生效”。
 
 ## 最近完成的改动
+
+- `2026-11-29`：完整核对 Google Scholar 共 91 条，新增 6 篇 SMC 2026、STWave、TopoGCL，原有 83 条保留且实质信息未变。补充 STWave 的 PMC 第 2 版 CC BY 出版全文（17 页、A4、4,636,099 字节），位于 `assets/papers/2026-stwave.pdf`；当前全文 55 篇、待补 36 篇。来源、许可及未能取得全文的情况见 `PUBLICATION_SOURCES.md`，三种待补清单及中英文简历已同步。
 
 - `2026-11-23`：新增 ICICIC 2026 分会场主席（先进全驱系统方法及控制应用），位于“会议与论坛”。证书为 2026 年 11 月 20–23 日重庆第 20 届 International Conference on Innovative Computing, Information and Control 的贡献证书；原图旋转 180° 正位后制为横向 A4 PDF，公开路径 `assets/service/2026-icicic-session-chair.pdf`，小于 5 MB。同步中英文主页、两份静态简历及索引，学术服务共 29 项。
 

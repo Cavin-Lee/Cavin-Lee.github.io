@@ -1,7 +1,56 @@
 {
   "source": "https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN&pagesize=100&sortby=pubdate",
-  "accessed": "2026-11-01",
+  "accessed": "2026-11-29",
   "records": [
+    {
+      "title": "A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:nb7KW1ujOQ8C",
+      "authors": "Y Wang, K Yang, Y Zhao, W Li, X Zuo",
+      "venue": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2026
+    },
+    {
+      "title": "Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:P5F9QuxV20EC",
+      "authors": "W Li, H Qin, J Zhai, X Xu, X Zhou, DK Chae, Y Tang",
+      "venue": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2026
+    },
+    {
+      "title": "Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:1sJd4Hv_s6UC",
+      "authors": "X Zhou, W Li, DK Chae, Z Hao, B Zhang",
+      "venue": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2026
+    },
+    {
+      "title": "GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:CHSYGLWDkRkC",
+      "authors": "L Chai, B Zheng, R Huang, W Li",
+      "venue": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2026
+    },
+    {
+      "title": "PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC",
+      "authors": "H Song, W Li, Y Lu, X Zhou, DK Chae",
+      "venue": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2026
+    },
+    {
+      "title": "Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C",
+      "authors": "W Li, Z Wang, Y Li, L Zhang, X Zhou, DK Chae, Y Tang",
+      "venue": "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2026
+    },
+    {
+      "title": "STWave: Fine‐Scale Spatial Structure Discovery in Microscopic‐Resolution Spatial Transcriptomics via Patchwise Wavelet Graphs",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:abG-DnoFyZgC",
+      "authors": "T Jiang, S Zhang, X Chen, X Xiao, W Cao, W Li, T Zhao, B Li, X Xu, Z Li",
+      "venue": "Advanced Science, e77240",
+      "year": 2026
+    },
     {
       "title": "Machine learning-based assessments of perioperative features in determining long-term conduct block post-transcatheter closure of ventricular septal defect",
       "year": 2026,
@@ -113,6 +162,13 @@
       "authors": "Y Yang, B Li, W Cao, X Chen, W Li",
       "venue": "Expert Systems with Applications 297, 129287",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC"
+    },
+    {
+      "title": "TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:b0M2c_1WBrUC",
+      "authors": "R Xie, B Li, W Cao, W Li, X Chen, J Hu",
+      "venue": "2025 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6",
+      "year": 2025
     },
     {
       "title": "Attention Transfer Based Hybrid Knowledge Distillation for Multimodal Brain Tumor Segmentation",
