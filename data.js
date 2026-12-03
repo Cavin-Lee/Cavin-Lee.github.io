@@ -1814,6 +1814,17 @@ window.SITE_DATA = {
     {
       "year": 2026,
       "title": {
+        "zh": "祝贺阮宇迪、邓济鹏同学论文被 AAAI 2027 录用！",
+        "en": "Congratulations to Yudi Ruan and Jipeng Deng on acceptance at AAAI 2027!"
+      },
+      "detail": {
+        "zh": "阮宇迪、邓济鹏同学的论文被 AAAI 2027 录用，祝贺两位同学！",
+        "en": "Congratulations to Yudi Ruan and Jipeng Deng on their work being accepted at AAAI 2027!"
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
         "zh": "祝贺李伟凯教授获聘《International Journal of Intelligent Control and Systems》编委",
         "en": "Congratulations to Professor Wei-Kai Li on his appointment to the Editorial Board of International Journal of Intelligent Control and Systems"
       },
