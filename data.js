@@ -1491,6 +1491,22 @@ window.SITE_DATA = {
     {
       "year": 2026,
       "title": {
+        "zh": "第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖",
+        "en": "Third Prize, National Finals, 14th China College Student Digital Media Technology Works and Creativity Competition"
+      },
+      "files": [
+        {
+          "path": "assets/awards/2026-cmit-national-third-yunxiu-wenmai.pdf"
+        }
+      ],
+      "note": {
+        "zh": "作品：云绣纹脉：针脚未散，纹样新生；作品分类：民族文化，创新表达；赛道：本科及以上学历。团队成员：黄凯杰、玄玉章、梁屹州、李铭泽、朱家仪；指导教师：李伟凯；参赛学校：山东建筑大学。证书落款：2026 年 12 月。",
+        "en": "Work: Yunxiu Wenmai: Enduring Stitches, Renewed Patterns. Category: Ethnic Culture and Innovative Expression; undergraduate and above track. Team: Kaijie Huang, Yuzhang Xuan, Yizhou Liang, Mingze Li, and Jiayi Zhu. Faculty advisor: Wei-Kai Li; institution: Shandong Jianzhu University. Certificate dated December 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
         "zh": "崔靖轩等获 CPSI 2026 最佳论文奖",
         "en": "Jingxuan Cui and Coauthors: CPSI 2026 Best Paper Award"
       },
@@ -1811,6 +1827,19 @@ window.SITE_DATA = {
     }
   ],
   "news": [
+    {
+      "year": 2026,
+      "title": {
+        "zh": "祝贺黄凯杰等同学获全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖！",
+        "en": "Congratulations to Kaijie Huang and teammates on Third Prize at the CMIT National Finals!"
+      },
+      "detail": {
+        "zh": "黄凯杰、玄玉章、梁屹州、李铭泽、朱家仪同学的作品《云绣纹脉：针脚未散，纹样新生》获 2026 年第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖。指导教师：李伟凯；参赛学校：山东建筑大学。",
+        "en": "Kaijie Huang, Yuzhang Xuan, Yizhou Liang, Mingze Li, and Jiayi Zhu received Third Prize in the National Finals of the 2026 (14th) China College Student Digital Media Technology Works and Creativity Competition for Yunxiu Wenmai: Enduring Stitches, Renewed Patterns. Faculty advisor: Wei-Kai Li; institution: Shandong Jianzhu University."
+      },
+      "file": "assets/awards/2026-cmit-national-third-yunxiu-wenmai.pdf",
+      "image": "assets/news/2026-cmit-national-third-yunxiu-wenmai.jpg"
+    },
     {
       "year": 2026,
       "title": {
