@@ -1,6 +1,6 @@
 # 个人网站 Agent 接手说明
 
-更新日期：2026-12-09。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
+更新日期：2026-12-15。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
 
 ## 从哪里开始
 
@@ -32,20 +32,20 @@
 
 | 内容 | 数量 |
 | --- | ---: |
-| Google Scholar 论文条目 | 91 |
-| 已关联本地全文 | 55 |
-| 待补全文 | 36 |
+| 论文条目（92 条 Scholar + 1 篇用户会议稿） | 93 |
+| 已关联本地全文 | 63 |
+| 待补全文 | 30 |
 | 科研项目 | 9 |
 | 学术报告 | 3 |
 | 学术服务条目 | 29 |
 | 个人荣誉 | 8 |
 | 指导学生获奖条目 | 22 |
 | 教育经历 | 3 |
-| 新闻 | 11 |
+| 新闻 | 12 |
 
-以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-29 的采集快照。
+以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-29 的采集快照，并于 2026-12-15 单独补充 Trusted Multi-View 记录；此次未全量更新其他记录。BridgeNAF-CT 按用户提供的 ICICIC 2026 稿收录，暂未找到专属 Scholar 记录，不虚构链接。
 
-当前明确待补的是 36 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
+当前明确待补的是 30 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
 
 ## 原始材料在哪里
 
@@ -109,6 +109,10 @@
 发布前执行 `git diff --check`，检查并提交本次相关文件。修改网页资源后更新 HTML 的 `?v=` 参数。推送 `origin/main` 后，等待 `pages-build-deployment` 成功，并核对线上实际内容；不能只把“推送成功”当作“网站已生效”。
 
 ## 最近完成的改动
+
+- 本次开放全文复查：逐篇检查剩余 30 篇 Crossref/OpenAlex 与开放位置，并进行题名检索；未再下载到匹配全文。详见 [2026-12-15 检索记录](FULLTEXT_SEARCH_AUDIT_2026-12-15.md)。后续根据新原稿或开放仓库再补，不把元数据的开放标记当成已取得正文。
+
+- `2026-12-15`：新增 Trusted Multi-View（CPSI 2026）及用户提供的全文，补齐 SCD 自适应样本选择和 Negative Node Graph Transformer；两篇 Universum 使用用户文件更新。现 93 条论文、63 份全文、30 篇待补，来源和版本见 PUBLICATION_SOURCES.md；本次用户材料共新增 8 份全文、更新 4 份版本，压缩包 16 篇中补充 SVM 与 SSRN 数据集蒸馏两篇。PhysDec-SB 的文件内题名为 Physics-Guided Latent Decoupling…，按相同作者、方法及用户文件名匹配作者版本，保留 Scholar 原题名；BridgeNAF-CT 保留作者会议稿状态和文件中的占位日期，不补写正式页码/DOI。PCMF 作者无李伟凯，用户明确暂不加入。聘书裁剪透视扶正后存为 `assets/service/2026-cicc-embodied-intelligence-deputy-director-general.pdf`，新闻配图同名位于 `assets/news/`；原副秘书长职务依证书修正为副总干事（2026.12–2028.11），新增双语新闻，学术服务 29 项、新闻 12 条。聘书 PPT 保存为 Spaces 单页（page_0d99fd576f0c81918541ed0f202239c1），可导出 PowerPoint。BridgeNAF-CT 暂由 data.js 手工维护；现有管理页面要求 Scholar 专属链接，该稿在找到真实 Scholar 记录前不要用管理表单保存或伪造 citation ID。两份简历与缺失清单已同步。中文静态简历段后间距由 3 pt 微调为 2.8 pt，保持字号及行距，避免新增论文后最后一页仅剩一条奖项。
 
 - `2026-12-09`：新增 2026 年第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖，作品《云绣纹脉：针脚未散，纹样新生》，团队黄凯杰、玄玉章、梁屹州、李铭泽、朱家仪，指导教师李伟凯。新增新闻并置首条；纵向 A4 证书 `assets/awards/2026-cmit-national-third-yunxiu-wenmai.pdf`、新闻缩略图 `assets/news/2026-cmit-national-third-yunxiu-wenmai.jpg`。同步双语页面、两份静态简历与索引；学生获奖 22 项、新闻 11 条。
 

@@ -2,7 +2,7 @@
 
 以 Google Scholar 个人主页记录为准。本清单仅表示当前仓库未收录可确认匹配的全文。
 
-共 36 篇待补。
+共 30 篇待补。
 
 - 2026 · A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:nb7KW1ujOQ8C
 - 2026 · A Speckle Mutual Information-Based Network for Imaging Through Dynamic Scattering Media · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bFI3QPDXJZMC
@@ -13,15 +13,11 @@
 - 2026 · Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_xSYboBqXhAC
 - 2026 · GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:CHSYGLWDkRkC
 - 2026 · Machine learning-based assessments of perioperative features in determining long-term conduct block post-transcatheter closure of ventricular septal defect · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:f2IySw72cVMC
-- 2026 · PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC
-- 2026 · Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:P5F9QuxV20EC
 - 2026 · Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:1sJd4Hv_s6UC
 - 2026 · TumorAL: Evidence-aware active learning for 3D tumor segmentation · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:a0OBvERweLwC
 - 2025 · Attention Transfer Based Hybrid Knowledge Distillation for Multimodal Brain Tumor Segmentation · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:fPk4N6BV_jEC
 - 2025 · Auto-weighted projective one-step multi-view clustering · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:vV6vV6tmYwMC
-- 2025 · Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pqnbT2bcN3wC
 - 2025 · Iterative neural networks for improving memory capacity · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bEWYMUwI8FkC
-- 2025 · MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:g5m5HwL7SMYC
 - 2025 · More insights into disruption and decoupling of individual metabolic connectomes in Parkinson's disease · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:35N4QoGY0k4C
 - 2025 · TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:b0M2c_1WBrUC
 - 2024 · An Improved Algorithm for Spiking Neural Networks with Multi-Scale Attention Coding · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NaGl4SEjCO4C
@@ -30,7 +26,6 @@
 - 2024 · Efficient and accurate capsule networks with b-spline-based activation functions · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:k_IJM867U9cC
 - 2024 · Improved domain-adversarial neural networks with mixup and pseudo-labeling · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:BqipwSGYUEgC
 - 2024 · Limbic/paralimbic connection weakening in preschool autism-spectrum disorder based on diffusion basis spectrum imaging · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:TFP_iSt0sucC
-- 2024 · Robust support vector machine based on sample screening · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:r0BpntZqJG4C
 - 2024 · Synthesizing Aβ-PET based on multi-modal neuroimaging fusion for pathological diagnosis of Alzheimer’s disease · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hMod-77fHWUC
 - 2024 · Topological properties analysis and identification of mild cognitive impairment based on individual morphological brain network connectome · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ZeXyd9-uunAC
 - 2023 · An improved AdaBoost method in imbalanced data Learning · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hFOr9nPyWt4C
@@ -38,5 +33,4 @@
 - 2023 · PageRank algorithm based on dynamic damping factor · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:mB3voiENLucC
 - 2023 · Wavelet transform-based frequency self-adaptive model for functional brain network · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:L8Ckcad2t8MC
 - 2018 · 一种自适应分数阶偏微分图像增强模型. · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Y0pCki6q_DkC
-- 未标年份 · An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RGFaLdJalmkC
 - 未标年份 · Graph Adversarial Discriminative Domain Adaptation with Category-Level Alignment · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YFjsv_pBGBYC

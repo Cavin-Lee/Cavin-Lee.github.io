@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-09T21:42:42+08:00
+生成时间：2026-12-15T23:59:47+08:00
 
 ## 主页文案
 
@@ -18,46 +18,50 @@
   - [视觉与多模态智能](cn/#papers-vision) / [Computer Vision & Multimodal AI](index.html#papers-vision)
   - [智能算法与模型](cn/#papers-methods) / [Intelligent Algorithms & Models](index.html#papers-methods)
 
-## 学术动态（11）
+## 学术动态（12）
 
-1. 2026 · 祝贺黄凯杰等同学获全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖！ · [PDF](assets/awards/2026-cmit-national-third-yunxiu-wenmai.pdf)
+1. 2026 · 李伟凯教授获聘中国指挥与控制学会具身智能专业委员会副总干事 · [PDF](assets/service/2026-cicc-embodied-intelligence-deputy-director-general.pdf)
+   - English: Professor Weikai Li appointed Deputy Director-General of the CICC Embodied Intelligence Technical Committee
+   - 李伟凯教授获聘中国指挥与控制学会具身智能专业委员会副总干事，任期为2026年12月至2028年11月。
+   - [新闻配图](assets/news/2026-cicc-embodied-intelligence-deputy-director-general.jpg)
+2. 2026 · 祝贺黄凯杰等同学获全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖！ · [PDF](assets/awards/2026-cmit-national-third-yunxiu-wenmai.pdf)
    - English: Congratulations to Kaijie Huang and teammates on Third Prize at the CMIT National Finals!
    - 黄凯杰、玄玉章、梁屹州、李铭泽、朱家仪同学的作品《云绣纹脉：针脚未散，纹样新生》获 2026 年第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖。指导教师：李伟凯；参赛学校：山东建筑大学。
    - [新闻配图](assets/news/2026-cmit-national-third-yunxiu-wenmai.jpg)
-2. 2026 · 祝贺阮宇迪、邓济鹏同学论文被 AAAI 2027 录用！
+3. 2026 · 祝贺阮宇迪、邓济鹏同学论文被 AAAI 2027 录用！
    - English: Congratulations to Yudi Ruan and Jipeng Deng on acceptance at AAAI 2027!
    - 阮宇迪、邓济鹏同学的论文被 AAAI 2027 录用，祝贺两位同学！
-3. 2026 · 祝贺李伟凯教授获聘《International Journal of Intelligent Control and Systems》编委 · [PDF](assets/service/ijics-editorial-board.pdf)
+4. 2026 · 祝贺李伟凯教授获聘《International Journal of Intelligent Control and Systems》编委 · [PDF](assets/service/ijics-editorial-board.pdf)
    - English: Congratulations to Professor Wei-Kai Li on his appointment to the Editorial Board of International Journal of Intelligent Control and Systems
    - 李伟凯教授受聘为《International Journal of Intelligent Control and Systems》编委（Editorial Board Member）。
    - [新闻配图](assets/news/ijics-editorial-board.jpg)
-4. 2026 · 获聘《指挥控制与仿真》青年编委 · [PDF](assets/service/command-control-simulation-editor.pdf)
+5. 2026 · 获聘《指挥控制与仿真》青年编委 · [PDF](assets/service/command-control-simulation-editor.pdf)
    - English: Appointed to the Youth Editorial Board of Command, Control and Simulation
    - 李伟凯教授受聘为《指挥控制与仿真》第二届青年编委，任期三年。
    - [新闻配图](assets/news/command-control-simulation-editor.jpg)
-5. 2026 · 祝贺王泽亿同学论文入围 IEEE SMC 2026 最佳会议论文奖 · [PDF](assets/awards/2026-ieee-smc-best-paper-finalist.pdf)
+6. 2026 · 祝贺王泽亿同学论文入围 IEEE SMC 2026 最佳会议论文奖 · [PDF](assets/awards/2026-ieee-smc-best-paper-finalist.pdf)
    - English: Congratulations to Zeyi Wang on an IEEE SMC 2026 Best Conference Paper Award finalist paper
    - 入围论文：Dual Adapter: Enhancing Adaptation Via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning。证书列名李伟凯、王泽亿等作者，落款为 2026 年 10 月。
    - [新闻配图](assets/news/2026-ieee-smc-best-paper-finalist.jpg)
-6. 2026 · 祝贺崔靖轩等获得 CPSI 2026 最佳论文奖 · [PDF](assets/awards/2026-cpsi-best-paper.pdf)
+7. 2026 · 祝贺崔靖轩等获得 CPSI 2026 最佳论文奖 · [PDF](assets/awards/2026-cpsi-best-paper.pdf)
    - English: Congratulations to Jingxuan Cui and coauthors on the CPSI 2026 Best Paper Award
    - 获奖论文：Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement。证书列名崔靖轩、殷家斌、李伟凯、王其林。
    - [新闻配图](assets/news/2026-cpsi-best-paper.jpg)
-7. 2025 · 祝贺秦浩、宋浩、王泽亿同学论文被 IEEE SMC 2026 录用
+8. 2025 · 祝贺秦浩、宋浩、王泽亿同学论文被 IEEE SMC 2026 录用
    - English: Congratulations to Hao Qin, Hao Song, and Zeyi Wang on their paper's acceptance at IEEE SMC 2026
    - 秦浩、宋浩、王泽亿同学的论文被 IEEE SMC 2026 录用。
-8. 2025 · 祝贺杨杰同学论文被 AAAI 2026 录用
+9. 2025 · 祝贺杨杰同学论文被 AAAI 2026 录用
    - English: Congratulations to Jie Yang on a paper accepted at AAAI 2026
    - 杨杰同学的论文被 AAAI 2026 录用。
-9. 2025 · 入选泰山学者青年专家 · [PDF](assets/awards/2025-taishan-young-scholar.pdf)
+10. 2025 · 入选泰山学者青年专家 · [PDF](assets/awards/2025-taishan-young-scholar.pdf)
    - English: Named a Taishan Scholars Young Expert
    - 泰山学者青年专家证书已收录。
    - [新闻配图](assets/news/2025-taishan-young-scholar.jpg)
-10. 2025 · 指导学生获中国机器人及人工智能大赛全国总决赛一等奖 · [PDF](assets/awards/2025-robot-national-first.pdf)
+11. 2025 · 指导学生获中国机器人及人工智能大赛全国总决赛一等奖 · [PDF](assets/awards/2025-robot-national-first.pdf)
    - English: Students won First Prize at the China Robot and AI Competition National Finals
    - Aelos 机器人挑战赛，证书列名韩行钱、翟俊杰、夏蝶，指导教师李伟凯、王其林。
    - [新闻配图](assets/news/2025-robot-national-first.jpg)
-11. 2025 · 研究成果获 CPSI 2025 最佳论文奖 · [PDF](assets/awards/2025-cpsi-best-paper.pdf)
+12. 2025 · 研究成果获 CPSI 2025 最佳论文奖 · [PDF](assets/awards/2025-cpsi-best-paper.pdf)
    - English: Research received the CPSI 2025 Best Paper Award
    - 获奖证书可下载查看。
    - [新闻配图](assets/news/2025-cpsi-best-paper.jpg)
@@ -167,8 +171,8 @@
    - English: Member, Embodied Intelligence Professional Committee, Shandong Association for Artificial Intelligence
 24. [学术组织] 中国人工智能学会机器学习专委会通讯委员
    - English: Corresponding Member, CAAI Machine Learning Committee
-25. [学术组织] 中国指挥与控制学会具身智能专委会副秘书长
-   - English: Deputy Secretary-General, CICC Embodied Intelligence Committee
+25. [学术组织] 中国指挥与控制学会具身智能专业委员会副总干事 · [PDF](assets/service/2026-cicc-embodied-intelligence-deputy-director-general.pdf)
+   - English: Deputy Director-General, Embodied Intelligence Technical Committee, Chinese Institute of Command and Control (CICC)
 26. [学术组织] 中国自动化学会人机教育专委会委员
    - English: Member, CAA Human–Machine Education Committee
 27. [学术组织] 中国仿真学会虚拟技术及应用专委会委员
@@ -259,12 +263,12 @@
    - English: Third Prize, China Software Cup Western Division
    - 说明：获奖项目：基于百度飞桨的 3D 医疗数据解析平台。
 
-## 论文（91）
+## 论文（93）
 
 1. 2026 · A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:nb7KW1ujOQ8C)
    - Y Wang, K Yang, Y Zhao, W Li, X Zuo. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：WANG Y, YANG K, ZHAO Y, et al. A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.
-2. 2026 · Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:P5F9QuxV20EC)
+2. 2026 · Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:P5F9QuxV20EC) · [PDF](assets/papers/2026-scd-self-adaptive-sample-selection.pdf)
    - W Li, H Qin, J Zhai, X Xu, X Zhou, DK Chae, Y Tang. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, QIN H, ZHAI J, et al. Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.
 3. 2026 · Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:1sJd4Hv_s6UC)
@@ -273,7 +277,7 @@
 4. 2026 · GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:CHSYGLWDkRkC)
    - L Chai, B Zheng, R Huang, W Li. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：CHAI L, ZHENG B, HUANG R, et al. GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.
-5. 2026 · PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC)
+5. 2026 · PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC) · [PDF](assets/papers/2026-physdec-sb.pdf)
    - H Song, W Li, Y Lu, X Zhou, DK Chae. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：SONG H, LI W, LU Y, et al. PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.
 6. 2026 · Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C)
@@ -288,249 +292,255 @@
 9. 2026 · Universum Inspired Graph Contrast Learning for Major Depressive Disorder Identification: In Functional Brain Network View · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pyW8ca7W8N0C) · [PDF](assets/papers/scholar-01.pdf)
    - H Qin, G Hong, D Ma, Z Wang, L Zhao, W Li, X Xu. CNS Neuroscience & Therapeutics 32 (9), e71158, 2026 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：QIN H, HONG G, MA D, et al. Universum Inspired Graph Contrast Learning for Major Depressive Disorder Identification: In Functional Brain Network View[J]. CNS Neuroscience & Therapeutics, 2026, 32(9): e71158.
-10. 2026 · Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:EUQCXRtRnyEC)
+10. 2026 · Trusted Multi-View Learning for MCI Diagnosis via Multi-Scale Brain Functional Connectivity · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XEfV8mkAAAAJ&citation_for_view=XEfV8mkAAAAJ:KxtntwgDAa4C) · [PDF](assets/papers/2026-trusted-multiview-mci.pdf)
+   - W Feng, L Zhang, L Qiao, T Chen, X Xu, L Xu, W Li, KA Aleksandrovich. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2026 · 方向：脑网络与神经疾病
+   - 简历引文（GB/T 7714—2025）：FENG W, ZHANG L, QIAO L, et al. Trusted Multi-View Learning for MCI Diagnosis via Multi-Scale Brain Functional Connectivity[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6.
+11. 2026 · BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning · [PDF](assets/papers/2026-bridgenaf-ct.pdf)
+   - H Song, Y Lu, W Li. 20th International Conference on Innovative Computing, Information and Control (ICICIC 2026), 2026. Author-provided conference manuscript. · 方向：医学影像与计算生物学
+   - 简历引文（GB/T 7714—2025）：SONG H, LU Y, LI W. BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning[C]//20th International Conference on Innovative Computing, Information and Control (ICICIC 2026). 2026.
+12. 2026 · Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:EUQCXRtRnyEC)
    - J Cui, J Yin, W Li, Q Wang. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CUI J, YIN J, LI W, et al. Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6.
-11. 2026 · Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_xSYboBqXhAC)
+13. 2026 · Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_xSYboBqXhAC)
    - L Cui, Y Wu, W Xiao, Y Tang, W Li. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2026 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：CUI L, WU Y, XIAO W, et al. Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6.
-12. 2026 · A Speckle Mutual Information-Based Network for Imaging Through Dynamic Scattering Media · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bFI3QPDXJZMC)
+14. 2026 · A Speckle Mutual Information-Based Network for Imaging Through Dynamic Scattering Media · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bFI3QPDXJZMC)
    - X Lei, J Zhu, W Li, M Wang, F Gui, Y Wang, J Wang. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-7, 2026 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：LEI X, ZHU J, LI W, et al. A Speckle Mutual Information-Based Network for Imaging Through Dynamic Scattering Media[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-7.
-13. 2026 · Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:cFHS6HbyZ2cC) · [PDF](assets/papers/scholar-02.pdf)
+15. 2026 · Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:cFHS6HbyZ2cC) · [PDF](assets/papers/scholar-02.pdf)
    - Z Zheng, X Chen, H Jiang, R Tian, Q Cai, J Liu, X Chen, W Li, Y Wang. arXiv preprint arXiv:2607.29531, 2026 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：ZHENG Z, CHEN X, JIANG H, et al. Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI[PP/OL]. arXiv (2026-07)[2026-10-05]. https://arxiv.org/abs/2607.29531.
-14. 2026 · Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dfsIfKJdRG4C)
+16. 2026 · Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dfsIfKJdRG4C)
    - J Yang, W Li, K Qian, Z Cheng. Neurocomputing, 134626, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：YANG J, LI W, QIAN K, et al. Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction[J]. Neurocomputing, 2026: 134626.
-15. 2026 · Enhancing Fatigue Detection Through Heterogeneous Multisource Data Integration and Cross-Domain Modality Imputation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:2P1L_qKh6hAC) · [PDF](assets/papers/scholar-04.pdf)
+17. 2026 · Enhancing Fatigue Detection Through Heterogeneous Multisource Data Integration and Cross-Domain Modality Imputation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:2P1L_qKh6hAC) · [PDF](assets/papers/scholar-04.pdf)
    - L Cui, Y Wu, Y Tang, W Li. IEEE Transactions on Computational Social Systems, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CUI L, WU Y, TANG Y, et al. Enhancing Fatigue Detection Through Heterogeneous Multisource Data Integration and Cross-Domain Modality Imputation[J]. IEEE Transactions on Computational Social Systems, 2026.
-16. 2026 · Hierarchical neighbor integration graph attention network for autism spectrum disorder diagnosis · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:D03iK_w7-QYC) · [PDF](assets/papers/scholar-05.pdf)
+18. 2026 · Hierarchical neighbor integration graph attention network for autism spectrum disorder diagnosis · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:D03iK_w7-QYC) · [PDF](assets/papers/scholar-05.pdf)
    - D Ma, L Peng, L Zhang, W Li, X Gao. Frontiers in Psychiatry 17, 1846996, 2026 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：MA D, PENG L, ZHANG L, et al. Hierarchical neighbor integration graph attention network for autism spectrum disorder diagnosis[J]. Frontiers in Psychiatry, 2026, 17: 1846996.
-17. 2026 · TumorAL: Evidence-aware active learning for 3D tumor segmentation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:a0OBvERweLwC)
+19. 2026 · TumorAL: Evidence-aware active learning for 3D tumor segmentation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:a0OBvERweLwC)
    - H Wang, J Leng, S Li, Y Zhao, W Li, W Li, X Gao. Neurocomputing, 134239, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：WANG H, LENG J, LI S, et al. TumorAL: Evidence-aware active learning for 3D tumor segmentation[J]. Neurocomputing, 2026: 134239.
-18. 2026 · Identification of Major Depressive Disorder Using Multiple Functional Connection Patterns · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:u_35RYKgDlwC) · [PDF](assets/papers/scholar-07.pdf)
+20. 2026 · Identification of Major Depressive Disorder Using Multiple Functional Connection Patterns · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:u_35RYKgDlwC) · [PDF](assets/papers/scholar-07.pdf)
    - Y Ruan, L Guan, L Peng, L Zhao, Y Huang, W Li, X Gao. CNS Neuroscience & Therapeutics 32 (6), e70951, 2026 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：RUAN Y, GUAN L, PENG L, et al. Identification of Major Depressive Disorder Using Multiple Functional Connection Patterns[J]. CNS Neuroscience & Therapeutics, 2026, 32(6): e70951.
-19. 2026 · Electrocardiographic Alterations Combined with Hematological, Biochemical, and Metabolic Profiles Predict Prognosis in Kawasaki Disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:zA6iFVUQeVQC) · [PDF](assets/papers/scholar-08.pdf)
+21. 2026 · Electrocardiographic Alterations Combined with Hematological, Biochemical, and Metabolic Profiles Predict Prognosis in Kawasaki Disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:zA6iFVUQeVQC) · [PDF](assets/papers/scholar-08.pdf)
    - Q Wang, W Li, J Wan, L Wei, Y Xia, Y Hua, K Zhou, D Qie, W Li, Y Li. Journal of Cardiovascular Development and Disease 13 (6), 228, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：WANG Q, LI W, WAN J, et al. Electrocardiographic Alterations Combined with Hematological, Biochemical, and Metabolic Profiles Predict Prognosis in Kawasaki Disease[J]. Journal of Cardiovascular Development and Disease, 2026, 13(6): 228.
-20. 2026 · Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:70eg2SAEIzsC) · [PDF](assets/papers/scholar-09.pdf)
+22. 2026 · Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:70eg2SAEIzsC) · [PDF](assets/papers/scholar-09.pdf)
    - X Chen, Q Zou, Q Cai, X Chen, W Li, Y Wang. PLOS Computational Biology 22 (5), e1014223, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CHEN X, ZOU Q, CAI Q, et al. Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq[J]. PLOS Computational Biology, 2026, 22(5): e1014223.
-21. 2026 · Bridging the modality reliability gap in drug-target interaction prediction via a confidence-aware multimodal fusion framework · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:rO6llkc54NcC) · [PDF](assets/papers/scholar-10.pdf)
+23. 2026 · Bridging the modality reliability gap in drug-target interaction prediction via a confidence-aware multimodal fusion framework · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:rO6llkc54NcC) · [PDF](assets/papers/scholar-10.pdf)
    - J Yang, J Zhang, K Qian, Q Yang, W Li, Z Cheng. Proceedings of the AAAI Conference on Artificial Intelligence 40 (32), 27529 …, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：YANG J, ZHANG J, QIAN K, et al. Bridging the modality reliability gap in drug-target interaction prediction via a confidence-aware multimodal fusion framework[J]. Proceedings of the AAAI Conference on Artificial Intelligence, 2026, 40(32): 27529.
-22. 2026 · Test-time few-shot object detection via dynamic prototype fusion · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ZHo1McVdvXMC) · [PDF](assets/papers/scholar-11.pdf)
+24. 2026 · Test-time few-shot object detection via dynamic prototype fusion · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ZHo1McVdvXMC) · [PDF](assets/papers/scholar-11.pdf)
    - Y Wu, Y Li, H Wei, W Li, Y Tang. IEEE Transactions on Cybernetics, 2026 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：WU Y, LI Y, WEI H, et al. Test-time few-shot object detection via dynamic prototype fusion[J]. IEEE Transactions on Cybernetics, 2026.
-23. 2026 · Cross-modal medical image generation from MRI to PET using robust generative adversarial network · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC)
+25. 2026 · Cross-modal medical image generation from MRI to PET using robust generative adversarial network · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC)
    - Y Yang, B Li, W Cao, X Chen, W Li. Expert Systems with Applications 297, 129287, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：YANG Y, LI B, CAO W, et al. Cross-modal medical image generation from MRI to PET using robust generative adversarial network[J]. Expert Systems with Applications, 2026, 297: 129287.
-24. 2025 · TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:b0M2c_1WBrUC)
+26. 2025 · TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:b0M2c_1WBrUC)
    - R Xie, B Li, W Cao, W Li, X Chen, J Hu. 2025 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2025 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：XIE R, LI B, CAO W, et al. TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6.
-25. 2025 · Attention Transfer Based Hybrid Knowledge Distillation for Multimodal Brain Tumor Segmentation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:fPk4N6BV_jEC)
+27. 2025 · Attention Transfer Based Hybrid Knowledge Distillation for Multimodal Brain Tumor Segmentation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:fPk4N6BV_jEC)
    - H Ma, HS Gan, H Mi, P Xu, Y Liu, W Li. 2025 IEEE International Conference on Big Data (BigData), 7503-7510, 2025 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：MA H, GAN HS, MI H, et al. Attention Transfer Based Hybrid Knowledge Distillation for Multimodal Brain Tumor Segmentation[C]//2025 IEEE International Conference on Big Data (BigData). 2025: 7503-7510.
-26. 2025 · More insights into disruption and decoupling of individual metabolic connectomes in Parkinson's disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:35N4QoGY0k4C)
+28. 2025 · More insights into disruption and decoupling of individual metabolic connectomes in Parkinson's disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:35N4QoGY0k4C)
    - D Li, J Yao, W Li, Z Guo, X Lv, L Chen, J Shi, YC Chen, J Ye. Progress in Neuro-Psychopharmacology and Biological Psychiatry, 111578, 2025 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI D, YAO J, LI W, et al. More insights into disruption and decoupling of individual metabolic connectomes in Parkinson's disease[J]. Progress in Neuro-Psychopharmacology and Biological Psychiatry, 2025: 111578.
-27. 2025 · Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pqnbT2bcN3wC)
+29. 2025 · Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pqnbT2bcN3wC) · [PDF](assets/papers/2025-negative-node-graph-transformer-mdd.pdf)
    - H Song, H Qin, W Li. 2025 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2025 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：SONG H, QIN H, LI W. Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6.
-28. 2025 · MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:g5m5HwL7SMYC)
+30. 2025 · MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:g5m5HwL7SMYC) · [PDF](assets/papers/2025-mvssl-gt.pdf)
    - Y Lu, N Tian, W Li. 2025 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2025 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LU Y, TIAN N, LI W. MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6.
-29. 2025 · Low-light image enhancement using dual cross attention · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:J_g5lzvAfSwC) · [PDF](assets/papers/scholar-17.pdf)
+31. 2025 · Low-light image enhancement using dual cross attention · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:J_g5lzvAfSwC) · [PDF](assets/papers/scholar-17.pdf)
    - Y Ruan, H Ma, D Ma, W Li, X Wang. Engineering Applications of Artificial Intelligence 159, 111501, 2025 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：RUAN Y, MA H, MA D, et al. Low-light image enhancement using dual cross attention[J]. Engineering Applications of Artificial Intelligence, 2025, 159: 111501.
-30. 2025 · Auto-weighted projective one-step multi-view clustering · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:vV6vV6tmYwMC)
+32. 2025 · Auto-weighted projective one-step multi-view clustering · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:vV6vV6tmYwMC)
    - X Mou, W Li, B Li, J Hu. Neurocomputing, 131960, 2025 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：MOU X, LI W, LI B, et al. Auto-weighted projective one-step multi-view clustering[J]. Neurocomputing, 2025: 131960.
-31. 2025 · Revisiting Multi-Modal Alignment: In Distribution View · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:SeFeTyx0c_EC) · [PDF](assets/papers/scholar-19.pdf)
+33. 2025 · Revisiting Multi-Modal Alignment: In Distribution View · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:SeFeTyx0c_EC) · [PDF](assets/papers/scholar-19.pdf)
    - W Li, N Tian, Y Li, Y Tang. 2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC …, 2025 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：LI W, TIAN N, LI Y, et al. Revisiting Multi-Modal Alignment: In Distribution View[C]//2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2025: 6325-6330.
-32. 2025 · Quantitative susceptibility mapping shows alterations of brain iron content in children with autism spectrum disorder: a whole-brain analysis · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:lSLTfruPkqcC) · [PDF](assets/papers/scholar-20.pdf)
+34. 2025 · Quantitative susceptibility mapping shows alterations of brain iron content in children with autism spectrum disorder: a whole-brain analysis · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:lSLTfruPkqcC) · [PDF](assets/papers/scholar-20.pdf)
    - X Xu, Y Li, H Lan, N Ding, W Li, G Zheng, X Song. BMC psychiatry 25 (1), 826, 2025 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：XU X, LI Y, LAN H, et al. Quantitative susceptibility mapping shows alterations of brain iron content in children with autism spectrum disorder: a whole-brain analysis[J]. BMC psychiatry, 2025, 25(1): 826.
-33. 2025 · Leveraging multi-source and heterogeneous signals for fatigue detection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:M05iB0D1s5AC) · [PDF](assets/papers/scholar-22.pdf)
+35. 2025 · Leveraging multi-source and heterogeneous signals for fatigue detection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:M05iB0D1s5AC) · [PDF](assets/papers/scholar-22.pdf)
    - L Cui, Y Wu, T Ying, W Li. arXiv e-prints, arXiv: 2507.16859, 2025 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CUI L, WU Y, YING T, et al. Leveraging multi-source and heterogeneous signals for fatigue detection[PP/OL]. arXiv (2025-07)[2026-10-05]. https://arxiv.org/abs/2507.16859.
-34. 2025 · PSMA PET/CT based multimodal deep learning model for accurate prediction of pelvic lymph-node metastases in prostate cancer patients identified as candidates for extended … · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:O3NaXMp0MMsC) · [PDF](assets/papers/scholar-23.pdf)
+36. 2025 · PSMA PET/CT based multimodal deep learning model for accurate prediction of pelvic lymph-node metastases in prostate cancer patients identified as candidates for extended … · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:O3NaXMp0MMsC) · [PDF](assets/papers/scholar-23.pdf)
    - Q Ma, B Chen, R Seifert, R Zhou, L Xiao, J Yang, A Rominger, K Shi, W Li, .... European Journal of Nuclear Medicine and Molecular Imaging 52 (6), 2063-2075, 2025 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：MA Q, CHEN B, SEIFERT R, et al. PSMA PET/CT based multimodal deep learning model for accurate prediction of pelvic lymph-node metastases in prostate cancer patients identified as candidates for extended pelvic lymph node dissection by preoperative nomograms[J]. European Journal of Nuclear Medicine and Molecular Imaging, 2025, 52(6): 2063-2075.
-35. 2025 · Timestamp calibration for time-series single cell rna-seq expression data · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:isC4tDSrTZIC) · [PDF](assets/papers/scholar-24.pdf)
+37. 2025 · Timestamp calibration for time-series single cell rna-seq expression data · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:isC4tDSrTZIC) · [PDF](assets/papers/scholar-24.pdf)
    - X Chen, S Lin, X Chen, W Li, Y Li. Journal of Molecular Biology 437 (9), 169021, 2025 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CHEN X, LIN S, CHEN X, et al. Timestamp calibration for time-series single cell rna-seq expression data[J]. Journal of Molecular Biology, 2025, 437(9): 169021.
-36. 2025 · Iterative neural networks for improving memory capacity · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bEWYMUwI8FkC)
+38. 2025 · Iterative neural networks for improving memory capacity · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bEWYMUwI8FkC)
    - X Chen, D Lin, Z Li, W Li. Neural Networks 182, 106936, 2025 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：CHEN X, LIN D, LI Z, et al. Iterative neural networks for improving memory capacity[J]. Neural Networks, 2025, 182: 106936.
-37. 2024 · The hidden Markov model reveals the changes in brain dynamics among patients with end-stage renal disease under different dialysis methods · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ldfaerwXgEUC) · [PDF](assets/papers/scholar-26.pdf)
+39. 2024 · The hidden Markov model reveals the changes in brain dynamics among patients with end-stage renal disease under different dialysis methods · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ldfaerwXgEUC) · [PDF](assets/papers/scholar-26.pdf)
    - D Sun, W Li, H Yu, X Chen, C Zhang. Journal of Cyber-Physical-Social Intelligence 3 (1), 10-10, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：SUN D, LI W, YU H, et al. The hidden Markov model reveals the changes in brain dynamics among patients with end-stage renal disease under different dialysis methods[J]. Journal of Cyber-Physical-Social Intelligence, 2024, 3(1): 10-10.
-38. 2024 · An Improved Algorithm for Spiking Neural Networks with Multi-Scale Attention Coding · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NaGl4SEjCO4C)
+40. 2024 · An Improved Algorithm for Spiking Neural Networks with Multi-Scale Attention Coding · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NaGl4SEjCO4C)
    - S Chen, X Chen, W Li. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：CHEN S, CHEN X, LI W. An Improved Algorithm for Spiking Neural Networks with Multi-Scale Attention Coding[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-39. 2024 · Improved domain-adversarial neural networks with mixup and pseudo-labeling · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:BqipwSGYUEgC)
+41. 2024 · Improved domain-adversarial neural networks with mixup and pseudo-labeling · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:BqipwSGYUEgC)
    - X Xiao, X Chen, W Li. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：XIAO X, CHEN X, LI W. Improved domain-adversarial neural networks with mixup and pseudo-labeling[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-40. 2024 · Dynamic Graph Contrastive Learning for Neuro Disease Identification using Resting-State fMRI · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NMxIlDl6LWMC)
+42. 2024 · Dynamic Graph Contrastive Learning for Neuro Disease Identification using Resting-State fMRI · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NMxIlDl6LWMC)
    - Y Jiang, W Li, X Chen. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：JIANG Y, LI W, CHEN X. Dynamic Graph Contrastive Learning for Neuro Disease Identification using Resting-State fMRI[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-41. 2024 · Synthesizing Aβ-PET based on multi-modal neuroimaging fusion for pathological diagnosis of Alzheimer’s disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hMod-77fHWUC)
+43. 2024 · Synthesizing Aβ-PET based on multi-modal neuroimaging fusion for pathological diagnosis of Alzheimer’s disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hMod-77fHWUC)
    - Y Yang, B Li, W Li, H Chen, W Cao. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：YANG Y, LI B, LI W, et al. Synthesizing Aβ-PET based on multi-modal neuroimaging fusion for pathological diagnosis of Alzheimer’s disease[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-42. 2024 · Universum Inspired Graph Contrast Learning for Autism Spectrum Disorder Identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:blknAaTinKkC) · [PDF](assets/papers/scholar-31.pdf)
+44. 2024 · Universum Inspired Graph Contrast Learning for Autism Spectrum Disorder Identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:blknAaTinKkC) · [PDF](assets/papers/scholar-31.pdf)
    - H Qin, X Xu, W Li. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：QIN H, XU X, LI W. Universum Inspired Graph Contrast Learning for Autism Spectrum Disorder Identification[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-43. 2024 · Enhancing Functional Brain Network Construction for Neurological Disorder Diagnosis through Modularity-Driven Regularization · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:JV2RwH3_ST0C) · [PDF](assets/papers/scholar-32.pdf)
+45. 2024 · Enhancing Functional Brain Network Construction for Neurological Disorder Diagnosis through Modularity-Driven Regularization · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:JV2RwH3_ST0C) · [PDF](assets/papers/scholar-32.pdf)
    - D Sun, X Chen, W Li. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：SUN D, CHEN X, LI W. Enhancing Functional Brain Network Construction for Neurological Disorder Diagnosis through Modularity-Driven Regularization[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-44. 2024 · Multi-view comparative self-supervised graph learning for neuro-disease diagnosis using functional brain networks · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:M3NEmzRMIkIC) · [PDF](assets/papers/scholar-33.pdf)
+46. 2024 · Multi-view comparative self-supervised graph learning for neuro-disease diagnosis using functional brain networks · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:M3NEmzRMIkIC) · [PDF](assets/papers/scholar-33.pdf)
    - N Tian, X Xu, W Li. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：TIAN N, XU X, LI W. Multi-view comparative self-supervised graph learning for neuro-disease diagnosis using functional brain networks[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-45. 2024 · Topology-Enhanced Multi-Modal Residual Graph Convolutional Network for Autism Spectrum Disorder Identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:maZDTaKrznsC) · [PDF](assets/papers/scholar-34.pdf)
+47. 2024 · Topology-Enhanced Multi-Modal Residual Graph Convolutional Network for Autism Spectrum Disorder Identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:maZDTaKrznsC) · [PDF](assets/papers/scholar-34.pdf)
    - J Deng, L Guan, W Li. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), 1-6, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：DENG J, GUAN L, LI W. Topology-Enhanced Multi-Modal Residual Graph Convolutional Network for Autism Spectrum Disorder Identification[C]//2024 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2024: 1-6.
-46. 2024 · Efficient and accurate capsule networks with b-spline-based activation functions · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:k_IJM867U9cC)
+48. 2024 · Efficient and accurate capsule networks with b-spline-based activation functions · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:k_IJM867U9cC)
    - L Mou, X Xiao, W Cao, W Li, X Chen. 2024 International Conference on New Trends in Computational Intelligence …, 2024 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：MOU L, XIAO X, CAO W, et al. Efficient and accurate capsule networks with b-spline-based activation functions[C]//2024 International Conference on New Trends in Computational Intelligence. 2024.
-47. 2024 · The characteristic patterns of individual brain susceptibility networks underlie Alzheimer’s disease and white matter hyperintensity-related cognitive impairment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_Qo2XoVZTnwC) · [PDF](assets/papers/scholar-36.pdf)
+49. 2024 · The characteristic patterns of individual brain susceptibility networks underlie Alzheimer’s disease and white matter hyperintensity-related cognitive impairment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_Qo2XoVZTnwC) · [PDF](assets/papers/scholar-36.pdf)
    - H Chen, J Xu, W Li, Z Hu, Z Ke, R Qin, Y Xu. Translational Psychiatry 14 (1), 177, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：CHEN H, XU J, LI W, et al. The characteristic patterns of individual brain susceptibility networks underlie Alzheimer’s disease and white matter hyperintensity-related cognitive impairment[J]. Translational Psychiatry, 2024, 14(1): 177.
-48. 2024 · TIDE: Test-time few-shot object detection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:IWHjjKOFINEC) · [PDF](assets/papers/scholar-37.pdf)
+50. 2024 · TIDE: Test-time few-shot object detection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:IWHjjKOFINEC) · [PDF](assets/papers/scholar-37.pdf)
    - W Li, H Wei, Y Wu, J Yang, Y Ruan, Y Li, Y Tang. IEEE Transactions on Systems, Man, and Cybernetics: Systems 54 (11), 6500-6509, 2024 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：LI W, WEI H, WU Y, et al. TIDE: Test-time few-shot object detection[J]. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2024, 54(11): 6500-6509.
-49. 2024 · Multipattern graph convolutional network-based autism spectrum disorder identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:R3hNpaxXUhUC) · [PDF](assets/papers/scholar-38.pdf)
+51. 2024 · Multipattern graph convolutional network-based autism spectrum disorder identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:R3hNpaxXUhUC) · [PDF](assets/papers/scholar-38.pdf)
    - W Zhou, M Sun, X Xu, Y Ruan, C Sun, W Li, X Gao. Cerebral Cortex 34 (3), bhae064, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：ZHOU W, SUN M, XU X, et al. Multipattern graph convolutional network-based autism spectrum disorder identification[J]. Cerebral Cortex, 2024, 34(3): bhae064.
-50. 2024 · Limbic/paralimbic connection weakening in preschool autism-spectrum disorder based on diffusion basis spectrum imaging · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:TFP_iSt0sucC)
+52. 2024 · Limbic/paralimbic connection weakening in preschool autism-spectrum disorder based on diffusion basis spectrum imaging · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:TFP_iSt0sucC)
    - T Yi, W Li, W Wei, G Wu, G Jiang, X Gao, K Jin. The European journal of neuroscience, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：YI T, LI W, WEI W, et al. Limbic/paralimbic connection weakening in preschool autism-spectrum disorder based on diffusion basis spectrum imaging[J]. The European journal of neuroscience, 2024.
-51. 2024 · Robust support vector machine based on sample screening · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:r0BpntZqJG4C)
+53. 2024 · Robust support vector machine based on sample screening · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:r0BpntZqJG4C) · [PDF](assets/papers/2024-robust-svm-sample-screening.pdf)
    - J Guo, W Li, J Hu. The 14th International Conference on Information Science and Technology, 2024 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：GUO J, LI W, HU J. Robust support vector machine based on sample screening[C]//The 14th International Conference on Information Science and Technology. 2024.
-52. 2024 · Altered intra-and inter-network connectivity in autism spectrum disorder · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:4JMBOYKVnBMC) · [PDF](assets/papers/scholar-41.pdf)
+54. 2024 · Altered intra-and inter-network connectivity in autism spectrum disorder · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:4JMBOYKVnBMC) · [PDF](assets/papers/scholar-41.pdf)
    - R Zhou, C Sun, M Sun, Y Ruan, W Li, X Gao. Aging 16, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：ZHOU R, SUN C, SUN M, et al. Altered intra-and inter-network connectivity in autism spectrum disorder[J]. Aging, 2024, 16.
-53. 2024 · Machine learning models using symptoms and clinical variables to predict coronary artery disease on coronary angiography · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RHpTSmoSYBkC) · [PDF](assets/papers/scholar-42.pdf)
+55. 2024 · Machine learning models using symptoms and clinical variables to predict coronary artery disease on coronary angiography · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RHpTSmoSYBkC) · [PDF](assets/papers/scholar-42.pdf)
    - Y Yu, W Li, J Wu, X Hua, B Jin, H Shi, Q Chen, J Pan. Advances in Interventional Cardiology/Postępy w Kardiologii Interwencyjnej …, 2024 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：YU Y, LI W, WU J, et al. Machine learning models using symptoms and clinical variables to predict coronary artery disease on coronary angiography[J]. Advances in Interventional Cardiology/Postępy w Kardiologii Interwencyjnej, 2024.
-54. 2024 · Towards an accurate autism spectrum disorder diagnosis: multiple connectome views from fMRI data · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hC7cP41nSMkC) · [PDF](assets/papers/scholar-43.pdf)
+56. 2024 · Towards an accurate autism spectrum disorder diagnosis: multiple connectome views from fMRI data · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hC7cP41nSMkC) · [PDF](assets/papers/scholar-43.pdf)
    - J Yang, X Xu, M Sun, Y Ruan, C Sun, W Li, X Gao. Cerebral Cortex 34 (1), bhad477, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：YANG J, XU X, SUN M, et al. Towards an accurate autism spectrum disorder diagnosis: multiple connectome views from fMRI data[J]. Cerebral Cortex, 2024, 34(1): bhad477.
-55. 2024 · Effects of individual metabolic brain network changes co-affected by T2DM and aging on the probabilities of T2DM: protective and risk factors · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:qUcmZB5y_30C)
+57. 2024 · Effects of individual metabolic brain network changes co-affected by T2DM and aging on the probabilities of T2DM: protective and risk factors · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:qUcmZB5y_30C)
    - YL Li, JJ Wu, WK Li, X Gao, D Wei, X Xue, XY Hua, MX Zheng, JG Xu. Cerebral Cortex 34 (1), bhad439, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI YL, WU JJ, LI WK, et al. Effects of individual metabolic brain network changes co-affected by T2DM and aging on the probabilities of T2DM: protective and risk factors[J]. Cerebral Cortex, 2024, 34(1): bhad439.
-56. 2024 · Topological properties analysis and identification of mild cognitive impairment based on individual morphological brain network connectome · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ZeXyd9-uunAC)
+58. 2024 · Topological properties analysis and identification of mild cognitive impairment based on individual morphological brain network connectome · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ZeXyd9-uunAC)
    - X Xu, P Chen, W Li, Y Xiang, Z Xie, Q Yu, Y Tang, P Wang. Cerebral Cortex 34 (1), bhad450, 2024 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：XU X, CHEN P, LI W, et al. Topological properties analysis and identification of mild cognitive impairment based on individual morphological brain network connectome[J]. Cerebral Cortex, 2024, 34(1): bhad450.
-57. 2023 · Wavelet transform-based frequency self-adaptive model for functional brain network · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:L8Ckcad2t8MC)
+59. 2023 · Wavelet transform-based frequency self-adaptive model for functional brain network · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:L8Ckcad2t8MC)
    - Y Ding, X Xu, L Peng, L Zhang, W Li, W Cao, X Gao. Cerebral Cortex 33 (22), 11181-11194, 2023 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：DING Y, XU X, PENG L, et al. Wavelet transform-based frequency self-adaptive model for functional brain network[J]. Cerebral Cortex, 2023, 33(22): 11181-11194.
-58. 2023 · PageRank algorithm based on dynamic damping factor · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:mB3voiENLucC)
+60. 2023 · PageRank algorithm based on dynamic damping factor · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:mB3voiENLucC)
    - Z HaoLin, H Jin, L WeiKai. 2023 International Conference on Cyber-Physical Social Intelligence (ICCSI …, 2023 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：ZHENG H, HU J, LI W. PageRank algorithm based on dynamic damping factor[C]//2023 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2023.
-59. 2023 · An improved AdaBoost method in imbalanced data Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hFOr9nPyWt4C)
+61. 2023 · An improved AdaBoost method in imbalanced data Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:hFOr9nPyWt4C)
    - T Li, X Chen, W Li. 2023 International Conference on Cyber-Physical Social Intelligence (ICCSI …, 2023 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：LI T, CHEN X, LI W. An improved AdaBoost method in imbalanced data Learning[C]//2023 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2023.
-60. 2023 · Minimum error entropy high-order extended Kalman filter · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:-f6ydRqryjwC)
+62. 2023 · Minimum error entropy high-order extended Kalman filter · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:-f6ydRqryjwC)
    - Z Cheng, X Chen, H Li, W Li, D Lin. 2023 International Conference on Cyber-Physical Social Intelligence (ICCSI …, 2023 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：CHENG Z, CHEN X, LI H, et al. Minimum error entropy high-order extended Kalman filter[C]//2023 International Conference on Cyber-Physical Social Intelligence (ICCSI). 2023.
-61. 2023 · New insights into the disorder of brain connectivity in schizophrenia · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:7PzlFSSx8tAC) · [PDF](assets/papers/scholar-50.pdf)
+63. 2023 · New insights into the disorder of brain connectivity in schizophrenia · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:7PzlFSSx8tAC) · [PDF](assets/papers/scholar-50.pdf)
    - W Li, MM Al-Amin, A Nair. Frontiers in Neuroimaging 2, 1266695, 2023 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, AL-AMIN MM, NAIR A. New insights into the disorder of brain connectivity in schizophrenia[J]. Frontiers in Neuroimaging, 2023, 2: 1266695.
-62. 2023 · The reconfiguration pattern of individual brain metabolic connectome for Parkinson's disease identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:roLk4NBRz8UC) · [PDF](assets/papers/scholar-51.pdf)
+64. 2023 · The reconfiguration pattern of individual brain metabolic connectome for Parkinson's disease identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:roLk4NBRz8UC) · [PDF](assets/papers/scholar-51.pdf)
    - W Li, Y Tang, L Peng, Z Wang, S Hu, X Gao. MedComm 4 (4), e305, 2023 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, TANG Y, PENG L, et al. The reconfiguration pattern of individual brain metabolic connectome for Parkinson's disease identification[J]. MedComm, 2023, 4(4): e305.
-63. 2023 · TIToK: A solution for bi-imbalanced unsupervised domain adaptation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:QIV2ME_5wuYC) · [PDF](assets/papers/scholar-52.pdf)
+65. 2023 · TIToK: A solution for bi-imbalanced unsupervised domain adaptation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:QIV2ME_5wuYC) · [PDF](assets/papers/scholar-52.pdf)
    - Y Wang, Q Chen, Y Liu, W Li, S Chen. Neural Networks 164, 81-90, 2023 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：WANG Y, CHEN Q, LIU Y, et al. TIToK: A solution for bi-imbalanced unsupervised domain adaptation[J]. Neural Networks, 2023, 164: 81-90.
-64. 2023 · Clinical application of machine learning methods in psychiatric disorders · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dhFuZR0502QC) · [PDF](assets/papers/scholar-53.pdf)
+66. 2023 · Clinical application of machine learning methods in psychiatric disorders · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dhFuZR0502QC) · [PDF](assets/papers/scholar-53.pdf)
    - X Liu, Z Xu, W Li, Z Zhou, X Jia. Frontiers in psychiatry 14, 1209615, 2023 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：LIU X, XU Z, LI W, et al. Clinical application of machine learning methods in psychiatric disorders[J]. Frontiers in psychiatry, 2023, 14: 1209615.
-65. 2023 · Functional and structural brain network construction, representation and application · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:9ZlFYXVOiuMC) · [PDF](assets/papers/scholar-54.pdf)
+67. 2023 · Functional and structural brain network construction, representation and application · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:9ZlFYXVOiuMC) · [PDF](assets/papers/scholar-54.pdf)
    - W Li, Z Wang, S Hu, C Chen, M Liu. Frontiers in neuroscience 17, 2023 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, WANG Z, HU S, et al. Functional and structural brain network construction, representation and application[J]. Frontiers in neuroscience, 2023, 17.
-66. 2022 · Unsupervised domain adaptation with progressive adaptation of subspaces · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:W7OEmFMy1HYC) · [PDF](assets/papers/scholar-55.pdf)
+68. 2022 · Unsupervised domain adaptation with progressive adaptation of subspaces · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:W7OEmFMy1HYC) · [PDF](assets/papers/scholar-55.pdf)
    - W Li, S Chen. Pattern Recognition 132, 108918, 2022 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：LI W, CHEN S. Unsupervised domain adaptation with progressive adaptation of subspaces[J]. Pattern Recognition, 2022, 132: 108918.
-67. 2022 · Jacobian norm for unsupervised source-free domain adaptation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Zph67rFs4hoC) · [PDF](assets/papers/scholar-56.pdf)
+69. 2022 · Jacobian norm for unsupervised source-free domain adaptation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Zph67rFs4hoC) · [PDF](assets/papers/scholar-56.pdf)
    - W Li, M Cao, S Chen. arXiv preprint arXiv:2204.03467, 2022 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：LI W, CAO M, CHEN S. Jacobian norm for unsupervised source-free domain adaptation[PP/OL]. arXiv (2022-04)[2026-10-05]. https://arxiv.org/abs/2204.03467.
-68. 2022 · Machine learning-derived multimodal neuroimaging of presurgical target area to predict individual's seizure outcomes after epilepsy surgery · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YOwf2qJgpHMC) · [PDF](assets/papers/scholar-57.pdf)
+70. 2022 · Machine learning-derived multimodal neuroimaging of presurgical target area to predict individual's seizure outcomes after epilepsy surgery · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YOwf2qJgpHMC) · [PDF](assets/papers/scholar-57.pdf)
    - Y Tang, W Li, L Tao, J Li, T Long, Y Li, D Chen, S Hu. Frontiers in Cell and Developmental Biology 9, 669795, 2022 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：TANG Y, LI W, TAO L, et al. Machine learning-derived multimodal neuroimaging of presurgical target area to predict individual's seizure outcomes after epilepsy surgery[J]. Frontiers in Cell and Developmental Biology, 2022, 9: 669795.
-69. 2022 · Human-Guided Functional Connectivity Network Estimation for Chronic Tinnitus Identification: A Modularity View · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:aqlVkmm33-oC) · [PDF](assets/papers/scholar-58.pdf)
+71. 2022 · Human-Guided Functional Connectivity Network Estimation for Chronic Tinnitus Identification: A Modularity View · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:aqlVkmm33-oC) · [PDF](assets/papers/scholar-58.pdf)
    - WK Li, YC Chen, XW Xu, X Wang, X Gao. IEEE journal of biomedical and health informatics, 2022 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI WK, CHEN YC, XU XW, et al. Human-Guided Functional Connectivity Network Estimation for Chronic Tinnitus Identification: A Modularity View[J]. IEEE journal of biomedical and health informatics, 2022.
-70. 2022 · Partial Domain Adaptation without Domain Alignment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:8k81kl-MbHgC) · [PDF](assets/papers/scholar-59.pdf)
+72. 2022 · Partial Domain Adaptation without Domain Alignment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:8k81kl-MbHgC) · [PDF](assets/papers/scholar-59.pdf)
    - W Li, S Chen. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2022 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：LI W, CHEN S. Partial Domain Adaptation without Domain Alignment[J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2022.
-71. 2022 · Machine learning based on the multimodal connectome can predict the preclinical stage of Alzheimer’s disease: a preliminary study · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Se3iqnhoufwC) · [PDF](assets/papers/scholar-60.pdf)
+73. 2022 · Machine learning based on the multimodal connectome can predict the preclinical stage of Alzheimer’s disease: a preliminary study · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Se3iqnhoufwC) · [PDF](assets/papers/scholar-60.pdf)
    - H Chen, W Li, X Sheng, Q Ye, H Zhao, Y Xu, F Bai, .... European Radiology 32 (1), 448-459, 2022 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：CHEN H, LI W, SHENG X, et al. Machine learning based on the multimodal connectome can predict the preclinical stage of Alzheimer’s disease: a preliminary study[J]. European Radiology, 2022, 32(1): 448-459.
-72. 2021 · Multiple connection pattern combination from single-mode data for mild cognitive impairment identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:M3ejUd6NZC8C) · [PDF](assets/papers/scholar-61.pdf)
+74. 2021 · Multiple connection pattern combination from single-mode data for mild cognitive impairment identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:M3ejUd6NZC8C) · [PDF](assets/papers/scholar-61.pdf)
    - W Li, X Xu, Z Wang, L Peng, P Wang, X Gao. Frontiers in Cell and Developmental Biology 9, 782727, 2021 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, XU X, WANG Z, et al. Multiple connection pattern combination from single-mode data for mild cognitive impairment identification[J]. Frontiers in Cell and Developmental Biology, 2021, 9: 782727.
-73. 2021 · Morphological, structural, and functional networks highlight the role of the cortical-subcortical circuit in individuals with subjective cognitive decline · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:5nxA0vEk-isC) · [PDF](assets/papers/scholar-62.pdf)
+75. 2021 · Morphological, structural, and functional networks highlight the role of the cortical-subcortical circuit in individuals with subjective cognitive decline · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:5nxA0vEk-isC) · [PDF](assets/papers/scholar-62.pdf)
    - X Xu, T Wang, W Li, H Li, B Xu, M Zhang, L Yue, P Wang, S Xiao. Frontiers in Aging Neuroscience 13, 688113, 2021 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：XU X, WANG T, LI W, et al. Morphological, structural, and functional networks highlight the role of the cortical-subcortical circuit in individuals with subjective cognitive decline[J]. Frontiers in Aging Neuroscience, 2021, 13: 688113.
-74. 2021 · Characteristics of multimodal brain connectomics in patients with schizophrenia and the unaffected first-degree relatives · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:LkGwnXOMwfcC) · [PDF](assets/papers/scholar-63.pdf)
+76. 2021 · Characteristics of multimodal brain connectomics in patients with schizophrenia and the unaffected first-degree relatives · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:LkGwnXOMwfcC) · [PDF](assets/papers/scholar-63.pdf)
    - X Lin, WK Li, G Dong, Q Wang, H Sun, J Shi, Y Fan, P Li, L Lu. Frontiers in cell and developmental biology 9, 631864, 2021 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LIN X, LI WK, DONG G, et al. Characteristics of multimodal brain connectomics in patients with schizophrenia and the unaffected first-degree relatives[J]. Frontiers in cell and developmental biology, 2021, 9: 631864.
-75. 2020 · Leave zero out: Towards a no-cross-validation approach for model selection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_kc_bZDykSQC) · [PDF](assets/papers/scholar-64.pdf)
+77. 2020 · Leave zero out: Towards a no-cross-validation approach for model selection · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_kc_bZDykSQC) · [PDF](assets/papers/scholar-64.pdf)
    - W Li, C Geng, S Chen. arXiv preprint arXiv:2012.13309, 2020 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：LI W, GENG C, CHEN S. Leave zero out: Towards a no-cross-validation approach for model selection[PP/OL]. arXiv (2020-12)[2026-10-05]. https://arxiv.org/abs/2012.13309.
-76. 2020 · Effective and accurate diagnosis of subjective cognitive decline based on functional connection and graph theory view · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:eQOLeE2rZwMC) · [PDF](assets/papers/scholar-65.pdf)
+78. 2020 · Effective and accurate diagnosis of subjective cognitive decline based on functional connection and graph theory view · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:eQOLeE2rZwMC) · [PDF](assets/papers/scholar-65.pdf)
    - X Xu, W Li, M Tao, Z Xie, X Gao, L Yue, P Wang. Frontiers in neuroscience 14, 577887, 2020 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：XU X, LI W, TAO M, et al. Effective and accurate diagnosis of subjective cognitive decline based on functional connection and graph theory view[J]. Frontiers in neuroscience, 2020, 14: 577887.
-77. 2020 · Functional connectivity network estimation with an inter-similarity prior for mild cognitive impairment classification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YsMSGLbcyi4C) · [PDF](assets/papers/scholar-66.pdf)
+79. 2020 · Functional connectivity network estimation with an inter-similarity prior for mild cognitive impairment classification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YsMSGLbcyi4C) · [PDF](assets/papers/scholar-66.pdf)
    - W Li, X Xu, W Jiang, P Wang, X Gao. Aging (Albany NY) 12 (17), 17328, 2020 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, XU X, JIANG W, et al. Functional connectivity network estimation with an inter-similarity prior for mild cognitive impairment classification[J]. Aging (Albany NY), 2020, 12(17): 17328.
-78. 2020 · The effect of jet lag on the human brain: A neuroimaging study · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:d1gkVwhDpl0C) · [PDF](assets/papers/scholar-67.pdf)
+80. 2020 · The effect of jet lag on the human brain: A neuroimaging study · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:d1gkVwhDpl0C) · [PDF](assets/papers/scholar-67.pdf)
    - F Zhang, W Li, H Li, S Gao, JA Sweeney, Z Jia, Q Gong. Human brain mapping 41 (9), 2281-2291, 2020 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：ZHANG F, LI W, LI H, et al. The effect of jet lag on the human brain: A neuroimaging study[J]. Human brain mapping, 2020, 41(9): 2281-2291.
-79. 2020 · Group similarity constraint functional brain network estimation for mild cognitive impairment classification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:9yKSN-GCB0IC) · [PDF](assets/papers/scholar-68.pdf)
+81. 2020 · Group similarity constraint functional brain network estimation for mild cognitive impairment classification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:9yKSN-GCB0IC) · [PDF](assets/papers/scholar-68.pdf)
    - X Gao, X Xu, X Hua, P Wang, W Li, R Li. Frontiers in Neuroscience 14, 165, 2020 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：GAO X, XU X, HUA X, et al. Group similarity constraint functional brain network estimation for mild cognitive impairment classification[J]. Frontiers in Neuroscience, 2020, 14: 165.
-80. 2020 · Feature selection and combination of information in the functional brain connectome for discrimination of mild cognitive impairment and analyses of altered brain patterns · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:IjCSPb-OGe4C) · [PDF](assets/papers/scholar-69.pdf)
+82. 2020 · Feature selection and combination of information in the functional brain connectome for discrimination of mild cognitive impairment and analyses of altered brain patterns · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:IjCSPb-OGe4C) · [PDF](assets/papers/scholar-69.pdf)
    - X Xu, W Li, J Mei, M Tao, X Wang, Q Zhao, X Liang, W Wu, D Ding, .... Frontiers in aging neuroscience 12, 28, 2020 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：XU X, LI W, MEI J, et al. Feature selection and combination of information in the functional brain connectome for discrimination of mild cognitive impairment and analyses of altered brain patterns[J]. Frontiers in aging neuroscience, 2020, 12: 28.
-81. 2020 · 时滞可交换四元数神经网络稳定性分析 · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:3fE2CSJIrl8C) · [PDF](assets/papers/scholar-70.pdf)
+83. 2020 · 时滞可交换四元数神经网络稳定性分析 · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:3fE2CSJIrl8C) · [PDF](assets/papers/scholar-70.pdf)
    - 林东源， 陈晓丰， 孙文涛， 李伟凯， 夏砚楠. 智能科学与技术学报 2 (1), 80-87, 2020 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：林东源，陈晓丰，孙文涛，等. 时滞可交换四元数神经网络稳定性分析[J]. 智能科学与技术学报, 2020, 2(1): 80-87.
-82. 2019 · Toward a better estimation of functional brain network for mild cognitive impairment identification: a transfer learning view · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:u-x6o8ySG0sC) · [PDF](assets/papers/scholar-71.pdf)
+84. 2019 · Toward a better estimation of functional brain network for mild cognitive impairment identification: a transfer learning view · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:u-x6o8ySG0sC) · [PDF](assets/papers/scholar-71.pdf)
    - W Li, L Zhang, L Qiao, D Shen. IEEE journal of biomedical and health informatics 24 (4), 1160-1168, 2019 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, ZHANG L, QIAO L, et al. Toward a better estimation of functional brain network for mild cognitive impairment identification: a transfer learning view[J]. IEEE journal of biomedical and health informatics, 2019, 24(4): 1160-1168.
-83. 2019 · The altered reconfiguration pattern of brain modular architecture regulates cognitive function in cerebral small vessel disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:zYLM7Y9cAGgC) · [PDF](assets/papers/scholar-72.pdf)
+85. 2019 · The altered reconfiguration pattern of brain modular architecture regulates cognitive function in cerebral small vessel disease · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:zYLM7Y9cAGgC) · [PDF](assets/papers/scholar-72.pdf)
    - R Liu, H Chen, R Qin, Y Gu, X Chen, J Zou, YC Jiang, W Li, F Bai, .... Frontiers in neurology 10, 324, 2019 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LIU R, CHEN H, QIN R, et al. The altered reconfiguration pattern of brain modular architecture regulates cognitive function in cerebral small vessel disease[J]. Frontiers in neurology, 2019, 10: 324.
-84. 2019 · Functional brain network estimation with time series self-scrubbing · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:u5HHmVD_uO8C) · [PDF](assets/papers/scholar-73.pdf)
+86. 2019 · Functional brain network estimation with time series self-scrubbing · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:u5HHmVD_uO8C) · [PDF](assets/papers/scholar-73.pdf)
    - W Li, L Qiao, L Zhang, Z Wang, D Shen. IEEE journal of biomedical and health informatics 23 (6), 2494-2504, 2019 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, QIAO L, ZHANG L, et al. Functional brain network estimation with time series self-scrubbing[J]. IEEE journal of biomedical and health informatics, 2019, 23(6): 2494-2504.
-85. 2019 · 用于轻度认知障碍诊断的群体相似约束功能脑网络建模方法 · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Tyk-4Ss8FVUC) · [PDF](assets/papers/scholar-74.pdf)
+87. 2019 · 用于轻度认知障碍诊断的群体相似约束功能脑网络建模方法 · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Tyk-4Ss8FVUC) · [PDF](assets/papers/scholar-74.pdf)
    - 李伟凯， 高欣， 纪同俭， 王政霞. 收藏 2, 2019 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：李伟凯，高欣，纪同俭，等. 用于轻度认知障碍诊断的群体相似约束功能脑网络建模方法[J]. 智能科学与技术学报, 2019(2).
-86. 2018 · 一种自适应分数阶偏微分图像增强模型. · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Y0pCki6q_DkC)
+88. 2018 · 一种自适应分数阶偏微分图像增强模型. · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:Y0pCki6q_DkC)
    - 李伟凯， 王政霞， 蒋伟. Computer Engineering & Science/Jisuanji Gongcheng yu Kexue 40 (4), 699, 2018 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：李伟凯，王政霞，蒋伟. 一种自适应分数阶偏微分图像增强模型[J]. Computer Engineering & Science/Jisuanji Gongcheng yu Kexue, 2018, 40(4): 699.
-87. 2018 · Simultaneous estimation of low-and high-order functional connectivity for identifying mild cognitive impairment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:WF5omc3nYNoC) · [PDF](assets/papers/scholar-76.pdf)
+89. 2018 · Simultaneous estimation of low-and high-order functional connectivity for identifying mild cognitive impairment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:WF5omc3nYNoC) · [PDF](assets/papers/scholar-76.pdf)
    - Y Zhou, L Qiao, W Li, L Zhang, D Shen. Frontiers in neuroinformatics 12, 337293, 2018 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：ZHOU Y, QIAO L, LI W, et al. Simultaneous estimation of low-and high-order functional connectivity for identifying mild cognitive impairment[J]. Frontiers in neuroinformatics, 2018, 12: 337293.
-88. 2017 · Remodeling Pearson's correlation for functional brain network estimation and autism spectrum disorder identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:2osOgNQ5qMEC) · [PDF](assets/papers/scholar-77.pdf)
+90. 2017 · Remodeling Pearson's correlation for functional brain network estimation and autism spectrum disorder identification · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:2osOgNQ5qMEC) · [PDF](assets/papers/scholar-77.pdf)
    - W Li, Z Wang, L Zhang, L Qiao, D Shen. Frontiers in neuroinformatics 11, 55, 2017 · 方向：脑网络与神经疾病
    - 简历引文（GB/T 7714—2025）：LI W, WANG Z, ZHANG L, et al. Remodeling Pearson's correlation for functional brain network estimation and autism spectrum disorder identification[J]. Frontiers in neuroinformatics, 2017, 11: 55.
-89. Kola: Carefully benchmarking world knowledge of large language models, 2024 · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:3s1wT3WcHBgC) · [PDF](assets/papers/scholar-78.pdf)
+91. Kola: Carefully benchmarking world knowledge of large language models, 2024 · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:3s1wT3WcHBgC) · [PDF](assets/papers/scholar-78.pdf)
    - J Yu, X Wang, S Tu, S Cao, D Zhang-Li, X Lv, H Peng, Z Yao, X Zhang, .... URL https://arxiv. org/abs/2306.09296 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：YU J, WANG X, TU S, et al. Kola: Carefully benchmarking world knowledge of large language models[PP/OL]. arXiv (2023-06)[2026-10-05]. https://arxiv.org/abs/2306.09296.
-90. An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RGFaLdJalmkC)
+92. An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RGFaLdJalmkC) · [PDF](assets/papers/snn-dataset-distillation-ssrn-4836784.pdf)
    - S Chen, X Chen, W Cao, W Li. Available at SSRN 4836784 · 方向：智能算法与模型
    - 简历引文（GB/T 7714—2025）：CHEN S, CHEN X, CAO W, et al. An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation[PP/OL]. SSRN[2026-10-05]. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4836784.
-91. Graph Adversarial Discriminative Domain Adaptation with Category-Level Alignment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YFjsv_pBGBYC)
+93. Graph Adversarial Discriminative Domain Adaptation with Category-Level Alignment · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YFjsv_pBGBYC)
    - X Xiao, X Chen, W Li, Z Li, W Cao, S Zhang. Available at SSRN 4898772 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：XIAO X, CHEN X, LI W, et al. Graph Adversarial Discriminative Domain Adaptation with Category-Level Alignment[PP/OL]. SSRN[2026-10-05]. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4898772.

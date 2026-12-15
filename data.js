@@ -73,7 +73,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "brain",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:P5F9QuxV20EC",
-      "gbtCitation": "LI W, QIN H, ZHAI J, et al. Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+      "gbtCitation": "LI W, QIN H, ZHAI J, et al. Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.",
+      "file": "assets/papers/2026-scd-self-adaptive-sample-selection.pdf"
     },
     {
       "title": "Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection",
@@ -100,7 +101,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "vision",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC",
-      "gbtCitation": "SONG H, LI W, LU Y, et al. PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+      "gbtCitation": "SONG H, LI W, LU Y, et al. PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.",
+      "file": "assets/papers/2026-physdec-sb.pdf"
     },
     {
       "title": "Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning",
@@ -139,6 +141,26 @@ window.SITE_DATA = {
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pyW8ca7W8N0C",
       "gbtCitation": "QIN H, HONG G, MA D, et al. Universum Inspired Graph Contrast Learning for Major Depressive Disorder Identification: In Functional Brain Network View[J]. CNS Neuroscience & Therapeutics, 2026, 32(9): e71158.",
       "file": "assets/papers/scholar-01.pdf"
+    },
+    {
+      "title": "Trusted Multi-View Learning for MCI Diagnosis via Multi-Scale Brain Functional Connectivity",
+      "year": 2026,
+      "citation": "W Feng, L Zhang, L Qiao, T Chen, X Xu, L Xu, W Li, KA Aleksandrovich. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2026",
+      "kind": "Google Scholar",
+      "area": "brain",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XEfV8mkAAAAJ&citation_for_view=XEfV8mkAAAAJ:KxtntwgDAa4C",
+      "gbtCitation": "FENG W, ZHANG L, QIAO L, et al. Trusted Multi-View Learning for MCI Diagnosis via Multi-Scale Brain Functional Connectivity[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6.",
+      "file": "assets/papers/2026-trusted-multiview-mci.pdf"
+    },
+    {
+      "title": "BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning",
+      "year": 2026,
+      "citation": "H Song, Y Lu, W Li. 20th International Conference on Innovative Computing, Information and Control (ICICIC 2026), 2026. Author-provided conference manuscript.",
+      "gbtCitation": "SONG H, LU Y, LI W. BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning[C]//20th International Conference on Innovative Computing, Information and Control (ICICIC 2026). 2026.",
+      "kind": "Author-provided manuscript",
+      "area": "medical",
+      "scholar": "",
+      "file": "assets/papers/2026-bridgenaf-ct.pdf"
     },
     {
       "title": "Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement",
@@ -308,7 +330,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "brain",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pqnbT2bcN3wC",
-      "gbtCitation": "SONG H, QIN H, LI W. Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6."
+      "gbtCitation": "SONG H, QIN H, LI W. Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6.",
+      "file": "assets/papers/2025-negative-node-graph-transformer-mdd.pdf"
     },
     {
       "title": "MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning",
@@ -317,7 +340,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "brain",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:g5m5HwL7SMYC",
-      "gbtCitation": "LU Y, TIAN N, LI W. MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6."
+      "gbtCitation": "LU Y, TIAN N, LI W. MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning[C]//2025 International Conference on Cyber-Physical Social Intelligence (CPSI). 2025: 1-6.",
+      "file": "assets/papers/2025-mvssl-gt.pdf"
     },
     {
       "title": "Low-light image enhancement using dual cross attention",
@@ -538,7 +562,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "methods",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:r0BpntZqJG4C",
-      "gbtCitation": "GUO J, LI W, HU J. Robust support vector machine based on sample screening[C]//The 14th International Conference on Information Science and Technology. 2024."
+      "gbtCitation": "GUO J, LI W, HU J. Robust support vector machine based on sample screening[C]//The 14th International Conference on Information Science and Technology. 2024.",
+      "file": "assets/papers/2024-robust-svm-sample-screening.pdf"
     },
     {
       "title": "Altered intra-and inter-network connectivity in autism spectrum disorder",
@@ -926,7 +951,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "methods",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RGFaLdJalmkC",
-      "gbtCitation": "CHEN S, CHEN X, CAO W, et al. An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation[PP/OL]. SSRN[2026-10-05]. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4836784."
+      "gbtCitation": "CHEN S, CHEN X, CAO W, et al. An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation[PP/OL]. SSRN[2026-10-05]. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4836784.",
+      "file": "assets/papers/snn-dataset-distillation-ssrn-4836784.pdf"
     },
     {
       "title": "Graph Adversarial Discriminative Domain Adaptation with Category-Level Alignment",
@@ -1341,9 +1367,10 @@ window.SITE_DATA = {
         },
         {
           "name": {
-            "zh": "中国指挥与控制学会具身智能专委会副秘书长",
-            "en": "Deputy Secretary-General, CICC Embodied Intelligence Committee"
-          }
+            "zh": "中国指挥与控制学会具身智能专业委员会副总干事",
+            "en": "Deputy Director-General, Embodied Intelligence Technical Committee, Chinese Institute of Command and Control (CICC)"
+          },
+          "file": "assets/service/2026-cicc-embodied-intelligence-deputy-director-general.pdf"
         },
         {
           "name": {
@@ -1827,6 +1854,19 @@ window.SITE_DATA = {
     }
   ],
   "news": [
+    {
+      "year": 2026,
+      "title": {
+        "zh": "李伟凯教授获聘中国指挥与控制学会具身智能专业委员会副总干事",
+        "en": "Professor Weikai Li appointed Deputy Director-General of the CICC Embodied Intelligence Technical Committee"
+      },
+      "detail": {
+        "zh": "李伟凯教授获聘中国指挥与控制学会具身智能专业委员会副总干事，任期为2026年12月至2028年11月。",
+        "en": "Professor Weikai Li has been appointed Deputy Director-General of the Embodied Intelligence Technical Committee of the Chinese Institute of Command and Control (CICC), serving from December 2026 to November 2028."
+      },
+      "file": "assets/service/2026-cicc-embodied-intelligence-deputy-director-general.pdf",
+      "image": "assets/news/2026-cicc-embodied-intelligence-deputy-director-general.jpg"
+    },
     {
       "year": 2026,
       "title": {

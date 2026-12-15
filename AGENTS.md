@@ -14,7 +14,7 @@
 | `styles.css` | 两个首页的视觉样式。延续现有版式，使用黑、红、蓝三色体系。 |
 | `cv-builder/` | 可勾选条目的简历生成器；`builder.js` 使用 `data.js`，`builder.css` 规定打印 A4 页面。 |
 | `assets/` | 公开下载文件。`papers/` 为论文，`awards/` 为获奖材料，`projects/` 为项目证明，`service/` 为学术兼职证明。 |
-| `scholar-publications.json` | Google Scholar 论文记录的本地快照；当前快照日期为 2026-11-29。 |
+| `scholar-publications.json` | Google Scholar 论文记录的本地快照；完整快照日期为 2026-11-29，2026-12-15 单独补充 1 条。 |
 | `FULLTEXT_SEARCH_AUDIT.md` | 2026-11-29 对全部 36 篇待补论文的逐篇来源、检索与下载限制记录，继续补全文时先查。 |
 | `PUBLICATION_SOURCES.md` | 补充全文的原始下载来源、版本及核对说明，后续补全文时追加。 |
 | `missing-papers.md`、`assets/missing-papers.pdf`、`assets/missing-papers.xlsx` | 尚未找到可确认匹配全文的论文清单，论文变动时应同步更新。 |
@@ -41,17 +41,18 @@
 - 中英文首页的定制简历入口只保留页脚一处，不要在首屏按钮或头像侧栏重复加入。
 - 手机布局的学术经历、获奖栏使用固定像素行距；不要在单列网格中沿用百分比 `gap`，否则长列表会溢出并盖住页脚。页脚链接在手机上为两列，底部预留安全间距。主页照片按当前方形原图比例展示头部及上半身，手机上与联系方式并排。
 - 首页与简历使用同一套黑、红、蓝配色：深灰黑 `#202329`／`#2d3239` 为文字与导航，红 `#a12f35` 为重点标识，蓝 `#163a78` 为链接和章节标题。网页预览、打印版、静态中英文 PDF 应保持一致。参考配色来自 <https://yunzhuli.github.io/>，不复制其版式。
-- 截至 2026-11-29，主页收录 Google Scholar 论文 91 篇，其中 55 篇有本地全文、36 篇待补；指导学生获奖 21 项。这些数字是当时快照，更新时重新核对。作者预印本可以关联，但应核对题名、作者和版本，并在 `PUBLICATION_SOURCES.md` 标明；不要用更名后的新版本替代旧题名预印本而不作核查。
+- 截至 2026-12-15，主页收录论文 93 篇（92 条已核对 Scholar 记录、1 篇用户提供的 BridgeNAF-CT 会议稿），其中 63 篇有本地全文、30 篇待补；指导学生获奖 22 项。这些数字是当时快照，更新时重新核对。作者预印本可以关联，但应核对题名、作者和版本，并在 `PUBLICATION_SOURCES.md` 标明；不要用更名后的新版本替代旧题名预印本而不作核查。
 
 ## 更新数据的方法
 
 日常维护优先双击 `start-manager.command`，在本机管理页面修改。PDF 必须从对应条目的编辑表单上传，上传后自动填入材料字段，保存条目后才能发布；未关联到条目的新 PDF 会被发布检查拦下。页面保存会校验双语字段、论文分类与 Scholar 链接、关联 PDF 的 A4 尺寸和 5 MB 大小；自动重做相关清单、静态简历 PDF、索引和修改记录。保存只是本地修改，需要再到“提交到 GitHub”勾选文件并发布。不要把管理页面本身当成公开后台；GitHub Pages 仍是静态站点。若手工修改页面或数据，也要同步更新 `CONTENT_INDEX.md`、相关 PDF 和清单。
 
-管理页面编辑“学术经历”时，保持之前概括的结构；研究方向标题由论文的五个分类控制，页面只允许修改说明。`scholar-publications.json` 是 2026-11-29 采集快照，后续新增论文应核对 Google Scholar，并注明新的核查日期，不要把历史快照误当作实时列表。仓库内的 `data.js` 与中英文首页是发布版本；父目录旧材料整理脚本的输出不能直接覆盖它们。
+管理页面编辑“学术经历”时，保持之前概括的结构；研究方向标题由论文的五个分类控制，页面只允许修改说明。`scholar-publications.json` 是 2026-11-29 完整采集快照，2026-12-15 单独补充 Trusted Multi-View 一条，后续新增论文应核对 Google Scholar，并注明新的核查日期，不要把历史快照误当作实时列表。仓库内的 `data.js` 与中英文首页是发布版本；父目录旧材料整理脚本的输出不能直接覆盖它们。
 
 `data.js` 的顶层对象是 `window.SITE_DATA`。多数可翻译文字使用 `{ "zh": "…", "en": "…" }`；论文题名、引文通常直接用字符串。文件链接写成以站点根目录为基准的 `assets/...` 路径；`app.js` 会处理中文子路径，不要把 `/cn/` 拼进材料路径。
 
 - **论文**：在 `publications` 中维护 `title`、`year`、`citation`、`gbtCitation`、`area`、`scholar`，确认有全文后才加 `file`。`area` 必须是 `areas` 中的键。更新 Scholar 记录时也更新 `scholar-publications.json` 和三种待补清单。不要仅凭相似文件名匹配论文。
+- BridgeNAF-CT 按用户明确提供的 ICICIC 2026 作者稿收录，尚未找到专属 Scholar 记录，`kind` 为 `Author-provided manuscript`、`scholar` 留空。不要虚构引用 ID 或标为正式出版；待核实后再补真实链接。现有管理表单不支持此例外，在核实 Scholar 前直接维护该条并同步简历。
 - **项目**：在 `projects` 中维护双语 `title`、`funder`、`role`；批准通知或任务书放进 `assets/projects/`，以 `files: [{"path":"assets/projects/…pdf","label":{"zh":"…","en":"…"}}]` 关联。
 - **学术服务**：在 `service` 对应分组的 `items` 中增加独立条目；有聘书时用 `file` 指向 `assets/service/`。期刊任职逐刊列出。
 - **学术报告**：在 `presentations` 中维护 `year`、双语 `title`、`event`、`type`，可选双语 `session` 记录平行会议名称；证书用 `file` 关联 `assets/presentations/` 下的 A4、5 MB 以内 PDF。中英文主页单独设 Presentations / 学术报告栏。当前通过 `data.js` 手工维护，并同步内容索引、交接记录及资源版本号。

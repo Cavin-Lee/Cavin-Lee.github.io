@@ -66,6 +66,13 @@
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:pyW8ca7W8N0C"
     },
     {
+      "title": "Trusted Multi-View Learning for MCI Diagnosis via Multi-Scale Brain Functional Connectivity",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XEfV8mkAAAAJ&citation_for_view=XEfV8mkAAAAJ:KxtntwgDAa4C",
+      "authors": "W Feng, L Zhang, L Qiao, T Chen, X Xu, L Xu, W Li, KA Aleksandrovich",
+      "venue": "2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6",
+      "year": 2026
+    },
+    {
       "title": "Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement",
       "year": 2026,
       "authors": "J Cui, J Yin, W Li, Q Wang",
@@ -639,5 +646,7 @@
       "venue": "Available at SSRN 4898772",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:YFjsv_pBGBYC"
     }
-  ]
+  ],
+  "supplemented": "2026-12-15",
+  "supplement_note": "Added one user-supplied paper, verified against its Google Scholar record and Crossref DOI 10.1109/CPSI70510.2026.11734660; other records retain the 2026-11-29 snapshot."
 }

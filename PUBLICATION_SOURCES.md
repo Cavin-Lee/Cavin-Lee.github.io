@@ -66,3 +66,33 @@
 ## 后续维护
 
 新增全文时延续本记录，核对具体版本并追加来源；文件编号沿用原始材料编号，与后续 Scholar 排序位置无关，不应据当前列表序号重命名。未经核对，不合并 Scholar 中不同题名或不同发表状态的记录。
+
+## 2026-12-15 用户提供全文
+
+用户提供五份原始 PDF，逐篇核对题名、作者、页数和现有记录；公开副本均保持正文可检索，转为 A4 且小于 5,000,000 字节。未改写作者、正文、图表、版权和许可。
+
+| 论文 | 公开副本 | 核对与版本 |
+| --- | --- | --- |
+| Trusted Multi-View Learning for MCI Diagnosis via Multi-Scale Brain Functional Connectivity | [全文](assets/papers/2026-trusted-multiview-mci.pdf) | 用户作者稿，6 页。Feng、Zhang、Qiao、Chen、Xu、Xu、Li、Kostoglotov Andrey Aleksandrovich；新增记录。核对 [Scholar 专属记录](https://scholar.google.com/citations?view_op=view_citation&user=XEfV8mkAAAAJ&citation_for_view=XEfV8mkAAAAJ:KxtntwgDAa4C)、[Crossref 元数据](https://api.crossref.org/works/10.1109/CPSI70510.2026.11734660)及[学校会议报道](https://www.sdjzu.edu.cn/jsjkx/info/1002/2187.htm)，CPSI 2026，1–6，DOI 10.1109/CPSI70510.2026.11734660。 |
+| Robust Identification of Subjective Cognitive Decline under Noisy Labels via Self-Adaptive Sample Selection | [全文](assets/papers/2026-scd-self-adaptive-sample-selection.pdf) | 用户文件 SMC(0627).pdf，作者稿，6 页，Li、Qin、Zhai、Xu、Zhou、Chae、Tang，与 Scholar 记录匹配；补充缺失全文。 |
+| Incorporating Negative Node Information in Graph Transformer for MDD Diagnosis | [全文](assets/papers/2025-negative-node-graph-transformer-mdd.pdf) | 用户文件 2025360361.pdf，IEEE PDFExpress 认证稿，6 页，Song、Qin、Li；原件约 6.1 MB，去除嵌入但仅使用空格的完整 CJK 字体冗余字形，保留 glyph ID、正文与图表。 |
+| Universum Inspired Graph Contrast Learning for Autism Spectrum Disorder Identification | [全文](assets/papers/scholar-31.pdf) | 用户提供 IEEE 出版版，6 页，Qin、Xu、Li，DOI 10.1109/ICCSI62669.2024.10799329；更新已有同论文副本，不重复新增。 |
+| Universum Inspired Graph Contrast Learning for Major Depressive Disorder Identification: In Functional Brain Network View | [全文](assets/papers/scholar-01.pdf) | 用户提供 Wiley 开放出版版，19 页，Qin 等，CNS Neuroscience & Therapeutics 32:e71158，DOI 10.1002/cns.71158，CC BY；更新既有 PMC 同论文副本。 |
+
+此次只补充一个经核实的新 Scholar 记录，其余 91 条未全量重新采集；历史检索记录 FULLTEXT_SEARCH_AUDIT.md 保留原日期与原结果，当前缺失清单为 34 篇。
+
+### 同日追加材料、压缩包与出版版本
+
+| 论文 | 公开副本 | 核对与版本 |
+| --- | --- | --- |
+| PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement | [全文](assets/papers/2026-physdec-sb.pdf) | 用户提供的 6 页作者版本，文件内题名为 Physics-Guided Latent Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement。作者 Song、Li、Lu、Zhou、Chae 与 Scholar 相同，正文明确同一 PhysDec-SB 框架；保留 Scholar 原题名并注明文件内题名差异，未冒充出版社最终版。公开副本去除私人电话。 |
+| BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning | [全文](assets/papers/2026-bridgenaf-ct.pdf) | 用户提供 ICICIC 2026 会议稿，8 页，Song、Lu、Li，首页有会议名称和 2026 年 11 月 20–23 日；收录作者会议稿，原件 Received/accepted 为 XXX，未补写正式发表日期、页码或 DOI。Scholar 当前未找到对应条目，留空链接，未虚构 citation ID。 |
+| Robust support vector machine based on sample screening | [全文](assets/papers/2024-robust-svm-sample-screening.pdf) | 论文.zip 中 28.pdf，8 页作者稿，Guo、Li、Hu，与原有 Scholar 记录核对后补充。 |
+| An Improved Efficient Algorithm for Spiking Neural Network Through Dataset Distillation | [全文](assets/papers/snn-dataset-distillation-ssrn-4836784.pdf) | 论文.zip 中 45.pdf，36 页 SSRN 预印本，Sisi Chen、Xiaofeng Chen、Wenming Cao、Weikai Li，SSRN 4836784；保留未同行评审水印与预印本状态。仅压缩内嵌图片并去除私人电话，不改正文。 |
+| MVSSL-GT: A Graph Transformer Method with Multi-View Contrastive Self-Supervised Learning | [全文](assets/papers/2025-mvssl-gt.pdf) | 用户提供 IEEE 出版版，6 页，Lu、Tian、Li，DOI 10.1109/CPSI66656.2025.11343950；补充原有记录。 |
+| Multi-view comparative self-supervised graph learning for neuro-disease diagnosis using functional brain networks | [全文](assets/papers/scholar-33.pdf) | 用户提供 IEEE 出版版，6 页，Tian、Xu、Li，DOI 10.1109/ICCSI62669.2024.10799414；更新原有副本。 |
+| Revisiting Multi-Modal Alignment: In Distribution View | [全文](assets/papers/scholar-19.pdf) | 用户提供 IEEE 出版版，6 页，Li、Tian、Li、Tang，DOI 10.1109/SMC58881.2025.11343481；更新原有副本。 |
+
+压缩包共 16 份 PDF，新增上表 SVM 与 SSRN 数据集蒸馏两份，20/27/3/34/36/39/4/40/41/42/43/47/7/8.pdf 对应的 14 篇已有本地全文，保留既有版本。用户随后提供 PCMF.pdf，题名为 A multi-frequency approach of the altered functional connectome for autism spectrum disorder identification，作者名单未包含李伟凯；经用户明确选择暂不加入，保留待核实。
+
+最终本次共新增 8 份本地全文（含两个新条目）、更新 4 份已有版本；网站共 93 条记录、63 份全文、30 篇待补。剩余 30 篇开放全文检索结果见 [2026-12-15 逐篇复查](FULLTEXT_SEARCH_AUDIT_2026-12-15.md)，这轮没有额外取得匹配的可下载正文。
