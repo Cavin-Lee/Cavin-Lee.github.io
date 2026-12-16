@@ -2028,14 +2028,16 @@ window.SITE_DATA = {
     },
     "about": {
       "zh": [
-        "李伟凯，泰山学者青年专家，山东建筑大学计算机与人工智能学院教授、博士生导师；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。",
-        "研究方向包括具身智能、多视图聚类、脑网络、迁移学习、计算机视觉、小样本学习和药物靶点预测。相关工作发表在 TPAMI、TCYB、TSMC、PR、JBHI、CNSNT、AAAI 等期刊及会议，论文 80 余篇。",
-        "主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项；获 CPSI 2025 最佳论文奖、ICCSI 2023 最佳论文入围奖。"
+        "李伟凯，山东建筑大学计算机与人工智能学院教授、博士生导师、泰山学者青年专家；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。",
+        "聚焦机器学习与医学人工智能，研究脑网络建模、多模态医学影像分析、迁移学习与域适应、多视图学习、视觉与多模态智能，并开展药物靶点预测、小样本学习和具身智能相关研究。已在 TPAMI、TCYB、TSMC、Pattern Recognition、JBHI、CNS Neuroscience & Therapeutics、AAAI 等期刊与会议发表论文 80 余篇。",
+        "主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项。相关成果获 CPSI 2025、CPSI 2026 最佳论文奖，入围 IEEE SMC 2026 最佳会议论文奖和 ICCSI 2023 最佳论文奖；获第五届重庆市高校教师教学创新大赛三等奖。",
+        "现任中国指挥与控制学会具身智能专业委员会副总干事、山东省人工智能学会理事，担任《International Journal of Intelligent Control and Systems》编委、《指挥控制与仿真》青年编委，以及 CPSI 2027 程序主席、CPSI 2026 联合程序主席等学术职务。"
       ],
       "en": [
-        "Wei-Kai Li is a Taishan Scholars Young Expert, professor and doctoral supervisor at the School of Computer Science and Artificial Intelligence, Shandong Jianzhu University. His affiliations also include the School of Mathematics and Statistics at Chongqing Jiaotong University and the Panoramic Medical Imaging Center. He received his PhD from Nanjing University of Aeronautics and Astronautics under Professor Songcan Chen.",
-        "His research covers embodied intelligence, multi-view clustering, brain networks, transfer learning, computer vision, few-shot learning, and drug-target prediction. He has published more than 80 papers in venues including TPAMI, TCYB, TSMC, PR, JBHI, CNSNT, and AAAI.",
-        "He has led two National Natural Science Foundation of China projects, one Shandong major basic research project, and two provincial or ministerial general projects. His recognitions include the CPSI 2025 Best Paper Award and ICCSI 2023 Best Paper Finalist Award."
+        "Wei-Kai Li is a professor, doctoral supervisor, and Taishan Scholars Young Expert at the School of Computer Science and Artificial Intelligence, Shandong Jianzhu University. He also conducts research with the School of Mathematics and Statistics at Chongqing Jiaotong University and the Panoramic Medical Imaging Center. He received his PhD from Nanjing University of Aeronautics and Astronautics under Professor Songcan Chen.",
+        "His research focuses on machine learning and medical AI, including brain network modeling, multimodal medical image analysis, transfer learning and domain adaptation, multi-view learning, and visual and multimodal intelligence. He also works on drug-target prediction, few-shot learning, and embodied intelligence. He has published more than 80 papers in journals and conferences including TPAMI, TCYB, TSMC, Pattern Recognition, JBHI, CNS Neuroscience & Therapeutics, and AAAI.",
+        "He has led two National Natural Science Foundation of China projects, one Shandong major basic research project, and two provincial or ministerial general projects. His work received Best Paper Awards at CPSI 2025 and CPSI 2026 and was a finalist for the IEEE SMC 2026 Best Conference Paper Award and the ICCSI 2023 Best Paper Award. He also received Third Prize in the fifth Chongqing University Teachers’ Teaching Innovation Competition.",
+        "He serves as Deputy Director-General of the Embodied Intelligence Technical Committee of the Chinese Institute of Command and Control (CICC) and as a Council Member of the Shandong Association for Artificial Intelligence. His editorial roles include Editorial Board Member of International Journal of Intelligent Control and Systems and Youth Editorial Board Member of Command, Control and Simulation. He is Program Chair of CPSI 2027 and Co-Program Chair of CPSI 2026."
       ]
     },
     "topics": [

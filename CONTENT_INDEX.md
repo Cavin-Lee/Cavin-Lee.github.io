@@ -2,15 +2,16 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-15T23:59:47+08:00
+生成时间：2026-12-16T12:01:57+08:00
 
 ## 主页文案
 
 - 职称：教授 · 博士生导师 · 泰山学者青年专家 / Professor · Doctoral Supervisor · Taishan Scholars Young Expert
 - 学术经历：
-  - 李伟凯，泰山学者青年专家，山东建筑大学计算机与人工智能学院教授、博士生导师；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。
-  - 研究方向包括具身智能、多视图聚类、脑网络、迁移学习、计算机视觉、小样本学习和药物靶点预测。相关工作发表在 TPAMI、TCYB、TSMC、PR、JBHI、CNSNT、AAAI 等期刊及会议，论文 80 余篇。
-  - 主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项；获 CPSI 2025 最佳论文奖、ICCSI 2023 最佳论文入围奖。
+  - 李伟凯，山东建筑大学计算机与人工智能学院教授、博士生导师、泰山学者青年专家；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。
+  - 聚焦机器学习与医学人工智能，研究脑网络建模、多模态医学影像分析、迁移学习与域适应、多视图学习、视觉与多模态智能，并开展药物靶点预测、小样本学习和具身智能相关研究。已在 TPAMI、TCYB、TSMC、Pattern Recognition、JBHI、CNS Neuroscience & Therapeutics、AAAI 等期刊与会议发表论文 80 余篇。
+  - 主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项。相关成果获 CPSI 2025、CPSI 2026 最佳论文奖，入围 IEEE SMC 2026 最佳会议论文奖和 ICCSI 2023 最佳论文奖；获第五届重庆市高校教师教学创新大赛三等奖。
+  - 现任中国指挥与控制学会具身智能专业委员会副总干事、山东省人工智能学会理事，担任《International Journal of Intelligent Control and Systems》编委、《指挥控制与仿真》青年编委，以及 CPSI 2027 程序主席、CPSI 2026 联合程序主席等学术职务。
 - 研究方向：
   - [脑网络与神经疾病](cn/#papers-brain) / [Brain Networks & Neurological Disorders](index.html#papers-brain)
   - [迁移学习与域适应](cn/#papers-domain) / [Transfer Learning & Domain Adaptation](index.html#papers-domain)
