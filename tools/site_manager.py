@@ -188,6 +188,15 @@ def validate_record(category: str, record: dict, data: dict) -> dict:
         return result
     if category == "projects":
         result = {key: bilingual(record.get(key), key) for key in ("title", "funder", "role")}
+        for key in ("projectNumber", "period"):
+            value = str(record.get(key) or "").strip()
+            if value:
+                result[key] = value
+        budget = record.get("budget") or {}
+        if not isinstance(budget, dict):
+            raise ManagerError("项目经费需填写中英文及币种单位")
+        if any(str(x).strip() for x in budget.values()):
+            result["budget"] = bilingual(budget, "项目经费")
         if record.get("note") and any(str(x).strip() for x in record["note"].values()):
             result["note"] = bilingual(record["note"], "项目说明")
         files = clean_files(record.get("files", []), project=True)
@@ -256,6 +265,8 @@ def content_index(data: dict) -> str:
                 lines.append(f"   - 简历引文（GB/T 7714—2025）：{md_text(item.get('gbtCitation') or format_gbt(item))}")
             elif category == "projects":
                 lines.append(f"   - {md_text(item['funder']['zh'])} · {md_text(item['role']['zh'])}")
+                if project_metadata(item, "zh"):
+                    lines.append("   - " + " · ".join(md_text(x) for x in project_metadata(item, "zh")))
             elif category == "presentations":
                 lines.append(f"   - {md_text(item['type']['zh'])} · {md_text(item['event']['zh'])}")
                 if item.get("session"):
@@ -401,6 +412,17 @@ def write_pdf(path: Path, lang: str, title: str, sections: list[tuple[str, list[
     validate_pdf(path)
 
 
+def project_metadata(item: dict, lang: str) -> list[str]:
+    zh = lang == "zh"
+    details = []
+    for key, label in (("projectNumber", "项目编号" if zh else "Grant No."), ("period", "实施时间" if zh else "Period")):
+        if item.get(key):
+            details.append(f"{label}: {item[key]}")
+    if item.get("budget"):
+        details.append(f"{'项目经费' if zh else 'Funding'}: {item['budget'][lang]}")
+    return details
+
+
 def write_cv_reports(data: dict, temp: Path) -> dict[str, Path]:
     output = {}
     profile = data.get("profile") or profile_from_pages()
@@ -432,7 +454,7 @@ def write_cv_reports(data: dict, temp: Path) -> dict[str, Path]:
         sections = [
             (("研究领域" if zh else "Research Interests"), research_entries),
             (("教育经历" if zh else "Education"), [f"{x['years']} · {x['degree'][lang]} · {x['school'][lang]}" for x in data["education"]]),
-            (("科研项目" if zh else "Research Projects"), [f"{x['title'][lang]} · {x['funder'][lang]} · {x['role'][lang]}" for x in data["projects"]]),
+            (("科研项目" if zh else "Research Projects"), [" · ".join([x['title'][lang], x['funder'][lang], x['role'][lang], *project_metadata(x, lang)]) for x in data["projects"]]),
             *[(publication_labels[kind], [publication_citation(x) for x in publications if publication_kind(x) == kind]) for kind in ("journal", "conference", "preprint") if any(publication_kind(x) == kind for x in publications)],
             (("学术服务" if zh else "Academic Service"), [item["name"][lang] for group in data["service"] for item in group["items"]]),
             (("个人荣誉" if zh else "Personal Recognition"), [f"{x['year']} · {x['title'][lang]}" for x in data["personalAwards"]]),
@@ -447,7 +469,7 @@ def write_cv_reports(data: dict, temp: Path) -> dict[str, Path]:
 
 def write_project_report(data: dict, temp: Path) -> dict[str, Path]:
     path = temp / "projects.pdf"
-    sections = [("主持项目", [f"{x['title']['zh']} · {x['funder']['zh']}" for x in data["projects"] if x["role"]["zh"] == "主持"]), ("参与项目", [f"{x['title']['zh']} · {x['funder']['zh']}" for x in data["projects"] if x["role"]["zh"] != "主持"])]
+    sections = [(label, [" · ".join([x['title']['zh'], x['funder']['zh'], *project_metadata(x, "zh")]) for x in data["projects"] if (x["role"]["zh"] == "主持") == lead]) for label, lead in (("主持项目", True), ("参与项目", False))]
     write_pdf(path, "zh", "李伟凯 科研项目清单", sections)
     return {"assets/projects.pdf": path}
 

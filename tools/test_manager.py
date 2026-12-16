@@ -76,6 +76,29 @@ class ManagerTests(unittest.TestCase):
         manager.validate_pdf(manager.ROOT / "assets/missing-papers.pdf")
         self.assertTrue((manager.ROOT / "assets/missing-papers.xlsx").is_file())
 
+    def test_project_details_survive_save_and_reach_exports(self):
+        data, revision = manager.read_data()
+        record = dict(data["projects"][0], files=[], projectNumber="62306051",
+                      period="2024.01-2026.12", budget={"zh": "30万元", "en": "CNY 300,000"})
+        manager.mutate_record({"revision": revision, "category": "projects", "action": "update", "index": 0, "record": record})
+        saved = manager.read_data()[0]["projects"][0]
+        self.assertEqual(saved["budget"], record["budget"])
+        self.assertEqual(saved["period"], record["period"])
+        self.assertEqual(saved["projectNumber"], record["projectNumber"])
+        self.assertIn("62306051", (manager.ROOT / "CONTENT_INDEX.md").read_text())
+        for file in ("assets/projects.pdf", "assets/cv-zh.pdf", "assets/cv-en.pdf"):
+            text = "".join(page.extract_text() for page in manager.PdfReader(manager.ROOT / file).pages)
+            self.assertIn("62306051", text)
+            self.assertIn("2024.01", text)
+        english = "".join(page.extract_text() for page in manager.PdfReader(manager.ROOT / "assets/cv-en.pdf").pages)
+        self.assertIn("CNY 300,000", english)
+
+    def test_project_budget_requires_both_languages(self):
+        data, _ = manager.read_data()
+        record = dict(data["projects"][0], files=[], budget={"zh": "30万元", "en": ""})
+        with self.assertRaises(manager.ManagerError):
+            manager.validate_record("projects", record, data)
+
     def test_upload_is_linked_to_edited_publication(self):
         source = manager.ROOT / "sample.pdf"
         manager.write_pdf(source, "en", "Example paper", [("Abstract", ["Test upload and association."])])

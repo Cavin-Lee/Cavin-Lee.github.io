@@ -33,8 +33,8 @@
 | 内容 | 数量 |
 | --- | ---: |
 | 论文条目（92 条 Scholar + 1 篇用户会议稿） | 93 |
-| 已关联本地全文 | 63 |
-| 待补全文 | 30 |
+| 已关联本地全文 | 64 |
+| 待补全文 | 29 |
 | 科研项目 | 9 |
 | 学术报告 | 3 |
 | 学术服务条目 | 29 |
@@ -45,7 +45,7 @@
 
 以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-29 的采集快照，并于 2026-12-15 单独补充 Trusted Multi-View 记录；此次未全量更新其他记录。BridgeNAF-CT 按用户提供的 ICICIC 2026 稿收录，暂未找到专属 Scholar 记录，不虚构链接。
 
-当前明确待补的是 30 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
+当前明确待补的是 29 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
 
 ## 原始材料在哪里
 
@@ -109,6 +109,8 @@
 发布前执行 `git diff --check`，检查并提交本次相关文件。修改网页资源后更新 HTML 的 `?v=` 参数。推送 `origin/main` 后，等待 `pages-build-deployment` 成功，并核对线上实际内容；不能只把“推送成功”当作“网站已生效”。
 
 ## 最近完成的改动
+
+- `2026-12-16`：项目新增可选 `projectNumber`（项目号）、`period`（年月区间）、双语 `budget`（含币种单位），首页、管理表单、定制简历、静态简历与项目清单同步支持。用户明确“域对齐外的无监督域适应研究及其拓展”为 62306051、2024.01-2026.12、30万元 / CNY 300,000，已填入；其余项目不补写未知信息。补充 Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement 的 IEEE 出版全文（6 页，DOI 10.1109/CPSI70510.2026.11734653），公开路径 `assets/papers/2026-anatomy-preserving-mri-enhancement.pdf`，保留文字转为 A4、小于 5 MB。现 93 条论文、64 份全文、29 篇待补，三种缺失清单及项目/简历 PDF 已同步。
 
 - `2026-12-16`：更新中英文个人简介（Biography），保留身份、博士经历与项目概括，集中表述机器学习与医学人工智能研究，补充 CPSI 2026、IEEE SMC 2026、教学创新奖项和近期学术任职。简介正文在 `data.js → profile.about` 及两个首页同步，不能只改其中一处。此次为根据最新已确认记录更新文案；后续奖项/任职有实质变化时再次同步简介，未添加自动采集或定时更新任务。简历引用的职称、单位、研究领域及条目未变，既有 A4 PDF 保持不变。
 

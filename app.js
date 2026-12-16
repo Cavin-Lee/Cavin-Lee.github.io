@@ -44,7 +44,25 @@
   data.education.forEach(item => { const row = el('div','timeline-item'); row.append(el('div','timeline-year',item.years), el('h3','',t(item.degree)), el('p','',t(item.school))); education.append(row); });
 
   const projectList = document.getElementById('project-list');
-  data.projects.forEach(item => { const card=el('article','project'); const head=el('div','project-header'); head.append(el('span','',t(item.funder)),el('span','',t(item.role))); card.append(head,el('h3','',t(item.title))); if(item.note)card.append(el('p','',t(item.note))); if(item.files?.length){const files=el('div','project-files');item.files.forEach(file=>files.append(link(file.path,t(file.label))));card.append(files);} projectList.append(card); });
+  data.projects.forEach(item => {
+    const card=el('article','project');
+    const head=el('div','project-header');
+    head.append(el('span','',t(item.funder)),el('span','',t(item.role)));
+    card.append(head,el('h3','',t(item.title)));
+    const details=[
+      [en?'Grant No.':'项目编号',item.projectNumber],
+      [en?'Period':'实施时间',item.period],
+      [en?'Funding':'项目经费',item.budget?t(item.budget):''],
+    ].filter(([,value])=>value);
+    if(details.length){
+      const list=el('dl','project-meta');
+      details.forEach(([label,value])=>list.append(el('dt','',label),el('dd','',value)));
+      card.append(list);
+    }
+    if(item.note)card.append(el('p','',t(item.note)));
+    if(item.files?.length){const files=el('div','project-files');item.files.forEach(file=>files.append(link(file.path,t(file.label))));card.append(files);}
+    projectList.append(card);
+  });
 
   const presentationList = document.getElementById('presentation-list');
   (data.presentations || []).forEach(item => {

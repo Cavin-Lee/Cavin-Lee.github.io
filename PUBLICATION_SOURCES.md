@@ -96,3 +96,7 @@
 压缩包共 16 份 PDF，新增上表 SVM 与 SSRN 数据集蒸馏两份，20/27/3/34/36/39/4/40/41/42/43/47/7/8.pdf 对应的 14 篇已有本地全文，保留既有版本。用户随后提供 PCMF.pdf，题名为 A multi-frequency approach of the altered functional connectome for autism spectrum disorder identification，作者名单未包含李伟凯；经用户明确选择暂不加入，保留待核实。
 
 最终本次共新增 8 份本地全文（含两个新条目）、更新 4 份已有版本；网站共 93 条记录、63 份全文、30 篇待补。剩余 30 篇开放全文检索结果见 [2026-12-15 逐篇复查](FULLTEXT_SEARCH_AUDIT_2026-12-15.md)，这轮没有额外取得匹配的可下载正文。
+
+## 2026-12-16 补充 MRI 增强论文全文
+
+用户提供 IEEE 出版版 Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement，作者 Jingxuan Cui、Jiabin Yin、Weikai Li、Qilin Wang，6 页。核对现有 Scholar 记录 EUQCXRtRnyEC、CPSI 2026、DOI 10.1109/CPSI70510.2026.11734653 与原文一致。公开副本为 [A4 全文](assets/papers/2026-anatomy-preserving-mri-enhancement.pdf)，保留正文、公式、图表、可检索文字及版权信息，1,960,312 字节。该条已存在，本次仅补全文，不重复新增论文。现为 93 条记录、64 份全文、29 篇待补。

@@ -16,9 +16,17 @@
   };
   const publicationTitle=p=>lang()==='en'?(p.titleEn||p.title):p.title;
   const publicationCitation=p=>lang()==='en'?(p.gbtCitationEn||p.gbtCitation||`${p.title}. ${p.citation}`):(p.gbtCitation||`${p.title}. ${p.citation}`);
+  const projectLabel=p=>{
+    const en=lang()==='en';
+    return [tr(p.title),tr(p.funder),
+      p.projectNumber?`${en?'Grant No.':'项目编号'}: ${p.projectNumber}`:'',
+      p.period?`${en?'Period':'实施时间'}: ${p.period}`:'',
+      p.budget?`${en?'Funding':'项目经费'}: ${tr(p.budget)}`:'',
+    ].filter(Boolean).join(' · ');
+  };
   const items={
     education:data.education.map((x,i)=>({id:`education-${i}`,section:'education',label:()=>`${x.years} · ${tr(x.degree)} · ${tr(x.school)}`,selected:true})),
-    projects:data.projects.map((x,i)=>({id:`projects-${i}`,section:'projects',label:()=>`${tr(x.title)} · ${tr(x.funder)}`,selected:i<6})),
+    projects:data.projects.map((x,i)=>({id:`projects-${i}`,section:'projects',label:()=>projectLabel(x),selected:i<6})),
     publications:data.publications.map((x,i)=>({id:`publications-${i}`,section:'publications',label:()=>`${x.year||'—'} · ${publicationTitle(x)}`,selected:i<8})),
     service:data.service.flatMap((group,g)=>group.items.map((x,i)=>({id:`service-${g}-${i}`,section:'service',label:()=>tr(x.name),selected:false}))),
     personal:data.personalAwards.map((x,i)=>({id:`personal-${i}`,section:'personal',label:()=>`${x.year} · ${tr(x.title)}`,selected:i<4})),

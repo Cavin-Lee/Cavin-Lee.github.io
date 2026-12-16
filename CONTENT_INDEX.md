@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-16T12:01:57+08:00
+生成时间：2026-12-16T15:32:21+08:00
 
 ## 主页文案
 
@@ -84,6 +84,7 @@
 1. 域对齐外的无监督域适应研究及其拓展 · [PDF](assets/projects/nsfc-young-approval.pdf)
    - English: Unsupervised Domain Adaptation beyond Domain Alignment and Its Extensions
    - 国家自然科学基金青年项目 · 主持
+   - 项目编号: 62306051 · 实施时间: 2024.01-2026.12 · 项目经费: 30万元
 2. Advanced School in Applied Machine Learning · [PDF](assets/projects/nsfc-international-approval.pdf)
    - English: Advanced School in Applied Machine Learning
    - 国家自然科学基金国际合作交流项目 · 主持
@@ -299,7 +300,7 @@
 11. 2026 · BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning · [PDF](assets/papers/2026-bridgenaf-ct.pdf)
    - H Song, Y Lu, W Li. 20th International Conference on Innovative Computing, Information and Control (ICICIC 2026), 2026. Author-provided conference manuscript. · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：SONG H, LU Y, LI W. BridgeNAF-CT: Image-Unpaired Low-Dose CT Enhancement via Multi-Step Stochastic Refinement and Structural Contrastive Learning[C]//20th International Conference on Innovative Computing, Information and Control (ICICIC 2026). 2026.
-12. 2026 · Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:EUQCXRtRnyEC)
+12. 2026 · Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:EUQCXRtRnyEC) · [PDF](assets/papers/2026-anatomy-preserving-mri-enhancement.pdf)
    - J Cui, J Yin, W Li, Q Wang. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CUI J, YIN J, LI W, et al. Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6.
 13. 2026 · Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_xSYboBqXhAC)

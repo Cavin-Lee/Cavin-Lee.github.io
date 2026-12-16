@@ -41,7 +41,7 @@
 - 中英文首页的定制简历入口只保留页脚一处，不要在首屏按钮或头像侧栏重复加入。
 - 手机布局的学术经历、获奖栏使用固定像素行距；不要在单列网格中沿用百分比 `gap`，否则长列表会溢出并盖住页脚。页脚链接在手机上为两列，底部预留安全间距。主页照片按当前方形原图比例展示头部及上半身，手机上与联系方式并排。
 - 首页与简历使用同一套黑、红、蓝配色：深灰黑 `#202329`／`#2d3239` 为文字与导航，红 `#a12f35` 为重点标识，蓝 `#163a78` 为链接和章节标题。网页预览、打印版、静态中英文 PDF 应保持一致。参考配色来自 <https://yunzhuli.github.io/>，不复制其版式。
-- 截至 2026-12-15，主页收录论文 93 篇（92 条已核对 Scholar 记录、1 篇用户提供的 BridgeNAF-CT 会议稿），其中 63 篇有本地全文、30 篇待补；指导学生获奖 22 项。这些数字是当时快照，更新时重新核对。作者预印本可以关联，但应核对题名、作者和版本，并在 `PUBLICATION_SOURCES.md` 标明；不要用更名后的新版本替代旧题名预印本而不作核查。
+- 截至 2026-12-16，主页收录论文 93 篇（92 条已核对 Scholar 记录、1 篇用户提供的 BridgeNAF-CT 会议稿），其中 64 篇有本地全文、29 篇待补；指导学生获奖 22 项。这些数字是当时快照，更新时重新核对。作者预印本可以关联，但应核对题名、作者和版本，并在 `PUBLICATION_SOURCES.md` 标明；不要用更名后的新版本替代旧题名预印本而不作核查。
 
 ## 更新数据的方法
 
@@ -53,7 +53,7 @@
 
 - **论文**：在 `publications` 中维护 `title`、`year`、`citation`、`gbtCitation`、`area`、`scholar`，确认有全文后才加 `file`。`area` 必须是 `areas` 中的键。更新 Scholar 记录时也更新 `scholar-publications.json` 和三种待补清单。不要仅凭相似文件名匹配论文。
 - BridgeNAF-CT 按用户明确提供的 ICICIC 2026 作者稿收录，尚未找到专属 Scholar 记录，`kind` 为 `Author-provided manuscript`、`scholar` 留空。不要虚构引用 ID 或标为正式出版；待核实后再补真实链接。现有管理表单不支持此例外，在核实 Scholar 前直接维护该条并同步简历。
-- **项目**：在 `projects` 中维护双语 `title`、`funder`、`role`；批准通知或任务书放进 `assets/projects/`，以 `files: [{"path":"assets/projects/…pdf","label":{"zh":"…","en":"…"}}]` 关联。
+- **项目**：在 `projects` 中维护双语 `title`、`funder`、`role`；可选 `projectNumber` 字符串记录项目号、`period` 字符串记录年月区间（如 `2024.01-2026.12`）、双语 `budget` 记录经费并明确币种单位（如 `30万元` / `CNY 300,000`）。未知信息留空，页面不显示空标签；管理页面、中英文项目卡片、定制简历、静态简历、项目清单和索引均支持这三项。批准通知或任务书放进 `assets/projects/`，以 `files: [{"path":"assets/projects/…pdf","label":{"zh":"…","en":"…"}}]` 关联。
 - **学术服务**：在 `service` 对应分组的 `items` 中增加独立条目；有聘书时用 `file` 指向 `assets/service/`。期刊任职逐刊列出。
 - **学术报告**：在 `presentations` 中维护 `year`、双语 `title`、`event`、`type`，可选双语 `session` 记录平行会议名称；证书用 `file` 关联 `assets/presentations/` 下的 A4、5 MB 以内 PDF。中英文主页单独设 Presentations / 学术报告栏。当前通过 `data.js` 手工维护，并同步内容索引、交接记录及资源版本号。
 - **个人或学生获奖**：分别修改 `personalAwards`、`studentAwards`。每项含 `year`、双语 `title`、`files` 数组，可选双语 `note`。依据证书文字核对赛事名称、级别、年份和指导教师；不要只按源文件名判断。新增学生获奖后，简历生成器会自动出现对应复选框。

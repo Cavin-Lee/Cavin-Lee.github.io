@@ -169,7 +169,8 @@ window.SITE_DATA = {
       "citation": "J Cui, J Yin, W Li, Q Wang. 2026 International Conference on Cyber-Physical Social Intelligence (CPSI), 1-6, 2026",
       "kind": "Google Scholar",
       "area": "medical",
-      "gbtCitation": "CUI J, YIN J, LI W, et al. Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6."
+      "gbtCitation": "CUI J, YIN J, LI W, et al. Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement[C]//2026 International Conference on Cyber-Physical Social Intelligence (CPSI). 2026: 1-6.",
+      "file": "assets/papers/2026-anatomy-preserving-mri-enhancement.pdf"
     },
     {
       "title": "Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion",
@@ -986,7 +987,13 @@ window.SITE_DATA = {
             "en": "Project Approval PDF"
           }
         }
-      ]
+      ],
+      "projectNumber": "62306051",
+      "period": "2024.01-2026.12",
+      "budget": {
+        "zh": "30万元",
+        "en": "CNY 300,000"
+      }
     },
     {
       "title": {
