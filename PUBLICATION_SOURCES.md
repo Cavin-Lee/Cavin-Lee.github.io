@@ -100,3 +100,7 @@
 ## 2026-12-16 补充 MRI 增强论文全文
 
 用户提供 IEEE 出版版 Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement，作者 Jingxuan Cui、Jiabin Yin、Weikai Li、Qilin Wang，6 页。核对现有 Scholar 记录 EUQCXRtRnyEC、CPSI 2026、DOI 10.1109/CPSI70510.2026.11734653 与原文一致。公开副本为 [A4 全文](assets/papers/2026-anatomy-preserving-mri-enhancement.pdf)，保留正文、公式、图表、可检索文字及版权信息，1,960,312 字节。该条已存在，本次仅补全文，不重复新增论文。现为 93 条记录、64 份全文、29 篇待补。
+
+## 2026-12-16 两份重复全文核对
+
+用户追加 Hidden Markov Model Reveals the Changes in Brain Dynamics Among Patients with End-Stage Renal Disease under Different Dialysis Methods 与 Enhancing Functional Brain Network Construction for Neurological Disorder Diagnosis through Modularity-Driven Regularization 两份 PDF。前者10页，Sun、Li、Yu、Chen、Zhang，正文与 [已有全文](assets/papers/scholar-26.pdf)一致，数学公式提取顺序不同；原件9.37 MB，现有 A4 优化版2.33 MB已满足要求。后者6页，Sun、Chen、Li，DOI 10.1109/ICCSI62669.2024.10799375，与 [已有全文](assets/papers/scholar-32.pdf)一致，差异为公式提取顺序和 IEEE 下载页脚。保留现有两份完整 A4 副本，不重复新增条目或降低图片质量。全文数仍64、待补29。

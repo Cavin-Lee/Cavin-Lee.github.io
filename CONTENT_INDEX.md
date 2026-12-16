@@ -2,15 +2,15 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-16T15:32:21+08:00
+生成时间：2026-12-16T16:40:24+08:00
 
 ## 主页文案
 
 - 职称：教授 · 博士生导师 · 泰山学者青年专家 / Professor · Doctoral Supervisor · Taishan Scholars Young Expert
 - 学术经历：
-  - 李伟凯，山东建筑大学计算机与人工智能学院教授、博士生导师、泰山学者青年专家；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。
+  - 李伟凯，山东建筑大学计算机与人工智能学院教授、博士生导师、泰山学者青年专家；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。博士论文《无监督域适应算法及应用研究》获评南京航空航天大学2024年校优秀博士学位论文。
   - 聚焦机器学习与医学人工智能，研究脑网络建模、多模态医学影像分析、迁移学习与域适应、多视图学习、视觉与多模态智能，并开展药物靶点预测、小样本学习和具身智能相关研究。已在 TPAMI、TCYB、TSMC、Pattern Recognition、JBHI、CNS Neuroscience & Therapeutics、AAAI 等期刊与会议发表论文 80 余篇。
-  - 主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项。相关成果获 CPSI 2025、CPSI 2026 最佳论文奖，入围 IEEE SMC 2026 最佳会议论文奖和 ICCSI 2023 最佳论文奖；获第五届重庆市高校教师教学创新大赛三等奖。
+  - 主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项。相关成果获 CPSI 2025、CPSI 2026 最佳论文奖，入围 IEEE SMC 2026 最佳会议论文奖和 ICCSI 2023 最佳论文奖；获第五届重庆市高校教师教学创新大赛三等奖。另获《Aging & Disease》2025年度编辑服务奖。
   - 现任中国指挥与控制学会具身智能专业委员会副总干事、山东省人工智能学会理事，担任《International Journal of Intelligent Control and Systems》编委、《指挥控制与仿真》青年编委，以及 CPSI 2027 程序主席、CPSI 2026 联合程序主席等学术职务。
 - 研究方向：
   - [脑网络与神经疾病](cn/#papers-brain) / [Brain Networks & Neurological Disorders](index.html#papers-brain)
@@ -88,21 +88,27 @@
 2. Advanced School in Applied Machine Learning · [PDF](assets/projects/nsfc-international-approval.pdf)
    - English: Advanced School in Applied Machine Learning
    - 国家自然科学基金国际合作交流项目 · 主持
+   - 项目编号: 62481540175 · 实施时间: 2024.10 · 项目经费: 2万元
 3. 抑郁症异质性脑网络的多模态神经生理机制解析与数字孪生闭环经颅磁刺激机器人关键技术研究
    - English: Multimodal Neurophysiological Mechanisms of Heterogeneous Brain Networks in Depression and Digital-Twin Closed-Loop TMS Robotics
    - 山东省重大基础研究项目 · 主持
+   - 项目编号: tsqn202507225 · 实施时间: 2026.07-2029.06 · 项目经费: 200万元
 4. 域对齐外的无监督域适应探索
    - English: Exploration of Unsupervised Domain Adaptation beyond Domain Alignment
    - 工信部重点实验室开放项目 · 主持
+   - 项目经费: 2万元
 5. 基于 PET/MR 多模态脑网络的帕金森症早期诊断及识别 · [PDF](assets/projects/molecular-imaging-approval.pdf)
    - English: Early Identification of Parkinson's Disease Using PET/MR Multimodal Brain Networks
    - 分子影像湖北省重点实验室开放项目 · 主持
+   - 项目经费: 1万元
 6. 基于多模态影像的自闭症多尺度模式分析与研究 · [PDF](assets/projects/autism-taskbook.pdf)
    - English: Multiscale Analysis of Autism Using Multimodal Imaging
    - 重庆市教委科研项目青年基金 · 主持
+   - 项目经费: 4万元
 7. 基于多中心迁移学习的脑网络疾病诊断方法研究 · [PDF](assets/projects/brain-network-taskbook.pdf)
    - English: Brain Network Disease Diagnosis Based on Multicenter Transfer Learning
    - 重庆市自然科学基金面上项目 · 主持
+   - 项目编号: CSTB2025NSCQ-GPX0857 · 项目经费: 10万元
 8. 调度协议和网络攻击下随机复杂网络的保概率同步性及安全控制研究
    - English: Probabilistic Synchronization and Secure Control of Stochastic Complex Networks
    - 重庆市科技局自然科学基金创新发展联合基金 · 主研
@@ -119,9 +125,9 @@
 2. 2026 · 面向药物虚拟筛选的人工智能：从分子相互作用表征到泛化可信预测
    - English: Artificial Intelligence for Virtual Drug Screening: From Molecular Interaction Representation to Generalizable and Trustworthy Prediction
    - 分组报告 · 中国工业与应用数学学会第24届年会
-3. 2025 · 多模态脑网络组学的构建与应用
+3. 2025 · 多模态脑网络组学的构建与应用 · [PDF](assets/presentations/2025-digital-healthcare-keynote.pdf)
    - English: Construction and Applications of Multimodal Brain Connectomics
-   - 学术报告 · 中国国际数智医疗产业人才高质量发展大会
+   - 主旨报告 · 第二届中国国际数智医疗产业人才高质量发展大会
 
 ## 学术服务（29）
 
@@ -157,7 +163,7 @@
    - English: Guest Editor, Frontiers in Pharmacology
 16. [期刊编辑与审稿] 《数据采集与处理》优秀审稿人 · [PDF](assets/service/data-acquisition-outstanding-reviewer.pdf)
    - English: Outstanding Reviewer, Journal of Data Acquisition and Processing
-17. [期刊编辑与审稿] 《Aging & Disease》青年编委
+17. [期刊编辑与审稿] 《Aging & Disease》青年编委 · [PDF](assets/service/aging-disease-youth-editorial-board-2026.pdf)
    - English: Youth Editorial Board, Aging & Disease
 18. [期刊编辑与审稿] 《Brain-X》青年编委
    - English: Youth Editorial Board, Brain-X
@@ -184,28 +190,34 @@
 29. [学术组织] 重庆市数学学会理事 · [PDF](assets/service/chongqing-math-society.pdf)
    - English: Council Member, Chongqing Mathematical Society
 
-## 个人荣誉（8）
+## 个人荣誉（10）
 
 1. 2026 · IEEE SMC 2026 最佳会议论文奖入围 · [PDF](assets/awards/2026-ieee-smc-best-paper-finalist.pdf)
    - English: IEEE SMC 2026 Best Conference Paper Award Finalist
    - 说明：入围论文：Dual Adapter: Enhancing Adaptation Via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning；证书列名李伟凯、王泽亿等作者。
 2. 2026 · CPSI 最佳论文奖 · [PDF](assets/awards/2026-cpsi-best-paper.pdf)
    - English: CPSI Best Paper Award
-3. 2025 · 泰山学者青年专家 · [PDF](assets/awards/2025-taishan-young-scholar.pdf)
+3. 2025 · 《Aging & Disease》编辑服务奖 · [PDF](assets/awards/2025-aging-disease-editorial-service.pdf)
+   - English: Editorial Service Award, Aging & Disease
+   - 说明：奖项年度为2025年；证书授予李伟凯，落款为2026年8月29日。
+4. 2025 · 泰山学者青年专家 · [PDF](assets/awards/2025-taishan-young-scholar.pdf)
    - English: Taishan Scholars Young Expert
-4. 2025 · CPSI 最佳论文奖 · [PDF](assets/awards/2025-cpsi-best-paper.pdf)
+5. 2025 · CPSI 最佳论文奖 · [PDF](assets/awards/2025-cpsi-best-paper.pdf)
    - English: CPSI Best Paper Award
-5. 2025 · 中国机器人及人工智能大赛优秀指导教师 · [PDF](assets/awards/2025-craic-advisor.pdf)
+6. 2025 · 中国机器人及人工智能大赛优秀指导教师 · [PDF](assets/awards/2025-craic-advisor.pdf)
    - English: Outstanding Faculty Advisor, China Robot and AI Competition
-6. 2025 · 第五届重庆市高校教师教学创新大赛三等奖（中级及以下组） · [PDF](assets/awards/2025-chongqing-teaching-innovation-third-prize.pdf)
+7. 2025 · 第五届重庆市高校教师教学创新大赛三等奖（中级及以下组） · [PDF](assets/awards/2025-chongqing-teaching-innovation-third-prize.pdf)
    - English: Third Prize, 5th Chongqing University Teachers' Teaching Innovation Competition (Intermediate and Below Rank Group)
    - 说明：获奖人：李伟凯；团队成员：陈晓丰、李华、曾文明。颁发单位：重庆市教育委员会；证书日期：2025 年 6 月。
-7. 2023 · ICCSI 最佳论文入围奖 · [PDF](assets/awards/2023-iccsi-best-paper.pdf)
+8. 2024 · 南京航空航天大学优秀博士学位论文 · [PDF](assets/awards/2024-nuaa-excellent-doctoral-dissertation.pdf)
+   - English: Excellent Doctoral Dissertation, Nanjing University of Aeronautics and Astronautics
+   - 说明：论文《无监督域适应算法及应用研究》，指导教师陈松灿；证书编号2024B60，2024年5月。
+9. 2023 · ICCSI 最佳论文入围奖 · [PDF](assets/awards/2023-iccsi-best-paper.pdf)
    - English: ICCSI Best Paper Finalist Award
-8. 2022 · 博士研究生国家奖学金 · [PDF](assets/awards/doctoral-national-scholarship.pdf)
+10. 2022 · 博士研究生国家奖学金 · [PDF](assets/awards/doctoral-national-scholarship.pdf)
    - English: National Scholarship for Doctoral Students
 
-## 学生获奖（22）
+## 学生获奖（23）
 
 1. 2026 · 第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖 · [PDF](assets/awards/2026-cmit-national-third-yunxiu-wenmai.pdf)
    - English: Third Prize, National Finals, 14th China College Student Digital Media Technology Works and Creativity Competition
@@ -213,55 +225,58 @@
 2. 2026 · 崔靖轩等获 CPSI 2026 最佳论文奖 · [PDF](assets/awards/2026-cpsi-best-paper.pdf)
    - English: Jingxuan Cui and Coauthors: CPSI 2026 Best Paper Award
    - 说明：获奖论文：Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement；证书列名崔靖轩、殷家斌、李伟凯、王其林。
-3. 2025 · 中国机器人及人工智能大赛全国总决赛一等奖 · [PDF](assets/awards/2025-robot-national-first.pdf)
+3. 2025 · 全国高校商业精英挑战赛创新创业竞赛创业计划赛道全国总决赛二等奖 · [PDF](assets/awards/2025-business-elite-national-second-brain-network.pdf)
+   - English: Second Prize, National Finals, Entrepreneurship Plan Track, National College Business Elite Challenge Innovation and Entrepreneurship Competition
+   - 说明：作品：脑网迁移诊断器——基于迁移学习的脑网络构建及疾病诊断系统。参赛学校：重庆交通大学。团队成员：刘一萌、刘佳欣、李雨原、刘鑫、卢凤怡；证书列李伟凯为最佳指导教师。
+4. 2025 · 中国机器人及人工智能大赛全国总决赛一等奖 · [PDF](assets/awards/2025-robot-national-first.pdf)
    - English: First Prize, China Robot and AI Competition National Finals
    - 说明：Aelos 机器人挑战赛；韩行钱、翟俊杰、夏蝶；指导教师李伟凯、王其林。
-4. 2025 · 中国机器人及人工智能大赛重庆选拔赛一等奖 · [PDF](assets/awards/2025-robot-chongqing-first.pdf)
+5. 2025 · 中国机器人及人工智能大赛重庆选拔赛一等奖 · [PDF](assets/awards/2025-robot-chongqing-first.pdf)
    - English: First Prize, China Robot and AI Competition Chongqing Selection
    - 说明：获奖名单公示文件。
-5. 2025 · 全国数字艺术设计大赛全国三等奖 · [PDF](assets/awards/2025-digital-art-national-third.pdf)
+6. 2025 · 全国数字艺术设计大赛全国三等奖 · [PDF](assets/awards/2025-digital-art-national-third.pdf)
    - English: National Third Prize, National Digital Art Design Competition
-6. 2025 · 美国大学生数学建模竞赛 H 奖、M 奖 · [PDF](assets/awards/2025-mcm-honorable-mention.pdf) · [PDF](assets/awards/2025-mcm-meritorious.pdf)
+7. 2025 · 美国大学生数学建模竞赛 H 奖、M 奖 · [PDF](assets/awards/2025-mcm-honorable-mention.pdf) · [PDF](assets/awards/2025-mcm-meritorious.pdf)
    - English: MCM/ICM Honorable Mention and Meritorious Winner
-7. 2025 · 中国国际大学生创新大赛校赛一等奖：帕影先知 · [PDF](assets/awards/2025-internet-plus-first.pdf)
+8. 2025 · 中国国际大学生创新大赛校赛一等奖：帕影先知 · [PDF](assets/awards/2025-internet-plus-first.pdf)
    - English: First Prize, China International College Students' Innovation Competition: Paying Xianzhi
    - 说明：作品：基于 PET/MR 多模态脑网络的帕金森症诊断系统。
-8. 2025 · 中国国际大学生创新大赛校赛一等奖：影络智诊 · [PDF](assets/awards/2025-innovation-yingluo-first.pdf)
+9. 2025 · 中国国际大学生创新大赛校赛一等奖：影络智诊 · [PDF](assets/awards/2025-innovation-yingluo-first.pdf)
    - English: First Prize, China International College Students' Innovation Competition: Yingluo Zhizhen
    - 说明：作品：影络智诊——多模态脑影像智能诊断平台。
-9. 2025 · iCAN 校赛二等奖 · [PDF](assets/awards/2025-ican-second.pdf)
+10. 2025 · iCAN 校赛二等奖 · [PDF](assets/awards/2025-ican-second.pdf)
    - English: Second Prize, iCAN Campus Competition
-10. 2025 · 中国研究生电子设计竞赛西南赛区三等奖 · [PDF](assets/awards/2025-graduate-electronics-southwest-third.pdf)
+11. 2025 · 中国研究生电子设计竞赛西南赛区三等奖 · [PDF](assets/awards/2025-graduate-electronics-southwest-third.pdf)
    - English: Third Prize, China Graduate Electronics Design Competition, Southwest Region
    - 说明：项目：平衡搬运机器人；宋浩、秦浩、卢雅莲。
-11. 2024 · 美国大学生数学建模竞赛 H 奖、M 奖 · [PDF](assets/awards/2024-mcm-honorable-mention.pdf) · [PDF](assets/awards/2024-mcm-meritorious-jian-can.pdf) · [PDF](assets/awards/2024-mcm-meritorious-chen-xiran.pdf)
+12. 2024 · 美国大学生数学建模竞赛 H 奖、M 奖 · [PDF](assets/awards/2024-mcm-honorable-mention.pdf) · [PDF](assets/awards/2024-mcm-meritorious-jian-can.pdf) · [PDF](assets/awards/2024-mcm-meritorious-chen-xiran.pdf)
    - English: MCM/ICM Honorable Mention and Meritorious Winner
-12. 2024 · 中国国际大学生创新大赛校赛一等奖、三等奖 · [PDF](assets/awards/2024-challenge-cup-first.pdf) · [PDF](assets/awards/2024-challenge-cup-third.pdf) · [PDF](assets/awards/2024-innovation-campus-third-ad.pdf)
+13. 2024 · 中国国际大学生创新大赛校赛一等奖、三等奖 · [PDF](assets/awards/2024-challenge-cup-first.pdf) · [PDF](assets/awards/2024-challenge-cup-third.pdf) · [PDF](assets/awards/2024-innovation-campus-third-ad.pdf)
    - English: First and Third Prizes, China International College Students' Innovation Competition, Campus Round
-13. 2024 · 中国机器人及人工智能大赛全国总决赛二等奖 · [PDF](assets/awards/2024-robot-national-second.pdf)
+14. 2024 · 中国机器人及人工智能大赛全国总决赛二等奖 · [PDF](assets/awards/2024-robot-national-second.pdf)
    - English: Second Prize, China Robot and AI Competition National Finals
    - 说明：机器人任务挑战赛；孙琦凯、阮宇迪、陈熙然；指导教师李伟凯、王其林。
-14. 2024 · 机器人竞赛重庆市二等奖 · [PDF](assets/awards/2024-robot-chongqing-second.pdf)
+15. 2024 · 机器人竞赛重庆市二等奖 · [PDF](assets/awards/2024-robot-chongqing-second.pdf)
    - English: Second Prize, Chongqing Robot Competition
-15. 2024 · 全国高校商业精英挑战赛全国总决赛一等奖 · [PDF](assets/awards/2024-business-elite-national-first.pdf)
+16. 2024 · 全国高校商业精英挑战赛全国总决赛一等奖 · [PDF](assets/awards/2024-business-elite-national-first.pdf)
    - English: First Prize, National Business Elite Challenge Finals
    - 说明：作品：幻视——医疗影像智能解析系统；证书列李伟凯为最佳指导教师。
-16. 2024 · 全国高校智能交通创新与创业大赛三等奖 · [PDF](assets/awards/2024-intelligent-transport-third.pdf)
+17. 2024 · 全国高校智能交通创新与创业大赛三等奖 · [PDF](assets/awards/2024-intelligent-transport-third.pdf)
    - English: Third Prize, National Intelligent Transportation Innovation and Entrepreneurship Competition
    - 说明：作品：基于 Retinex 与深度学习的交通场景图像增强与智能解析系统。
-17. 2024 · 中国研究生电子设计竞赛三等奖 · [PDF](assets/awards/2024-graduate-electronics-third.pdf)
+18. 2024 · 中国研究生电子设计竞赛三等奖 · [PDF](assets/awards/2024-graduate-electronics-third.pdf)
    - English: Third Prize, China Graduate Electronics Design Competition
    - 说明：项目：幻视——医疗影像智能解析系统。
-18. 2024 · 校级创业大赛二等奖 · [PDF](assets/awards/2024-entrepreneurship-second.pdf)
+19. 2024 · 校级创业大赛二等奖 · [PDF](assets/awards/2024-entrepreneurship-second.pdf)
    - English: Second Prize, University Entrepreneurship Competition
-19. 2024 · 睿抗机器人开发者大赛一等奖 · [PDF](assets/awards/2024-raicom-first.pdf)
+20. 2024 · 睿抗机器人开发者大赛一等奖 · [PDF](assets/awards/2024-raicom-first.pdf)
    - English: First Prize, RAICOM Robot Developer Competition
-20. 2023 · 全国大学生数学建模竞赛重庆赛区一等奖及二等奖 · [PDF](assets/awards/2023-modeling-chongqing-first.pdf) · [PDF](assets/awards/2023-modeling-chongqing-second-a.pdf) · [PDF](assets/awards/2023-modeling-chongqing-second-b.pdf)
+21. 2023 · 全国大学生数学建模竞赛重庆赛区一等奖及二等奖 · [PDF](assets/awards/2023-modeling-chongqing-first.pdf) · [PDF](assets/awards/2023-modeling-chongqing-second-a.pdf) · [PDF](assets/awards/2023-modeling-chongqing-second-b.pdf)
    - English: First and Second Prizes, National Undergraduate Mathematical Contest in Modeling, Chongqing
-21. 2023 · 中国‘互联网+’大学生创新创业大赛校赛三等奖 · [PDF](assets/awards/2023-internet-plus-campus-third.pdf)
+22. 2023 · 中国‘互联网+’大学生创新创业大赛校赛三等奖 · [PDF](assets/awards/2023-internet-plus-campus-third.pdf)
    - English: Third Prize, China Internet+ College Students' Innovation and Entrepreneurship Competition, Campus Round
    - 说明：项目：幻视——医疗影像智能解析系统。
-22. 2023 · 中国软件杯西部赛区三等奖 · [PDF](assets/awards/2023-software-cup-third.pdf)
+23. 2023 · 中国软件杯西部赛区三等奖 · [PDF](assets/awards/2023-software-cup-third.pdf)
    - English: Third Prize, China Software Cup Western Division
    - 说明：获奖项目：基于百度飞桨的 3D 医疗数据解析平台。
 

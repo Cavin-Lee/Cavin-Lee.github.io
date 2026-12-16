@@ -38,8 +38,8 @@
 | 科研项目 | 9 |
 | 学术报告 | 3 |
 | 学术服务条目 | 29 |
-| 个人荣誉 | 8 |
-| 指导学生获奖条目 | 22 |
+| 个人荣誉 | 10 |
+| 指导学生获奖条目 | 23 |
 | 教育经历 | 3 |
 | 新闻 | 12 |
 
@@ -109,6 +109,12 @@
 发布前执行 `git diff --check`，检查并提交本次相关文件。修改网页资源后更新 HTML 的 `?v=` 参数。推送 `origin/main` 后，等待 `pages-build-deployment` 成功，并核对线上实际内容；不能只把“推送成功”当作“网站已生效”。
 
 ## 最近完成的改动
+
+- `2026-12-16`：整理用户提供的五张证书，裁去设备/桌面背景、透视扶正、轻微明度调整后制成单页横向 A4 PDF，保留原文、签字和印章。给已有《Aging & Disease》青年编委补聘书（2026.09.01–2028.08.31），给已有 2025 年大会报告补感谢信，依证书补全“第二届”并改为“主旨报告”。新增两项个人荣誉：《Aging & Disease》编辑服务奖（奖项年度 2025，颁证 2026.08.29）、南京航空航天大学2024年优秀博士学位论文（论文《无监督域适应算法及应用研究》，陈松灿指导，证书2024B60）。新增 2025 年商业精英挑战赛创业计划赛道全国总决赛二等奖，作品“脑网迁移诊断器”，团队刘一萌、刘佳欣、李雨原、刘鑫、卢凤怡，最佳指导教师李伟凯；不能并到2024年“幻视”一等奖记录。个人荣誉现10项，学生获奖23项，服务29项、报告3项、新闻12条。简介及两份简历同步补充新荣誉。
+- 五份公开材料分别为 `assets/service/aging-disease-youth-editorial-board-2026.pdf`、`assets/awards/2025-aging-disease-editorial-service.pdf`、`assets/awards/2024-nuaa-excellent-doctoral-dissertation.pdf`、`assets/presentations/2025-digital-healthcare-keynote.pdf`、`assets/awards/2025-business-elite-national-second-brain-network.pdf`，均小于5 MB。
+- 同日核对用户新发 Hidden Markov Model（10页）与 Modularity-Driven Regularization（6页）两篇论文，作者/正文均与已有 `scholar-26.pdf`、`scholar-32.pdf` 匹配；差异为数学文本提取顺序及 IEEE 下载页脚，保留已优化的 A4 副本，不重复新增。论文仍93条、全文64份、待补29篇。
+
+- `2026-12-16`：用户追加前七项项目详情，经费依次为 30、2、200、2、1、4、10 万元。第二项编号 62481540175、时间 2024.10（仅单月，不推断区间）；第三项编号 tsqn202507225、时间 2026.07-2029.06；第七项编号 CSTB2025NSCQ-GPX0857。第一项 62306051、2024.01-2026.12 保留。均按用户本次明确数据录入；中英文项目展示、简历与项目 PDF 同步。
 
 - `2026-12-16`：项目新增可选 `projectNumber`（项目号）、`period`（年月区间）、双语 `budget`（含币种单位），首页、管理表单、定制简历、静态简历与项目清单同步支持。用户明确“域对齐外的无监督域适应研究及其拓展”为 62306051、2024.01-2026.12、30万元 / CNY 300,000，已填入；其余项目不补写未知信息。补充 Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement 的 IEEE 出版全文（6 页，DOI 10.1109/CPSI70510.2026.11734653），公开路径 `assets/papers/2026-anatomy-preserving-mri-enhancement.pdf`，保留文字转为 A4、小于 5 MB。现 93 条论文、64 份全文、29 篇待补，三种缺失清单及项目/简历 PDF 已同步。
 

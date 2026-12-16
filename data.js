@@ -1016,7 +1016,13 @@ window.SITE_DATA = {
             "en": "Project Approval PDF"
           }
         }
-      ]
+      ],
+      "projectNumber": "62481540175",
+      "period": "2024.10",
+      "budget": {
+        "zh": "2万元",
+        "en": "CNY 20,000"
+      }
     },
     {
       "title": {
@@ -1030,6 +1036,12 @@ window.SITE_DATA = {
       "role": {
         "zh": "主持",
         "en": "Principal Investigator"
+      },
+      "projectNumber": "tsqn202507225",
+      "period": "2026.07-2029.06",
+      "budget": {
+        "zh": "200万元",
+        "en": "CNY 2,000,000"
       }
     },
     {
@@ -1044,6 +1056,10 @@ window.SITE_DATA = {
       "role": {
         "zh": "主持",
         "en": "Principal Investigator"
+      },
+      "budget": {
+        "zh": "2万元",
+        "en": "CNY 20,000"
       }
     },
     {
@@ -1067,7 +1083,11 @@ window.SITE_DATA = {
             "en": "Approval Notice PDF"
           }
         }
-      ]
+      ],
+      "budget": {
+        "zh": "1万元",
+        "en": "CNY 10,000"
+      }
     },
     {
       "title": {
@@ -1090,7 +1110,11 @@ window.SITE_DATA = {
             "en": "Project Task Book PDF"
           }
         }
-      ]
+      ],
+      "budget": {
+        "zh": "4万元",
+        "en": "CNY 40,000"
+      }
     },
     {
       "title": {
@@ -1113,7 +1137,12 @@ window.SITE_DATA = {
             "en": "Project Task Book PDF"
           }
         }
-      ]
+      ],
+      "projectNumber": "CSTB2025NSCQ-GPX0857",
+      "budget": {
+        "zh": "10万元",
+        "en": "CNY 100,000"
+      }
     },
     {
       "title": {
@@ -1183,17 +1212,18 @@ window.SITE_DATA = {
     {
       "year": 2025,
       "event": {
-        "zh": "中国国际数智医疗产业人才高质量发展大会",
-        "en": "China International Conference on High-Quality Talent Development in the Digital and Intelligent Healthcare Industry"
+        "zh": "第二届中国国际数智医疗产业人才高质量发展大会",
+        "en": "2nd China International Conference on High-Quality Talent Development in the Digital and Intelligent Healthcare Industry"
       },
       "type": {
-        "zh": "学术报告",
-        "en": "Academic Presentation"
+        "zh": "主旨报告",
+        "en": "Keynote Presentation"
       },
       "title": {
         "zh": "多模态脑网络组学的构建与应用",
         "en": "Construction and Applications of Multimodal Brain Connectomics"
-      }
+      },
+      "file": "assets/presentations/2025-digital-healthcare-keynote.pdf"
     }
   ],
   "service": [
@@ -1318,7 +1348,8 @@ window.SITE_DATA = {
           "name": {
             "zh": "《Aging & Disease》青年编委",
             "en": "Youth Editorial Board, Aging & Disease"
-          }
+          },
+          "file": "assets/service/aging-disease-youth-editorial-board-2026.pdf"
         },
         {
           "name": {
@@ -1443,6 +1474,22 @@ window.SITE_DATA = {
     {
       "year": 2025,
       "title": {
+        "zh": "《Aging & Disease》编辑服务奖",
+        "en": "Editorial Service Award, Aging & Disease"
+      },
+      "files": [
+        {
+          "path": "assets/awards/2025-aging-disease-editorial-service.pdf"
+        }
+      ],
+      "note": {
+        "zh": "奖项年度为2025年；证书授予李伟凯，落款为2026年8月29日。",
+        "en": "The award is for editorial service in 2025. The certificate names Weikai Li and is dated August 29, 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
         "zh": "泰山学者青年专家",
         "en": "Taishan Scholars Young Expert"
       },
@@ -1494,6 +1541,22 @@ window.SITE_DATA = {
       "note": {
         "zh": "获奖人：李伟凯；团队成员：陈晓丰、李华、曾文明。颁发单位：重庆市教育委员会；证书日期：2025 年 6 月。",
         "en": "Recipient: Weikai Li. Team members: Xiaofeng Chen, Hua Li, and Wenming Zeng. Awarded by the Chongqing Municipal Education Commission in June 2025."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "zh": "南京航空航天大学优秀博士学位论文",
+        "en": "Excellent Doctoral Dissertation, Nanjing University of Aeronautics and Astronautics"
+      },
+      "files": [
+        {
+          "path": "assets/awards/2024-nuaa-excellent-doctoral-dissertation.pdf"
+        }
+      ],
+      "note": {
+        "zh": "论文《无监督域适应算法及应用研究》，指导教师陈松灿；证书编号2024B60，2024年5月。",
+        "en": "Dissertation: Research on Unsupervised Domain Adaptation Algorithms and Applications; supervisor: Songcan Chen. Certificate No. 2024B60, May 2024."
       }
     },
     {
@@ -1552,6 +1615,22 @@ window.SITE_DATA = {
       "note": {
         "zh": "获奖论文：Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement；证书列名崔靖轩、殷家斌、李伟凯、王其林。",
         "en": "Awarded paper: Anatomy-Preserving Schrodinger Bridge for Unpaired MRI Quality Enhancement; the certificate names Jingxuan Cui, Jiabin Yin, Weikai Li, and Qilin Wang."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "zh": "全国高校商业精英挑战赛创新创业竞赛创业计划赛道全国总决赛二等奖",
+        "en": "Second Prize, National Finals, Entrepreneurship Plan Track, National College Business Elite Challenge Innovation and Entrepreneurship Competition"
+      },
+      "files": [
+        {
+          "path": "assets/awards/2025-business-elite-national-second-brain-network.pdf"
+        }
+      ],
+      "note": {
+        "zh": "作品：脑网迁移诊断器——基于迁移学习的脑网络构建及疾病诊断系统。参赛学校：重庆交通大学。团队成员：刘一萌、刘佳欣、李雨原、刘鑫、卢凤怡；证书列李伟凯为最佳指导教师。",
+        "en": "Project: Brain Network Transfer Diagnosis - Brain Network Construction and Disease Diagnosis Based on Transfer Learning. Institution: Chongqing Jiaotong University. Team: Yimeng Liu, Jiaxin Liu, Yuyuan Li, Xin Liu, and Fengyi Lu. The certificate names Weikai Li as Best Faculty Advisor."
       }
     },
     {
@@ -2035,15 +2114,15 @@ window.SITE_DATA = {
     },
     "about": {
       "zh": [
-        "李伟凯，山东建筑大学计算机与人工智能学院教授、博士生导师、泰山学者青年专家；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。",
+        "李伟凯，山东建筑大学计算机与人工智能学院教授、博士生导师、泰山学者青年专家；同时在重庆交通大学数学与统计学院、全景医学影像中心开展研究工作。博士毕业于南京航空航天大学，师从陈松灿教授。博士论文《无监督域适应算法及应用研究》获评南京航空航天大学2024年校优秀博士学位论文。",
         "聚焦机器学习与医学人工智能，研究脑网络建模、多模态医学影像分析、迁移学习与域适应、多视图学习、视觉与多模态智能，并开展药物靶点预测、小样本学习和具身智能相关研究。已在 TPAMI、TCYB、TSMC、Pattern Recognition、JBHI、CNS Neuroscience & Therapeutics、AAAI 等期刊与会议发表论文 80 余篇。",
-        "主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项。相关成果获 CPSI 2025、CPSI 2026 最佳论文奖，入围 IEEE SMC 2026 最佳会议论文奖和 ICCSI 2023 最佳论文奖；获第五届重庆市高校教师教学创新大赛三等奖。",
+        "主持国家自然科学基金项目 2 项、山东省重大基础研究项目 1 项、省部级面上项目 2 项。相关成果获 CPSI 2025、CPSI 2026 最佳论文奖，入围 IEEE SMC 2026 最佳会议论文奖和 ICCSI 2023 最佳论文奖；获第五届重庆市高校教师教学创新大赛三等奖。另获《Aging & Disease》2025年度编辑服务奖。",
         "现任中国指挥与控制学会具身智能专业委员会副总干事、山东省人工智能学会理事，担任《International Journal of Intelligent Control and Systems》编委、《指挥控制与仿真》青年编委，以及 CPSI 2027 程序主席、CPSI 2026 联合程序主席等学术职务。"
       ],
       "en": [
-        "Wei-Kai Li is a professor, doctoral supervisor, and Taishan Scholars Young Expert at the School of Computer Science and Artificial Intelligence, Shandong Jianzhu University. He also conducts research with the School of Mathematics and Statistics at Chongqing Jiaotong University and the Panoramic Medical Imaging Center. He received his PhD from Nanjing University of Aeronautics and Astronautics under Professor Songcan Chen.",
+        "Wei-Kai Li is a professor, doctoral supervisor, and Taishan Scholars Young Expert at the School of Computer Science and Artificial Intelligence, Shandong Jianzhu University. He also conducts research with the School of Mathematics and Statistics at Chongqing Jiaotong University and the Panoramic Medical Imaging Center. He received his PhD from Nanjing University of Aeronautics and Astronautics under Professor Songcan Chen. His dissertation, Research on Unsupervised Domain Adaptation Algorithms and Applications, was recognized as an Excellent Doctoral Dissertation by the university in 2024.",
         "His research focuses on machine learning and medical AI, including brain network modeling, multimodal medical image analysis, transfer learning and domain adaptation, multi-view learning, and visual and multimodal intelligence. He also works on drug-target prediction, few-shot learning, and embodied intelligence. He has published more than 80 papers in journals and conferences including TPAMI, TCYB, TSMC, Pattern Recognition, JBHI, CNS Neuroscience & Therapeutics, and AAAI.",
-        "He has led two National Natural Science Foundation of China projects, one Shandong major basic research project, and two provincial or ministerial general projects. His work received Best Paper Awards at CPSI 2025 and CPSI 2026 and was a finalist for the IEEE SMC 2026 Best Conference Paper Award and the ICCSI 2023 Best Paper Award. He also received Third Prize in the fifth Chongqing University Teachers’ Teaching Innovation Competition.",
+        "He has led two National Natural Science Foundation of China projects, one Shandong major basic research project, and two provincial or ministerial general projects. His work received Best Paper Awards at CPSI 2025 and CPSI 2026 and was a finalist for the IEEE SMC 2026 Best Conference Paper Award and the ICCSI 2023 Best Paper Award. His other recognitions include the Aging & Disease Editorial Service Award 2025 and Third Prize in the fifth Chongqing University Teachers’ Teaching Innovation Competition.",
         "He serves as Deputy Director-General of the Embodied Intelligence Technical Committee of the Chinese Institute of Command and Control (CICC) and as a Council Member of the Shandong Association for Artificial Intelligence. His editorial roles include Editorial Board Member of International Journal of Intelligent Control and Systems and Youth Editorial Board Member of Command, Control and Simulation. He is Program Chair of CPSI 2027 and Co-Program Chair of CPSI 2026."
       ]
     },
