@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-16T16:40:24+08:00
+生成时间：2026-12-17T19:23:49+08:00
 
 ## 主页文案
 
@@ -85,36 +85,38 @@
    - English: Unsupervised Domain Adaptation beyond Domain Alignment and Its Extensions
    - 国家自然科学基金青年项目 · 主持
    - 项目编号: 62306051 · 实施时间: 2024.01-2026.12 · 项目经费: 30万元
-2. Advanced School in Applied Machine Learning · [PDF](assets/projects/nsfc-international-approval.pdf)
-   - English: Advanced School in Applied Machine Learning
+2. SMR#3941 Advanced School on Applied Machine Learning · [PDF](assets/projects/nsfc-international-approval.pdf)
+   - English: SMR#3941 Advanced School on Applied Machine Learning
    - 国家自然科学基金国际合作交流项目 · 主持
-   - 项目编号: 62481540175 · 实施时间: 2024.10 · 项目经费: 2万元
+   - 项目编号: 62481540175 · 实施时间: 2024.05 · 项目经费: 2万元
 3. 抑郁症异质性脑网络的多模态神经生理机制解析与数字孪生闭环经颅磁刺激机器人关键技术研究
    - English: Multimodal Neurophysiological Mechanisms of Heterogeneous Brain Networks in Depression and Digital-Twin Closed-Loop TMS Robotics
    - 山东省重大基础研究项目 · 主持
-   - 项目编号: tsqn202507225 · 实施时间: 2026.07-2029.06 · 项目经费: 200万元
+   - 项目编号: ZR2026ZD05 · 实施时间: 2026.07-2029.06 · 项目经费: 200万元
 4. 域对齐外的无监督域适应探索
    - English: Exploration of Unsupervised Domain Adaptation beyond Domain Alignment
    - 工信部重点实验室开放项目 · 主持
-   - 项目经费: 2万元
+   - 实施时间: 2023.07.01-2025.07.01 · 项目经费: 2万元
 5. 基于 PET/MR 多模态脑网络的帕金森症早期诊断及识别 · [PDF](assets/projects/molecular-imaging-approval.pdf)
    - English: Early Identification of Parkinson's Disease Using PET/MR Multimodal Brain Networks
    - 分子影像湖北省重点实验室开放项目 · 主持
-   - 项目经费: 1万元
+   - 项目编号: 2023fzyx023 · 项目经费: 1万元
 6. 基于多模态影像的自闭症多尺度模式分析与研究 · [PDF](assets/projects/autism-taskbook.pdf)
    - English: Multiscale Analysis of Autism Using Multimodal Imaging
    - 重庆市教委科研项目青年基金 · 主持
-   - 项目经费: 4万元
+   - 项目编号: KJQN202300718 · 实施时间: 2023.10.01-2026.09.30 · 项目经费: 4万元
 7. 基于多中心迁移学习的脑网络疾病诊断方法研究 · [PDF](assets/projects/brain-network-taskbook.pdf)
    - English: Brain Network Disease Diagnosis Based on Multicenter Transfer Learning
    - 重庆市自然科学基金面上项目 · 主持
-   - 项目编号: CSTB2025NSCQ-GPX0857 · 项目经费: 10万元
+   - 项目编号: CSTB2025NSCQ-GPX0857 · 实施时间: 2025.07.01-2028.06.30 · 项目经费: 10万元
 8. 调度协议和网络攻击下随机复杂网络的保概率同步性及安全控制研究
    - English: Probabilistic Synchronization and Secure Control of Stochastic Complex Networks
    - 重庆市科技局自然科学基金创新发展联合基金 · 主研
+   - 项目编号: CSTB2023NSCQ-LZX0092 · 项目经费: 25万元（项目总经费）
 9. 自监督学习本质的有效性探究、论证及拓展增强
    - English: Investigating and Extending the Effectiveness of Self-Supervised Learning
    - 国家自然科学基金面上项目 · 主研
+   - 项目编号: 62076124
 
 ## 学术报告（3）
 

@@ -997,8 +997,8 @@ window.SITE_DATA = {
     },
     {
       "title": {
-        "zh": "Advanced School in Applied Machine Learning",
-        "en": "Advanced School in Applied Machine Learning"
+        "zh": "SMR#3941 Advanced School on Applied Machine Learning",
+        "en": "SMR#3941 Advanced School on Applied Machine Learning"
       },
       "funder": {
         "zh": "国家自然科学基金国际合作交流项目",
@@ -1018,7 +1018,7 @@ window.SITE_DATA = {
         }
       ],
       "projectNumber": "62481540175",
-      "period": "2024.10",
+      "period": "2024.05",
       "budget": {
         "zh": "2万元",
         "en": "CNY 20,000"
@@ -1037,7 +1037,7 @@ window.SITE_DATA = {
         "zh": "主持",
         "en": "Principal Investigator"
       },
-      "projectNumber": "tsqn202507225",
+      "projectNumber": "ZR2026ZD05",
       "period": "2026.07-2029.06",
       "budget": {
         "zh": "200万元",
@@ -1060,7 +1060,8 @@ window.SITE_DATA = {
       "budget": {
         "zh": "2万元",
         "en": "CNY 20,000"
-      }
+      },
+      "period": "2023.07.01-2025.07.01"
     },
     {
       "title": {
@@ -1087,7 +1088,8 @@ window.SITE_DATA = {
       "budget": {
         "zh": "1万元",
         "en": "CNY 10,000"
-      }
+      },
+      "projectNumber": "2023fzyx023"
     },
     {
       "title": {
@@ -1114,7 +1116,9 @@ window.SITE_DATA = {
       "budget": {
         "zh": "4万元",
         "en": "CNY 40,000"
-      }
+      },
+      "projectNumber": "KJQN202300718",
+      "period": "2023.10.01-2026.09.30"
     },
     {
       "title": {
@@ -1142,7 +1146,8 @@ window.SITE_DATA = {
       "budget": {
         "zh": "10万元",
         "en": "CNY 100,000"
-      }
+      },
+      "period": "2025.07.01-2028.06.30"
     },
     {
       "title": {
@@ -1156,6 +1161,11 @@ window.SITE_DATA = {
       "role": {
         "zh": "主研",
         "en": "Researcher"
+      },
+      "projectNumber": "CSTB2023NSCQ-LZX0092",
+      "budget": {
+        "zh": "25万元（项目总经费）",
+        "en": "CNY 250,000 (total project funding)"
       }
     },
     {
@@ -1170,7 +1180,8 @@ window.SITE_DATA = {
       "role": {
         "zh": "主研",
         "en": "Researcher"
-      }
+      },
+      "projectNumber": "62076124"
     }
   ],
   "presentations": [

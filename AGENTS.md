@@ -17,6 +17,7 @@
 | `scholar-publications.json` | Google Scholar 论文记录的本地快照；完整快照日期为 2026-11-29，2026-12-15 单独补充 1 条。 |
 | `FULLTEXT_SEARCH_AUDIT.md` | 2026-11-29 对全部 36 篇待补论文的逐篇来源、检索与下载限制记录，继续补全文时先查。 |
 | `PUBLICATION_SOURCES.md` | 补充全文的原始下载来源、版本及核对说明，后续补全文时追加。 |
+| `PROJECT_SOURCES.md` | 项目编号、执行期限与经费的立项材料依据、页码及待确认字段；更新项目时先查。 |
 | `missing-papers.md`、`assets/missing-papers.pdf`、`assets/missing-papers.xlsx` | 尚未找到可确认匹配全文的论文清单，论文变动时应同步更新。 |
 | `start-manager.command`、`tools/` | 本机管理页面与启动脚本；只绑定 `127.0.0.1`，用于编辑、上传 A4 PDF、预览和 GitHub 发布。 |
 | `CONTENT_INDEX.md`、`CONTENT_CHANGELOG.md` | 管理页面自动维护的内容索引与修改记录，供后续智能体检索。 |
