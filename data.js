@@ -1089,7 +1089,8 @@ window.SITE_DATA = {
         "zh": "1万元",
         "en": "CNY 10,000"
       },
-      "projectNumber": "2023fzyx023"
+      "projectNumber": "2023fzyx023",
+      "period": "2024.01-2025.01"
     },
     {
       "title": {

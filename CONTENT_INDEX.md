@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-17T19:23:49+08:00
+生成时间：2026-12-18T23:00:04+08:00
 
 ## 主页文案
 
@@ -100,7 +100,7 @@
 5. 基于 PET/MR 多模态脑网络的帕金森症早期诊断及识别 · [PDF](assets/projects/molecular-imaging-approval.pdf)
    - English: Early Identification of Parkinson's Disease Using PET/MR Multimodal Brain Networks
    - 分子影像湖北省重点实验室开放项目 · 主持
-   - 项目编号: 2023fzyx023 · 项目经费: 1万元
+   - 项目编号: 2023fzyx023 · 实施时间: 2024.01-2025.01 · 项目经费: 1万元
 6. 基于多模态影像的自闭症多尺度模式分析与研究 · [PDF](assets/projects/autism-taskbook.pdf)
    - English: Multiscale Analysis of Autism Using Multimodal Imaging
    - 重庆市教委科研项目青年基金 · 主持
