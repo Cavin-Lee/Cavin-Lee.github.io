@@ -1288,6 +1288,13 @@ window.SITE_DATA = {
             "en": "Convener, Embodied Intelligence Conference Parallel Forum"
           },
           "file": "assets/service/embodied-ai-forum-convener.pdf"
+        },
+        {
+          "name": {
+            "zh": "IEEE SMC 2026 参会（美国贝尔维尤，2026.10.04-10.07）",
+            "en": "Participant, IEEE SMC 2026 (Bellevue, USA, October 4-7, 2026)"
+          },
+          "file": "assets/service/2026-ieee-smc-participation.pdf"
         }
       ]
     },
