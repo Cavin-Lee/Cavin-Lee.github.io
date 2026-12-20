@@ -1188,6 +1188,26 @@ window.SITE_DATA = {
   "presentations": [
     {
       "year": 2026,
+      "title": {
+        "zh": "面向中西医结合神经康复的脑信号解析与 AI 解码技术",
+        "en": "Brain Signal Analysis and AI Decoding for Integrative Chinese and Western Neurorehabilitation"
+      },
+      "event": {
+        "zh": "2026上海市医师协会医学机器人专业委员会学术会议暨第四届医学人工智能与微创技术学术会议",
+        "en": "2026 Academic Conference of the Medical Robotics Committee of the Shanghai Medical Doctor Association and the 4th Academic Conference on Medical Artificial Intelligence and Minimally Invasive Techniques"
+      },
+      "type": {
+        "zh": "会议报告",
+        "en": "Conference Presentation"
+      },
+      "session": {
+        "zh": "康复工作组专场；2026.12.19 15:20-15:50，上海",
+        "en": "Rehabilitation Working Group Session; December 19, 2026, 15:20-15:50, Shanghai"
+      },
+      "file": "assets/presentations/2026-shanghai-medical-robotics-program.pdf"
+    },
+    {
+      "year": 2026,
       "event": {
         "zh": "中国自动化大会 2026（CAC 2026）",
         "en": "2026 Chinese Automation Congress (CAC 2026)"
@@ -1219,6 +1239,11 @@ window.SITE_DATA = {
       "title": {
         "zh": "面向药物虚拟筛选的人工智能：从分子相互作用表征到泛化可信预测",
         "en": "Artificial Intelligence for Virtual Drug Screening: From Molecular Interaction Representation to Generalizable and Trustworthy Prediction"
+      },
+      "file": "assets/presentations/2026-csiam-annual-meeting-program.pdf",
+      "session": {
+        "zh": "TM30 图像反问题的生成式人工智能方法；2026.10.10 17:51-18:15，甘肃兰州",
+        "en": "TM30 Generative AI Methods for Imaging Inverse Problems; October 10, 2026, 17:51-18:15, Lanzhou, Gansu"
       }
     },
     {
@@ -1291,8 +1316,8 @@ window.SITE_DATA = {
         },
         {
           "name": {
-            "zh": "IEEE SMC 2026 参会（美国贝尔维尤，2026.10.04-10.07）",
-            "en": "Participant, IEEE SMC 2026 (Bellevue, USA, October 4-7, 2026)"
+            "zh": "IEEE SMC 2026 口头报告（美国贝尔维尤，2026.10.04-10.07）",
+            "en": "Oral Presentation, IEEE SMC 2026 (Bellevue, USA, October 4-7, 2026)"
           },
           "file": "assets/service/2026-ieee-smc-participation.pdf"
         }

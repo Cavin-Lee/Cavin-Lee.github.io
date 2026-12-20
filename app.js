@@ -69,7 +69,7 @@
     const card=el('article','presentation');
     card.append(el('div','presentation-top',`${item.year} · ${t(item.type)}`),el('h3','',t(item.title)),el('p','',t(item.event)));
     if(item.session)card.append(el('p','presentation-session',`${en?'Parallel session: ':'平行会议：'}${t(item.session)}`));
-    if(item.file)card.append(link(item.file,en?'Presentation certificate PDF ↓':'报告证书 PDF ↓'));
+    if(item.file)card.append(link(item.file,en?'Presentation materials PDF ↓':'报告材料 PDF ↓'));
     presentationList.append(card);
   });
 
