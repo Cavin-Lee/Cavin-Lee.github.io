@@ -275,3 +275,10 @@
 - 类别：学术服务
 - 条目：《指挥控制与仿真》青年编委；同步新增聘任 News
 - 备注：聘书日期：2026 年 10 月；已整理为 A4、5 MB 以内 PDF。
+
+## 2026-12-22T14:39:11+08:00
+
+- 操作：补充出版全文及简历引文卷号
+- 类别：论文
+- 条目：Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction
+- 备注：核对用户提供的 Neurocomputing 第 703 卷、文章号 134626 与已有 Scholar 记录，关联 9 页 A4 版，更新后 65 篇有全文、28 篇待补。

@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-22T10:37:20+08:00
+生成时间：2026-12-22T14:39:11+08:00
 
 ## 主页文案
 
@@ -336,9 +336,9 @@
 15. 2026 · Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:cFHS6HbyZ2cC) · [PDF](assets/papers/scholar-02.pdf)
    - Z Zheng, X Chen, H Jiang, R Tian, Q Cai, J Liu, X Chen, W Li, Y Wang. arXiv preprint arXiv:2607.29531, 2026 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：ZHENG Z, CHEN X, JIANG H, et al. Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI[PP/OL]. arXiv (2026-07)[2026-10-05]. https://arxiv.org/abs/2607.29531.
-16. 2026 · Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dfsIfKJdRG4C)
+16. 2026 · Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dfsIfKJdRG4C) · [PDF](assets/papers/2026-dg-dti.pdf)
    - J Yang, W Li, K Qian, Z Cheng. Neurocomputing, 134626, 2026 · 方向：医学影像与计算生物学
-   - 简历引文（GB/T 7714—2025）：YANG J, LI W, QIAN K, et al. Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction[J]. Neurocomputing, 2026: 134626.
+   - 简历引文（GB/T 7714—2025）：YANG J, LI W, QIAN K, et al. Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction[J]. Neurocomputing, 2026, 703: 134626.
 17. 2026 · Enhancing Fatigue Detection Through Heterogeneous Multisource Data Integration and Cross-Domain Modality Imputation · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:2P1L_qKh6hAC) · [PDF](assets/papers/scholar-04.pdf)
    - L Cui, Y Wu, Y Tang, W Li. IEEE Transactions on Computational Social Systems, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：CUI L, WU Y, TANG Y, et al. Enhancing Fatigue Detection Through Heterogeneous Multisource Data Integration and Cross-Domain Modality Imputation[J]. IEEE Transactions on Computational Social Systems, 2026.

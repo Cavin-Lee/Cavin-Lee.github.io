@@ -33,8 +33,8 @@
 | 内容 | 数量 |
 | --- | ---: |
 | 论文条目（92 条 Scholar + 1 篇用户会议稿） | 93 |
-| 已关联本地全文 | 64 |
-| 待补全文 | 29 |
+| 已关联本地全文 | 65 |
+| 待补全文 | 28 |
 | 科研项目 | 9 |
 | 学术报告 | 4 |
 | 学术服务条目 | 30 |
@@ -45,7 +45,7 @@
 
 以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-29 的采集快照，并于 2026-12-15 单独补充 Trusted Multi-View 记录；此次未全量更新其他记录。BridgeNAF-CT 按用户提供的 ICICIC 2026 稿收录，暂未找到专属 Scholar 记录，不虚构链接。
 
-当前明确待补的是 29 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
+当前明确待补的是 28 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
 
 ## 原始材料在哪里
 

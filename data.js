@@ -207,7 +207,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "medical",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:dfsIfKJdRG4C",
-      "gbtCitation": "YANG J, LI W, QIAN K, et al. Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction[J]. Neurocomputing, 2026: 134626."
+      "gbtCitation": "YANG J, LI W, QIAN K, et al. Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction[J]. Neurocomputing, 2026, 703: 134626.",
+      "file": "assets/papers/2026-dg-dti.pdf"
     },
     {
       "title": "Enhancing Fatigue Detection Through Heterogeneous Multisource Data Integration and Cross-Domain Modality Imputation",

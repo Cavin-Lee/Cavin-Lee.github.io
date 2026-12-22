@@ -104,3 +104,7 @@
 ## 2026-12-16 两份重复全文核对
 
 用户追加 Hidden Markov Model Reveals the Changes in Brain Dynamics Among Patients with End-Stage Renal Disease under Different Dialysis Methods 与 Enhancing Functional Brain Network Construction for Neurological Disorder Diagnosis through Modularity-Driven Regularization 两份 PDF。前者10页，Sun、Li、Yu、Chen、Zhang，正文与 [已有全文](assets/papers/scholar-26.pdf)一致，数学公式提取顺序不同；原件9.37 MB，现有 A4 优化版2.33 MB已满足要求。后者6页，Sun、Chen、Li，DOI 10.1109/ICCSI62669.2024.10799375，与 [已有全文](assets/papers/scholar-32.pdf)一致，差异为公式提取顺序和 IEEE 下载页脚。保留现有两份完整 A4 副本，不重复新增条目或降低图片质量。全文数仍64、待补29。
+
+## 2026-12-22 补充药物靶点预测论文全文
+
+用户提供的 Neurocomputing 出版版《Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction》，作者 Jie Yang、Weikai Li、Kun Qian、Zhen Cheng，与现有 Scholar 条目 dfsIfKJdRG4C 匹配。依据论文首页补齐简历引文卷号 703，文章号 134626，[DOI](https://doi.org/10.1016/j.neucom.2026.134626)。[网站全文](assets/papers/2026-dg-dti.pdf) 保留全部 9 页，按原比例上下留白至 A4。
