@@ -1425,7 +1425,8 @@ window.SITE_DATA = {
           "name": {
             "zh": "山东省人工智能学会理事",
             "en": "Council Member, Shandong Association for Artificial Intelligence"
-          }
+          },
+          "file": "assets/service/shandong-ai-council-member.pdf"
         },
         {
           "name": {

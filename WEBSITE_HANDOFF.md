@@ -1,6 +1,6 @@
 # 个人网站 Agent 接手说明
 
-更新日期：2026-12-20。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
+更新日期：2026-12-22。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
 
 ## 从哪里开始
 
@@ -110,6 +110,8 @@
 发布前执行 `git diff --check`，检查并提交本次相关文件。修改网页资源后更新 HTML 的 `?v=` 参数。推送 `origin/main` 后，等待 `pages-build-deployment` 成功，并核对线上实际内容；不能只把“推送成功”当作“网站已生效”。
 
 ## 最近完成的改动
+
+- `2026-12-22`：用户提供三份清晰电子聘书，具身智能专委会/青年科学家专委会聘书分别原样替换 `assets/service/shandong-ai-embodied-intelligence-committee.pdf`、`assets/service/shandong-ai-young-scientists-committee.pdf`，给已有理事条目补 `assets/service/shandong-ai-council-member.pdf`。编号依次SDAI-AC-EAI-P014235、SDAI-AC-YS-P014235、SDAI-P014235，落款均2026年10月；原件均横向A4、小于1 MB。三项任职名称与条目数不变，服务仍30项，仅材料更新；静态简历正文未变，未重制。网页/定制简历仍使用原任职文字。
 
 - `2026-12-20`：新增上海市医师协会医学机器人会议报告“面向中西医结合神经康复的脑信号解析与 AI 解码技术”，康复工作组专场，2026.12.19 15:20-15:50，上海。两张原照片几何扶正并合为两页A4，`assets/presentations/2026-shanghai-medical-robotics-program.pdf`。CSIAM第24届年会报告已有记录，补TM30专场、2026.10.10 17:51-18:15（兰州）及封面/程序册33页合并PDF，`assets/presentations/2026-csiam-annual-meeting-program.pdf`。两份均小于5 MB；报告共4项，不重复新增CSIAM。图像生成的预览未用于最终证明，公开上海材料保留原照片文字和版面，仅做几何校正。
 

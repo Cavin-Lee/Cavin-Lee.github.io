@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-20T10:03:25+08:00
+生成时间：2026-12-22T10:37:20+08:00
 
 ## 主页文案
 
@@ -180,7 +180,7 @@
    - English: Youth Editorial Board, Cog
 21. [期刊编辑与审稿] 《Artificial Intelligence Science and Engineering》青年编委
    - English: Youth Editorial Board, Artificial Intelligence Science and Engineering
-22. [学术组织] 山东省人工智能学会理事
+22. [学术组织] 山东省人工智能学会理事 · [PDF](assets/service/shandong-ai-council-member.pdf)
    - English: Council Member, Shandong Association for Artificial Intelligence
 23. [学术组织] 山东省人工智能学会青年科学家专业委员会委员 · [PDF](assets/service/shandong-ai-young-scientists-committee.pdf)
    - English: Member, Young Scientists Professional Committee, Shandong Association for Artificial Intelligence

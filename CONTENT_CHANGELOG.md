@@ -2,6 +2,13 @@
 
 使用本地管理页面保存时会在此记录时间、类别和条目；Git 提交历史保留完整差异。
 
+## 2026-12-22
+
+- 操作：匹配用户提供的三份山东省人工智能学会聘书，替换两份原照片版并补一份材料。
+- 对应：e797e8548c62a331300de31110caeb2a.pdf为具身智能专业委员会委员（SDAI-AC-EAI-P014235）；40bf5180d908dc12da243a5092eaa6f3.pdf为青年科学家专业委员会委员（SDAI-AC-YS-P014235）；9577b24bc2440ca6551ba58db9d219e5.pdf为理事（SDAI-P014235）。三份落款均2026年10月。
+- 文件：前两份分别替换 assets/service/shandong-ai-embodied-intelligence-committee.pdf、assets/service/shandong-ai-young-scientists-committee.pdf；新增 assets/service/shandong-ai-council-member.pdf并关联已有理事条目。
+- 验证：三份原件均单页横向A4，大小892778、893216、252676字节，原样上传保留可检索文字与印章，无需重新排版。任职名称/数量不变，服务仍30项；简历正文未变，静态简历无需重制。同步双语数据、索引、交接文档及缓存版本。
+
 ## 2026-12-20
 
 - 操作：整理两组会议手册，补充会议报告和日程证明。
