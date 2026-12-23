@@ -1,6 +1,6 @@
 # 个人网站 Agent 接手说明
 
-更新日期：2026-12-22。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
+更新日期：2026-12-23。本文根据当前仓库和已确认需求整理；Google Scholar 的完整 91 条记录于 2026-11-29 核对。后续接手先检查实际文件与 Git 状态。
 
 ## 从哪里开始
 
@@ -33,8 +33,8 @@
 | 内容 | 数量 |
 | --- | ---: |
 | 论文条目（92 条 Scholar + 1 篇用户会议稿） | 93 |
-| 已关联本地全文 | 65 |
-| 待补全文 | 28 |
+| 已关联本地全文 | 67 |
+| 待补全文 | 26 |
 | 科研项目 | 9 |
 | 学术报告 | 4 |
 | 学术服务条目 | 30 |
@@ -45,7 +45,7 @@
 
 以上数量从 `data.js` 核对；“获奖条目数”不等于证书数，一项可以有多个 PDF。论文来源是 [Google Scholar 个人主页](https://scholar.google.com/citations?user=XEfV8mkAAAAJ&hl=zh-CN)，`scholar-publications.json` 保存 2026-11-29 的采集快照，并于 2026-12-15 单独补充 Trusted Multi-View 记录；此次未全量更新其他记录。BridgeNAF-CT 按用户提供的 ICICIC 2026 稿收录，暂未找到专属 Scholar 记录，不虚构链接。
 
-当前明确待补的是 28 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
+当前明确待补的是 26 篇论文全文，见 [missing-papers.md](missing-papers.md) 和 [Excel 清单](assets/missing-papers.xlsx)。2026-11-01 新增 21 份全文，2026-11-29 新增 STWave 出版全文，原始下载来源和版本见 [PUBLICATION_SOURCES.md](PUBLICATION_SOURCES.md)，包含已核对的出版社版本和作者预印本。部分论文仅能访问摘要或网页，下载受限时保留待补状态。部分 Scholar 引文缺卷、期、完整页码；应核对原文或出版方后补充，不能为凑齐格式猜测。
 
 ## 原始材料在哪里
 
@@ -110,6 +110,8 @@
 发布前执行 `git diff --check`，检查并提交本次相关文件。修改网页资源后更新 HTML 的 `?v=` 参数。推送 `origin/main` 后，等待 `pages-build-deployment` 成功，并核对线上实际内容；不能只把“推送成功”当作“网站已生效”。
 
 ## 最近完成的改动
+
+- `2026-12-23`：用户提供 RobustGAN 的 Elsevier 出版版 11 页及 Dual-Adapter 作者稿 7 页，分别关联已有 Scholar 条目 RYcK_YlVTxYC、NhqRSupF_l8C。公开副本均保留可检索文字并居中转为 A4、小于 5 MB；RobustGAN 公开文本层遮盖手机号形式邮箱的本地数字，原文件不变。全文 67 份、待补 26 篇，三种待补清单、静态简历、内容索引、来源记录及缓存版本同步。
 
 - `2026-12-22`：用户提供三份清晰电子聘书，具身智能专委会/青年科学家专委会聘书分别原样替换 `assets/service/shandong-ai-embodied-intelligence-committee.pdf`、`assets/service/shandong-ai-young-scientists-committee.pdf`，给已有理事条目补 `assets/service/shandong-ai-council-member.pdf`。编号依次SDAI-AC-EAI-P014235、SDAI-AC-YS-P014235、SDAI-P014235，落款均2026年10月；原件均横向A4、小于1 MB。三项任职名称与条目数不变，服务仍30项，仅材料更新；静态简历正文未变，未重制。网页/定制简历仍使用原任职文字。
 

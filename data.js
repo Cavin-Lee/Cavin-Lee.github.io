@@ -111,7 +111,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "domain",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C",
-      "gbtCitation": "LI W, WANG Z, LI Y, et al. Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026."
+      "gbtCitation": "LI W, WANG Z, LI Y, et al. Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.",
+      "file": "assets/papers/2026-dual-adapter.pdf"
     },
     {
       "title": "STWave: Fine‐Scale Spatial Structure Discovery in Microscopic‐Resolution Spatial Transcriptomics via Patchwise Wavelet Graphs",
@@ -296,7 +297,8 @@ window.SITE_DATA = {
       "kind": "Google Scholar",
       "area": "medical",
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC",
-      "gbtCitation": "YANG Y, LI B, CAO W, et al. Cross-modal medical image generation from MRI to PET using robust generative adversarial network[J]. Expert Systems with Applications, 2026, 297: 129287."
+      "gbtCitation": "YANG Y, LI B, CAO W, et al. Cross-modal medical image generation from MRI to PET using robust generative adversarial network[J]. Expert Systems with Applications, 2026, 297: 129287.",
+      "file": "assets/papers/2026-robustgan-mri-to-pet.pdf"
     },
     {
       "title": "TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning",

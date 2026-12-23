@@ -282,3 +282,10 @@
 - 类别：论文
 - 条目：Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction
 - 备注：核对用户提供的 Neurocomputing 第 703 卷、文章号 134626 与已有 Scholar 记录，关联 9 页 A4 版，更新后 65 篇有全文、28 篇待补。
+
+## 2026-12-23T21:38:59+08:00
+
+- 操作：补充全文
+- 类别：论文
+- 条目：RobustGAN 与 Dual-Adapter
+- 备注：用户提供 RobustGAN 出版版 11 页及 Dual-Adapter 作者稿 7 页；均保留可检索文字并转为 A4、小于 5 MB。RobustGAN 公开副本遮盖手机号形式邮箱的本地数字，原文件未修改。93 条论文、67 份全文、26 篇待补。

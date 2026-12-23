@@ -2,12 +2,10 @@
 
 以 Google Scholar 个人主页记录为准。本清单仅表示当前仓库未收录可确认匹配的全文。
 
-共 28 篇待补。
+共 26 篇待补。
 
 - 2026 · A Multi-Branch Fusion Unsupervised Low-Light Enhancement Network Based on Style Modulation · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:nb7KW1ujOQ8C
 - 2026 · A Speckle Mutual Information-Based Network for Imaging Through Dynamic Scattering Media · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:bFI3QPDXJZMC
-- 2026 · Cross-modal medical image generation from MRI to PET using robust generative adversarial network · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC
-- 2026 · Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C
 - 2026 · Fixed-Target Reuse of Sensor-Disjoint Human-Sensing Data via Bridge-Guided Signal-Format Conversion · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:_xSYboBqXhAC
 - 2026 · GenLink-HGNN: Generative Virtual Neighbor Augmentation for Link Prediction in Heterogeneous Networks · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:CHSYGLWDkRkC
 - 2026 · Machine learning-based assessments of perioperative features in determining long-term conduct block post-transcatheter closure of ventricular septal defect · https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:f2IySw72cVMC

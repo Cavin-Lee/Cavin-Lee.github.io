@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-22T14:39:11+08:00
+生成时间：2026-12-23T21:38:59+08:00
 
 ## 主页文案
 
@@ -306,7 +306,7 @@
 5. 2026 · PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:xtRiw3GOFMkC) · [PDF](assets/papers/2026-physdec-sb.pdf)
    - H Song, W Li, Y Lu, X Zhou, DK Chae. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：SONG H, LI W, LU Y, et al. PhysDec-SB: Physics-Guided Pseudo-Label Decoupling and Schrödinger Bridge for Unpaired Underwater Image Enhancement[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.
-6. 2026 · Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C)
+6. 2026 · Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:NhqRSupF_l8C) · [PDF](assets/papers/2026-dual-adapter.pdf)
    - W Li, Z Wang, Y Li, L Zhang, X Zhou, DK Chae, Y Tang. 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026 · 方向：迁移学习与域适应
    - 简历引文（GB/T 7714—2025）：LI W, WANG Z, LI Y, et al. Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning[C]//2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC). 2026.
 7. 2026 · STWave: Fine‐Scale Spatial Structure Discovery in Microscopic‐Resolution Spatial Transcriptomics via Patchwise Wavelet Graphs · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:abG-DnoFyZgC) · [PDF](assets/papers/2026-stwave.pdf)
@@ -363,7 +363,7 @@
 24. 2026 · Test-time few-shot object detection via dynamic prototype fusion · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:ZHo1McVdvXMC) · [PDF](assets/papers/scholar-11.pdf)
    - Y Wu, Y Li, H Wei, W Li, Y Tang. IEEE Transactions on Cybernetics, 2026 · 方向：视觉与多模态智能
    - 简历引文（GB/T 7714—2025）：WU Y, LI Y, WEI H, et al. Test-time few-shot object detection via dynamic prototype fusion[J]. IEEE Transactions on Cybernetics, 2026.
-25. 2026 · Cross-modal medical image generation from MRI to PET using robust generative adversarial network · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC)
+25. 2026 · Cross-modal medical image generation from MRI to PET using robust generative adversarial network · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:RYcK_YlVTxYC) · [PDF](assets/papers/2026-robustgan-mri-to-pet.pdf)
    - Y Yang, B Li, W Cao, X Chen, W Li. Expert Systems with Applications 297, 129287, 2026 · 方向：医学影像与计算生物学
    - 简历引文（GB/T 7714—2025）：YANG Y, LI B, CAO W, et al. Cross-modal medical image generation from MRI to PET using robust generative adversarial network[J]. Expert Systems with Applications, 2026, 297: 129287.
 26. 2025 · TopoGCL: Multi-Scale Topological Contrast for Graph Representation Learning · [Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=XEfV8mkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=XEfV8mkAAAAJ:b0M2c_1WBrUC)

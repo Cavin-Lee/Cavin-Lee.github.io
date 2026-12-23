@@ -108,3 +108,9 @@
 ## 2026-12-22 补充药物靶点预测论文全文
 
 用户提供的 Neurocomputing 出版版《Domain generalization meets mutual bi-attention: A novel approach to drug-target prediction》，作者 Jie Yang、Weikai Li、Kun Qian、Zhen Cheng，与现有 Scholar 条目 dfsIfKJdRG4C 匹配。依据论文首页补齐简历引文卷号 703，文章号 134626，[DOI](https://doi.org/10.1016/j.neucom.2026.134626)。[网站全文](assets/papers/2026-dg-dti.pdf) 保留全部 9 页，按原比例上下留白至 A4。
+
+## 2026-12-23 补充 RobustGAN 与 Dual-Adapter 全文
+
+- Cross-modal medical image generation from MRI to PET using robust generative adversarial network：用户提供 Elsevier 出版版，11 页，作者 Yueteng Yang、Bing Li、Wenming Cao、Xuemei Chen、Weikai Li，与现有 Scholar 条目 RYcK_YlVTxYC 及 DOI 10.1016/j.eswa.2025.129287 匹配。[公开全文](assets/papers/2026-robustgan-mri-to-pet.pdf) 保留全部页面和可检索文字，按原比例居中至 A4，4,875,259 字节。公开副本仅在文本层将手机号形式邮箱的本地数字遮盖为 133****8579，用户原文件未修改。
+- Dual-Adapter: Enhancing Adaptation via Dual-Path Adapters with Dual-Constraint for Parameter-Efficient Fine-Tuning：用户提供 7 页作者稿，作者 Weikai Li、Zeyi Wang、Yuan Li、Limei Zhang、Xueyi Zhou、Dong-Kyu Chae、Ying Tang，与现有 Scholar 条目 NhqRSupF_l8C 匹配。[公开全文](assets/papers/2026-dual-adapter.pdf) 保留全部页面和可检索文字，按原比例居中至 A4，1,132,193 字节；按作者稿关联，不标记为 IEEE 出版版。
+- 本次只补充两个已有条目的全文，不新增论文记录。现为 93 条论文、67 份全文、26 篇待补。
