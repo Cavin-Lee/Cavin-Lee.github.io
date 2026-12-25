@@ -1053,8 +1053,8 @@ window.SITE_DATA = {
         "en": "Exploration of Unsupervised Domain Adaptation beyond Domain Alignment"
       },
       "funder": {
-        "zh": "工信部重点实验室开放项目",
-        "en": "MIIT Key Laboratory Open Project"
+        "zh": "工信部重点实验室开放项目（横向课题）",
+        "en": "MIIT Key Laboratory Open Project (Contract Research)"
       },
       "role": {
         "zh": "主持",
@@ -1064,7 +1064,16 @@ window.SITE_DATA = {
         "zh": "2万元",
         "en": "CNY 20,000"
       },
-      "period": "2023.07.01-2025.07.01"
+      "period": "2023.07.01-2025.07.01",
+      "files": [
+        {
+          "path": "assets/projects/miit-keylab-open-contract-excerpt.pdf",
+          "label": {
+            "zh": "项目合同节选 PDF",
+            "en": "Project Contract Excerpt PDF"
+          }
+        }
+      ]
     },
     {
       "title": {
@@ -1072,8 +1081,8 @@ window.SITE_DATA = {
         "en": "Early Identification of Parkinson's Disease Using PET/MR Multimodal Brain Networks"
       },
       "funder": {
-        "zh": "分子影像湖北省重点实验室开放项目",
-        "en": "Hubei Key Laboratory of Molecular Imaging"
+        "zh": "分子影像湖北省重点实验室开放项目（横向课题）",
+        "en": "Hubei Key Laboratory of Molecular Imaging (Contract Research)"
       },
       "role": {
         "zh": "主持",

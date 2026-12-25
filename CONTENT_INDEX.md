@@ -2,7 +2,7 @@
 
 此文件由本地管理工具根据 `data.js` 自动生成，供后续智能体检索。请在管理页面修改内容，不要直接改此文件。
 
-生成时间：2026-12-23T21:38:59+08:00
+生成时间：2026-12-25T08:39:05+08:00
 
 ## 主页文案
 
@@ -93,13 +93,13 @@
    - English: Multimodal Neurophysiological Mechanisms of Heterogeneous Brain Networks in Depression and Digital-Twin Closed-Loop TMS Robotics
    - 山东省重大基础研究项目 · 主持
    - 项目编号: ZR2026ZD05 · 实施时间: 2026.07-2029.06 · 项目经费: 200万元
-4. 域对齐外的无监督域适应探索
+4. 域对齐外的无监督域适应探索 · [PDF](assets/projects/miit-keylab-open-contract-excerpt.pdf)
    - English: Exploration of Unsupervised Domain Adaptation beyond Domain Alignment
-   - 工信部重点实验室开放项目 · 主持
+   - 工信部重点实验室开放项目（横向课题） · 主持
    - 实施时间: 2023.07.01-2025.07.01 · 项目经费: 2万元
 5. 基于 PET/MR 多模态脑网络的帕金森症早期诊断及识别 · [PDF](assets/projects/molecular-imaging-approval.pdf)
    - English: Early Identification of Parkinson's Disease Using PET/MR Multimodal Brain Networks
-   - 分子影像湖北省重点实验室开放项目 · 主持
+   - 分子影像湖北省重点实验室开放项目（横向课题） · 主持
    - 项目编号: 2023fzyx023 · 实施时间: 2024.01-2025.01 · 项目经费: 1万元
 6. 基于多模态影像的自闭症多尺度模式分析与研究 · [PDF](assets/projects/autism-taskbook.pdf)
    - English: Multiscale Analysis of Autism Using Multimodal Imaging
